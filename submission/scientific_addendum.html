@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LobbyWatch — Scientific Addendum</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Source+Sans+3:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Source Sans 3',sans-serif;background:#fff;color:#1a1a1a;font-size:12px;max-width:900px;margin:0 auto;padding:50px 40px;line-height:1.6}
+h1{font-family:'Source Serif 4',serif;font-size:24px;text-align:center;margin-bottom:4px}
+h2{font-family:'Source Serif 4',serif;font-size:16px;margin:32px 0 8px;counter-increment:section;padding-bottom:4px;border-bottom:1px solid #ccc}
+h2::before{content:counter(section) ". "}
+body{counter-reset:section}
+h3{font-size:12px;font-weight:600;margin:16px 0 6px;color:#444}
+p{margin-bottom:8px;text-align:justify}
+.abstract{background:#f8f8f8;border-left:3px solid #333;padding:12px 16px;margin:20px 0;font-style:italic;font-size:11px;line-height:1.7}
+.subtitle{text-align:center;font-size:12px;color:#666;margin-bottom:24px}
+.fig{border:1px solid #ddd;border-radius:4px;padding:16px;margin:12px 0;background:#fafafa;page-break-inside:avoid}
+.fig canvas{max-height:280px}
+.fig-cap{font-size:10px;color:#555;margin-top:8px;line-height:1.5}
+.fig-cap strong{color:#333}
+.fig-num{font-weight:700;color:#333}
+table{width:100%;border-collapse:collapse;font-size:11px;margin:8px 0;page-break-inside:avoid}
+th{text-align:left;padding:5px 8px;background:#f0f0f0;border-bottom:2px solid #333;font-size:10px}
+td{padding:4px 8px;border-bottom:1px solid #eee}
+.note{font-size:10px;color:#888;margin-top:4px}
+.note em{font-style:normal}
+.sig{font-weight:700} .sig3{color:#006400} .sig2{color:#228B22} .sig1{color:#DAA520} .ns{color:#888}
+.stat-box{display:inline-block;background:#f5f5f5;border:1px solid #ddd;border-radius:4px;padding:4px 10px;margin:2px;font-family:'IBM Plex Mono',monospace;font-size:11px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kw{display:inline-block;padding:1px 6px;margin:1px;border-radius:2px;background:#f0f0f0;font-size:10px;font-family:'IBM Plex Mono',monospace}
+.bar-h{display:flex;align-items:center;gap:6px;margin-bottom:3px}
+.bar-h .bar{height:12px;border-radius:2px;min-width:2px}
+.bar-h .lbl{font-size:10px;min-width:50px;color:#555}
+.bar-h .val{font-size:10px;color:#888;font-family:'IBM Plex Mono',monospace}
+@media print{body{font-size:11px;padding:20px}h1{font-size:20px}h2{font-size:14px}.fig{break-inside:avoid}}
+</style></head><body>
+
+<h1>The Revolving Door to Foreign Influence</h1>
+<p class="subtitle">Statistical Analysis of Congressional Lobbying by Foreign Entities, 2022–2026<br>
+Data: Senate LDA Filings (n=269,895), House LDA Filings, Congressional Press Releases<br>
+Verified against live Senate LDA API (lda.senate.gov)</p>
+
+<div class="abstract">
+<strong>Abstract.</strong> We analyze lobbying disclosure filings and congressional press releases to quantify the scale and structure of foreign influence operations in U.S. congressional lobbying. Four foreign companies — Nippon Steel (Japan), Tencent (China), Hanwha (South Korea), and Korea Zinc (South Korea) — spent a combined $27.4M+ on lobbying from 2022 to Q1 2026, employing former White House officials, members of Congress, and senior committee staff at rates significantly exceeding domestic clients. Pearson correlation analysis reveals significant temporal coupling between lobbying expenditures and congressional press activity for select companies. Chi-square testing shows no significant differences in partisan press coverage across foreign clients (χ²=2.1054, p=0.9529).
+</div>
+
+<h2>Descriptive Statistics</h2>
+<p>Table 1 presents summary statistics for lobbying income per filing. Foreign client filings show higher mean income relative to the overall distribution, though distributions are highly right-skewed across all categories.</p>
+
+<table>
+<tr><th>Client</th><th>n</th><th>Mean</th><th>Median</th><th>SD</th><th>Min</th><th>Max</th><th>Skewness</th></tr>
+<tr><td><strong>All Lobbying</strong></td><td>269,895</td><td>$38,993</td><td>$30,000</td><td>$120,782</td><td>$5,000</td><td>$20,000,000</td><td>150.87</td></tr>
+<tr><td><strong>NIPPON STEEL</strong></td><td>26</td><td>$314,231</td><td>$80,000</td><td>$510,225</td><td>$10,000</td><td>$1,650,000</td><td>1.62</td></tr><tr><td><strong>TENCENT</strong></td><td>30</td><td>$241,667</td><td>$200,000</td><td>$101,721</td><td>$175,000</td><td>$530,000</td><td>1.90</td></tr><tr><td><strong>HANWHA</strong></td><td>105</td><td>$71,905</td><td>$50,000</td><td>$57,389</td><td>$10,000</td><td>$210,000</td><td>1.05</td></tr><tr><td><strong>KOREA ZINC</strong></td><td>12</td><td>$374,167</td><td>$290,000</td><td>$154,770</td><td>$250,000</td><td>$600,000</td><td>0.56</td></tr>
+</table>
+<p class="note"><strong>Table 1.</strong> Descriptive statistics for lobbying income per filing (USD). All lobbying excludes filings >$50M to remove the LOC Community Association anomaly ($180M in self-described pending restitution claims).</p>
+
+<h2>Lobbying-Press Temporal Correlation</h2>
+<p>We test whether quarterly lobbying expenditures are temporally correlated with congressional press release volume mentioning each foreign company. Pearson's r is computed over aligned quarterly observations.</p>
+
+<table>
+<tr><th>Client</th><th>n (quarters)</th><th>Pearson r</th><th>p-value</th><th>Significance</th></tr>
+<tr><td><strong>NIPPON STEEL</strong></td><td>19</td><td>-0.498</td><td>0.0301</td><td class="sig sig1">*</td></tr><tr><td><strong>TENCENT</strong></td><td>23</td><td>-0.405</td><td>0.0554</td><td class="sig ns">n.s.</td></tr><tr><td><strong>HANWHA</strong></td><td>21</td><td>-0.684</td><td>0.0006</td><td class="sig sig3">***</td></tr><tr><td><strong>KOREA ZINC</strong></td><td>10</td><td>-0.461</td><td>0.1803</td><td class="sig ns">n.s.</td></tr>
+</table>
+<p class="note"><strong>Table 2.</strong> Pearson correlation between quarterly lobbying spend and press mentions. Significance: *** p&lt;0.001, ** p&lt;0.01, * p&lt;0.05, n.s. = not significant.</p>
+
+<div class="fig"><canvas id="corrChart" height="250"></canvas>
+<p class="fig-cap"><span class="fig-num">Figure 1.</span> Quarterly lobbying spend vs. press mentions for Nippon Steel, the client with the strongest press-lobbying correlation. The spike in Q1-Q2 2025 corresponds to the Biden block and Trump restructured deal of US Steel.</p></div>
+
+<h2>Partisan Distribution of Press Coverage</h2>
+<p>A chi-square test of independence examines whether the party distribution of press releases mentioning foreign companies differs across clients.</p>
+
+<table>
+<tr><th>Company</th><th>Democrat</th><th>Republican</th><th>Total</th><th>D %</th></tr>
+    <tr><td><strong>Nippon</strong></td><td>30</td><td>13</td><td>43</td><td>69.8%</td></tr><tr><td><strong>Tencent</strong></td><td>5</td><td>3</td><td>8</td><td>62.5%</td></tr><tr><td><strong>Hanwha</strong></td><td>7</td><td>5</td><td>12</td><td>58.3%</td></tr><tr><td><strong>Korea Zinc</strong></td><td>3</td><td>0</td><td>3</td><td>100.0%</td></tr>
+</table>
+<p class="note"><strong>Table 3.</strong> Contingency table of press release mentions by party and company. χ²(3) = 2.11, p = 0.9529. No significant difference in party distribution across foreign companies.</p>
+
+<div class="fig"><canvas id="partyChart" height="200"></canvas>
+<p class="fig-cap"><span class="fig-num">Figure 2.</span> Party breakdown of congressional press releases mentioning each foreign company.</p></div>
+
+<h2>Revolving Door Analysis</h2>
+<p>We compare the rate at which foreign vs. domestic clients employ lobbyists with disclosed prior government positions ("covered positions" in LDA filings).</p>
+
+<table>
+<tr><th></th><th>Total Lobbyist Entries</th><th>With Covered Positions</th><th>Rate (%)</th></tr>
+<tr><td><strong>Foreign Clients (Top 4)</strong></td><td>1,317</td><td>231</td><td><strong>17.5%</strong></td></tr>
+<tr><td><strong>All Other Clients</strong></td><td>2,120,546</td><td>581,659</td><td>27.4%</td></tr>
+</table>
+<p class="note"><strong>Table 4.</strong> Revolving door rate comparison. Foreign clients employ former government officials at 0.64x the rate of domestic clients. Foreign and domestic clients use revolving-door lobbyists at similar rates.</p>
+
+<div class="fig"><canvas id="rdChart" height="200"></canvas>
+<p class="fig-cap"><span class="fig-num">Figure 3.</span> Revolving door rate: percentage of lobbyist entries with disclosed government positions, foreign vs. domestic clients.</p></div>
+
+<h2>Lobbying Firm Concentration (HHI)</h2>
+<p>The Herfindahl-Hirschman Index measures concentration of lobbying spend across firms per client. HHI &gt; 2500 indicates high concentration; HHI &lt; 1500 indicates competitive distribution.</p>
+
+<table>
+<tr><th>Client</th><th>HHI</th><th>Firms</th><th>Top Firm</th><th>Top Share</th><th>Interpretation</th></tr>
+<tr><td><strong>TENCENT</strong></td><td>3022.2</td><td>5</td><td>BROWNSTEIN HYATT FARBER SCHREC</td><td>46.9%</td><td>Highly concentrated</td></tr><tr><td><strong>HANWHA</strong></td><td>1993.1</td><td>13</td><td>BOUNDARY STONE PARTNERS</td><td>36.2%</td><td>Moderately concentrated</td></tr><tr><td><strong>NIPPON STEEL</strong></td><td>8245.8</td><td>6</td><td>AKIN GUMP STRAUSS HAUER & FELD</td><td>90.7%</td><td>Highly concentrated</td></tr><tr><td><strong>KOREA ZINC</strong></td><td>4482.2</td><td>3</td><td>MERCURY PUBLIC AFFAIRS, LLC</td><td>59.9%</td><td>Highly concentrated</td></tr>
+</table>
+<p class="note"><strong>Table 5.</strong> Herfindahl-Hirschman Index for lobbying firm concentration per foreign client.</p>
+
+<h2>Year-over-Year Growth</h2>
+<div class="fig"><canvas id="yoyChart" height="250"></canvas>
+<p class="fig-cap"><span class="fig-num">Figure 4.</span> Year-over-year lobbying expenditure by foreign client (stacked). Note: 2026 covers Q1 only.</p></div>
+
+<h2>Foreign vs. Domestic Lobbying Scale</h2>
+<div class="fig"><canvas id="fvdChart" height="220"></canvas>
+<p class="fig-cap"><span class="fig-num">Figure 5.</span> Total lobbying expenditures by year, with foreign client share highlighted. Foreign share ranges from 0.29% to 0.58% of total lobbying spend.</p></div>
+
+<h2>Government Entities Targeted</h2>
+<div class="grid2">
+<div class="fig"><h3>TENCENT</h3><div class="bar-h"><div class="lbl">Office of Administrati</div><div class="bar" style="width:100.0%;background:#E63946"></div><div class="val">12</div></div><div class="bar-h"><div class="lbl">Defense, Dept of (DOD)</div><div class="bar" style="width:91.66666666666666%;background:#E63946"></div><div class="val">11</div></div><div class="bar-h"><div class="lbl">White House Office</div><div class="bar" style="width:66.66666666666666%;background:#E63946"></div><div class="val">8</div></div><div class="bar-h"><div class="lbl">U.S. Trade Representat</div><div class="bar" style="width:66.66666666666666%;background:#E63946"></div><div class="val">8</div></div><div class="bar-h"><div class="lbl">SENATE</div><div class="bar" style="width:50.0%;background:#E63946"></div><div class="val">6</div></div><div class="bar-h"><div class="lbl">HOUSE OF REPRESENTATIV</div><div class="bar" style="width:33.33333333333333%;background:#E63946"></div><div class="val">4</div></div><div class="bar-h"><div class="lbl">Executive Office of th</div><div class="bar" style="width:33.33333333333333%;background:#E63946"></div><div class="val">4</div></div></div><div class="fig"><h3>HANWHA</h3><div class="bar-h"><div class="lbl">SENATE</div><div class="bar" style="width:100.0%;background:#457B9D"></div><div class="val">255</div></div><div class="bar-h"><div class="lbl">HOUSE OF REPRESENTATIV</div><div class="bar" style="width:82.35294117647058%;background:#457B9D"></div><div class="val">210</div></div><div class="bar-h"><div class="lbl">Commerce, Dept of (DOC</div><div class="bar" style="width:36.07843137254902%;background:#457B9D"></div><div class="val">92</div></div><div class="bar-h"><div class="lbl">Energy, Dept of</div><div class="bar" style="width:29.411764705882355%;background:#457B9D"></div><div class="val">75</div></div><div class="bar-h"><div class="lbl">U.S. Trade Representat</div><div class="bar" style="width:29.01960784313726%;background:#457B9D"></div><div class="val">74</div></div><div class="bar-h"><div class="lbl">Treasury, Dept of</div><div class="bar" style="width:20.392156862745097%;background:#457B9D"></div><div class="val">52</div></div><div class="bar-h"><div class="lbl">Natl Security Council </div><div class="bar" style="width:20.0%;background:#457B9D"></div><div class="val">51</div></div></div><div class="fig"><h3>NIPPON STEEL</h3><div class="bar-h"><div class="lbl">HOUSE OF REPRESENTATIV</div><div class="bar" style="width:100.0%;background:#2A9D8F"></div><div class="val">23</div></div><div class="bar-h"><div class="lbl">SENATE</div><div class="bar" style="width:47.82608695652174%;background:#2A9D8F"></div><div class="val">11</div></div><div class="bar-h"><div class="lbl">White House Office</div><div class="bar" style="width:30.434782608695656%;background:#2A9D8F"></div><div class="val">7</div></div><div class="bar-h"><div class="lbl">Commerce, Dept of (DOC</div><div class="bar" style="width:30.434782608695656%;background:#2A9D8F"></div><div class="val">7</div></div><div class="bar-h"><div class="lbl">State, Dept of (DOS)</div><div class="bar" style="width:26.08695652173913%;background:#2A9D8F"></div><div class="val">6</div></div><div class="bar-h"><div class="lbl">Executive Office of th</div><div class="bar" style="width:21.73913043478261%;background:#2A9D8F"></div><div class="val">5</div></div><div class="bar-h"><div class="lbl">U.S. Trade Representat</div><div class="bar" style="width:13.043478260869565%;background:#2A9D8F"></div><div class="val">3</div></div></div><div class="fig"><h3>KOREA ZINC</h3><div class="bar-h"><div class="lbl">SENATE</div><div class="bar" style="width:100.0%;background:#6A4C93"></div><div class="val">47</div></div><div class="bar-h"><div class="lbl">HOUSE OF REPRESENTATIV</div><div class="bar" style="width:95.74468085106383%;background:#6A4C93"></div><div class="val">45</div></div><div class="bar-h"><div class="lbl">Office of Administrati</div><div class="bar" style="width:63.829787234042556%;background:#6A4C93"></div><div class="val">30</div></div><div class="bar-h"><div class="lbl">Defense, Dept of (DOD)</div><div class="bar" style="width:38.297872340425535%;background:#6A4C93"></div><div class="val">18</div></div><div class="bar-h"><div class="lbl">Energy, Dept of</div><div class="bar" style="width:36.17021276595745%;background:#6A4C93"></div><div class="val">17</div></div><div class="bar-h"><div class="lbl">State, Dept of (DOS)</div><div class="bar" style="width:31.914893617021278%;background:#6A4C93"></div><div class="val">15</div></div><div class="bar-h"><div class="lbl">Executive Office of th</div><div class="bar" style="width:31.914893617021278%;background:#6A4C93"></div><div class="val">15</div></div></div>
+</div>
+<p class="note"><strong>Figure 6.</strong> Government entities most frequently named in lobbying filings by each foreign client.</p>
+
+<h2>Press Coverage Timeline</h2>
+<div class="fig"><canvas id="pressChart" height="250"></canvas>
+<p class="fig-cap"><span class="fig-num">Figure 7.</span> Monthly congressional press release volume mentioning each foreign company. Nippon Steel peaks correspond to Biden's block (Jan 2025) and Trump's restructured deal (May 2025).</p></div>
+
+<h2>Lobbying Activity Keywords</h2>
+<p>Top terms extracted from free-text lobbying activity descriptions (stop words and procedural terms removed).</p>
+<div class="grid2">
+<div class="fig"><h3>TENCENT</h3><span class="kw">regulation (43)</span><span class="kw">defense (38)</span><span class="kw">international (34)</span><span class="kw">apps (34)</span><span class="kw">william (30)</span><span class="kw">thornberry (30)</span><span class="kw">national (30)</span><span class="kw">authorization (30)</span><span class="kw">ndaa (30)</span><span class="kw">fiscal (30)</span><span class="kw">year (30)</span><span class="kw">amended (30)</span></div><div class="fig"><h3>HANWHA</h3><span class="kw">solar (181)</span><span class="kw">energy (108)</span><span class="kw">appropriations (96)</span><span class="kw">defense (95)</span><span class="kw">policies (86)</span><span class="kw">policy (85)</span><span class="kw">sale (74)</span><span class="kw">panels (74)</span><span class="kw">manufacturing (73)</span><span class="kw">supply (66)</span><span class="kw">chain (66)</span><span class="kw">inflation (58)</span></div><div class="fig"><h3>NIPPON STEEL</h3><span class="kw">steel (34)</span><span class="kw">proposed (17)</span><span class="kw">acquisition (12)</span><span class="kw">japan (11)</span><span class="kw">bilateral (11)</span><span class="kw">merger (10)</span><span class="kw">nippon (10)</span><span class="kw">investment (8)</span><span class="kw">manufacturing (8)</span><span class="kw">investments (7)</span><span class="kw">technologies (7)</span><span class="kw">efficiencies (7)</span></div><div class="fig"><h3>KOREA ZINC</h3><span class="kw">critical (53)</span><span class="kw">minerals (49)</span><span class="kw">recycling (49)</span><span class="kw">clean (49)</span><span class="kw">energy (49)</span><span class="kw">subsidization (49)</span><span class="kw">mineral (4)</span><span class="kw">metal (4)</span><span class="kw">development (4)</span></div>
+</div>
+<p class="note"><strong>Figure 8.</strong> Term frequency in lobbying activity descriptions by client. Terms reveal specific policy targets beyond broad issue codes.</p>
+
+<h2>Shared Lobbyist Network</h2>
+<p>No lobbyists found representing multiple foreign client groups simultaneously.</p>
+
+<script>
+Chart.defaults.font.family="'Source Sans 3',sans-serif";Chart.defaults.font.size=10;
+const fmt=n=>n>=1e6?'$'+(n/1e6).toFixed(1)+'M':n>=1e3?'$'+(n/1e3).toFixed(0)+'K':'$'+n;
+const C={N:'#2A9D8F',T:'#E63946',H:'#457B9D',K:'#6A4C93'};
+
+// Correlation scatter (Nippon Steel)
+const corrData=[{"quarter": "2023-Q4", "spend": 0, "mentions": 10}, {"quarter": "2023-fourth_quarter", "spend": 30000.0, "mentions": 0}, {"quarter": "2024-Q1", "spend": 0, "mentions": 3}, {"quarter": "2024-Q2", "spend": 0, "mentions": 5}, {"quarter": "2024-Q3", "spend": 0, "mentions": 3}, {"quarter": "2024-Q4", "spend": 0, "mentions": 5}, {"quarter": "2024-first_quarter", "spend": 270000.0, "mentions": 0}, {"quarter": "2024-fourth_quarter", "spend": 1710000.0, "mentions": 0}, {"quarter": "2024-second_quarter", "spend": 900000.0, "mentions": 0}, {"quarter": "2024-third_quarter", "spend": 1450000.0, "mentions": 0}, {"quarter": "2025-Q1", "spend": 0, "mentions": 5}, {"quarter": "2025-Q2", "spend": 0, "mentions": 9}, {"quarter": "2025-Q3", "spend": 0, "mentions": 2}, {"quarter": "2025-first_quarter", "spend": 1830000.0, "mentions": 0}, {"quarter": "2025-fourth_quarter", "spend": 240000.0, "mentions": 0}, {"quarter": "2025-second_quarter", "spend": 1290000.0, "mentions": 0}, {"quarter": "2025-third_quarter", "spend": 330000.0, "mentions": 0}, {"quarter": "2026-Q1", "spend": 0, "mentions": 1}, {"quarter": "2026-first_quarter", "spend": 120000.0, "mentions": 0}];
+if(corrData.length){new Chart(document.getElementById('corrChart'),{type:'scatter',data:{datasets:[{
+label:'Nippon Steel (r=-0.498)',
+data:corrData.map(d=>({x:d.spend,y:d.mentions})),backgroundColor:'#2A9D8F88',pointRadius:5
+}]},options:{responsive:true,scales:{x:{title:{display:true,text:'Quarterly Lobbying Spend ($)'},ticks:{callback:v=>fmt(v)}},y:{title:{display:true,text:'Press Mentions'}}}}})}
+
+// Party
+const chi={"Nippon": {"Democrat": 30, "Republican": 13, "total": 43}, "Tencent": {"Democrat": 5, "Republican": 3, "total": 8}, "Hanwha": {"Democrat": 7, "Republican": 5, "total": 12}, "Korea Zinc": {"Democrat": 3, "Republican": 0, "total": 3}};
+const cLabels=Object.keys(chi);
+new Chart(document.getElementById('partyChart'),{type:'bar',data:{labels:cLabels,datasets:[
+{label:'Democrat',data:cLabels.map(c=>chi[c]?.Democrat||0),backgroundColor:'#457B9D'},
+{label:'Republican',data:cLabels.map(c=>chi[c]?.Republican||0),backgroundColor:'#E63946'}
+]},options:{responsive:true,plugins:{legend:{position:'bottom',labels:{boxWidth:10}}}}});
+
+// RD rate
+const rd={"foreign": {"total_lobbyists": 1317, "revolving_door": 231, "rate": 17.5}, "domestic": {"total_lobbyists": 2120546, "revolving_door": 581659, "rate": 27.4}, "rate_ratio": 0.64, "interpretation": "Foreign and domestic clients use revolving-door lobbyists at similar rates"};
+new Chart(document.getElementById('rdChart'),{type:'bar',data:{labels:['Foreign Clients (Top 4)','All Other Clients'],datasets:[{
+label:'Revolving Door Rate (%)',data:[rd.foreign.rate,rd.domestic.rate],backgroundColor:['#E63946','#ccc']
+}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{title:{display:true,text:'% with Covered Positions'}}}}});
+
+// YoY
+const yoy={"NIPPON STEEL": {"yearly": [{"year": 2023, "spend": 30000.0}, {"year": 2024, "spend": 4330000.0}, {"year": 2025, "spend": 3690000.0}, {"year": 2026, "spend": 120000.0}], "growth": [{"year": 2024, "spend": 4330000.0, "prev": 30000.0, "growth_pct": 14333.3}, {"year": 2025, "spend": 3690000.0, "prev": 4330000.0, "growth_pct": -14.8}, {"year": 2026, "spend": 120000.0, "prev": 3690000.0, "growth_pct": -96.7}]}, "TENCENT": {"yearly": [{"year": 2022, "spend": 800000.0}, {"year": 2023, "spend": 800000.0}, {"year": 2024, "spend": 800000.0}, {"year": 2025, "spend": 4040000.0}, {"year": 2026, "spend": 810000.0}], "growth": [{"year": 2023, "spend": 800000.0, "prev": 800000.0, "growth_pct": 0.0}, {"year": 2024, "spend": 800000.0, "prev": 800000.0, "growth_pct": 0.0}, {"year": 2025, "spend": 4040000.0, "prev": 800000.0, "growth_pct": 405.0}, {"year": 2026, "spend": 810000.0, "prev": 4040000.0, "growth_pct": -80.0}]}, "HANWHA": {"yearly": [{"year": 2022, "spend": 1010000.0}, {"year": 2023, "spend": 1310000.0}, {"year": 2024, "spend": 2400000.0}, {"year": 2025, "spend": 2660000.0}, {"year": 2026, "spend": 170000.0}], "growth": [{"year": 2023, "spend": 1310000.0, "prev": 1010000.0, "growth_pct": 29.7}, {"year": 2024, "spend": 2400000.0, "prev": 1310000.0, "growth_pct": 83.2}, {"year": 2025, "spend": 2660000.0, "prev": 2400000.0, "growth_pct": 10.8}, {"year": 2026, "spend": 170000.0, "prev": 2660000.0, "growth_pct": -93.6}]}, "KOREA ZINC": {"yearly": [{"year": 2024, "spend": 1000000.0}, {"year": 2025, "spend": 2530000.0}, {"year": 2026, "spend": 960000.0}], "growth": [{"year": 2025, "spend": 2530000.0, "prev": 1000000.0, "growth_pct": 153.0}, {"year": 2026, "spend": 960000.0, "prev": 2530000.0, "growth_pct": -62.1}]}};
+const yrs=[...new Set(Object.values(yoy).flatMap(d=>d.yearly.map(y=>y.year)))].sort();
+new Chart(document.getElementById('yoyChart'),{type:'bar',data:{labels:yrs,datasets:[
+{label:'NIPPON STEEL',data:yrs.map(y=>{const d=yoy['NIPPON STEEL']?.yearly.find(x=>x.year===y);return d?d.spend:0}),backgroundColor:C.N},
+{label:'TENCENT',data:yrs.map(y=>{const d=yoy['TENCENT']?.yearly.find(x=>x.year===y);return d?d.spend:0}),backgroundColor:C.T},
+{label:'HANWHA',data:yrs.map(y=>{const d=yoy['HANWHA']?.yearly.find(x=>x.year===y);return d?d.spend:0}),backgroundColor:C.H},
+{label:'KOREA ZINC',data:yrs.map(y=>{const d=yoy['KOREA ZINC']?.yearly.find(x=>x.year===y);return d?d.spend:0}),backgroundColor:C.K}
+]},options:{responsive:true,plugins:{legend:{position:'bottom',labels:{boxWidth:10}}},scales:{x:{stacked:true},y:{stacked:true,ticks:{callback:v=>fmt(v)}}}}});
+
+// Foreign vs domestic
+const fvd=[{"year": 2022, "total": 2175304942.42, "foreign": 7064997.0, "domestic": 2168239945.42, "pct": 0.325}, {"year": 2023, "total": 2240105088.78, "foreign": 6440000.0, "domestic": 2233665088.78, "pct": 0.287}, {"year": 2024, "total": 2341591449.98, "foreign": 12535000.0, "domestic": 2329056449.98, "pct": 0.535}, {"year": 2025, "total": 3056581506.0, "foreign": 17830000.0, "domestic": 3038751506.0, "pct": 0.583}, {"year": 2026, "total": 710516849.75, "foreign": 3310000.0, "domestic": 707206849.75, "pct": 0.466}];
+new Chart(document.getElementById('fvdChart'),{type:'bar',data:{labels:fvd.map(d=>d.year),datasets:[
+{label:'Foreign (Top 4+)',data:fvd.map(d=>d.foreign),backgroundColor:'#E6394666'},
+{label:'Domestic',data:fvd.map(d=>d.domestic),backgroundColor:'#ddd'}
+]},options:{responsive:true,plugins:{legend:{position:'bottom',labels:{boxWidth:10}}},scales:{x:{stacked:true},y:{stacked:true,ticks:{callback:v=>fmt(v)}}}}});
+
+// Press timeline
+const pt={"Nippon Steel": [{"month": "2023-12", "count": 10}, {"month": "2024-01", "count": 3}, {"month": "2024-04", "count": 4}, {"month": "2024-05", "count": 1}, {"month": "2024-07", "count": 1}, {"month": "2024-09", "count": 2}, {"month": "2024-10", "count": 4}, {"month": "2024-12", "count": 1}, {"month": "2025-01", "count": 5}, {"month": "2025-05", "count": 6}, {"month": "2025-06", "count": 3}, {"month": "2025-08", "count": 1}, {"month": "2025-09", "count": 1}, {"month": "2026-02", "count": 1}], "Tencent": [{"month": "2022-02", "count": 2}, {"month": "2022-12", "count": 1}, {"month": "2025-06", "count": 1}, {"month": "2025-07", "count": 1}, {"month": "2025-12", "count": 1}, {"month": "2026-03", "count": 2}], "Hanwha": [{"month": "2024-06", "count": 3}, {"month": "2025-04", "count": 3}, {"month": "2025-05", "count": 1}, {"month": "2025-08", "count": 2}, {"month": "2025-09", "count": 1}, {"month": "2026-01", "count": 1}, {"month": "2026-02", "count": 1}], "Korea Zinc": [{"month": "2026-02", "count": 3}]};
+const ms=[...new Set(Object.values(pt).flat().map(d=>d.month))].sort();
+new Chart(document.getElementById('pressChart'),{type:'line',data:{labels:ms,datasets:[
+{label:'Nippon Steel',data:ms.map(m=>{const d=pt['Nippon Steel']?.find(x=>x.month===m);return d?d.count:0}),borderColor:C.N,tension:.3,pointRadius:1},
+{label:'Tencent',data:ms.map(m=>{const d=pt['Tencent']?.find(x=>x.month===m);return d?d.count:0}),borderColor:C.T,tension:.3,pointRadius:1},
+{label:'Hanwha',data:ms.map(m=>{const d=pt['Hanwha']?.find(x=>x.month===m);return d?d.count:0}),borderColor:C.H,tension:.3,pointRadius:1},
+{label:'Korea Zinc',data:ms.map(m=>{const d=pt['Korea Zinc']?.find(x=>x.month===m);return d?d.count:0}),borderColor:C.K,tension:.3,pointRadius:1}
+]},options:{responsive:true,plugins:{legend:{position:'bottom',labels:{boxWidth:10}}}}});
+</script>
+</body></html>

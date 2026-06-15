@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>LobbyWatch — Investigation Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:'IBM Plex Sans',sans-serif;background:#0A0A0B;color:#E8E6E3;font-size:14px}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-thumb{background:#333;border-radius:3px}
+input:focus,select:focus{outline:none;border-color:#444!important}
+mark{background:#E63946;color:#fff;padding:0 2px;border-radius:2px}
+header{border-bottom:1px solid #1A1A1E;padding:14px 20px;background:rgba(10,10,11,.97);position:sticky;top:0;z-index:100}
+.hdr{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-family:'DM Serif Display',serif;font-size:20px;letter-spacing:2px}.logo span{color:#E63946}
+nav{display:flex;gap:3px}
+.nb{background:0;border:1px solid #222;color:#777;padding:6px 14px;border-radius:5px;cursor:pointer;font-size:12px;font-family:inherit;transition:all .2s}
+.nb.on{background:#1A1A1E;color:#E8E6E3;border-color:#444}
+main{max-width:1200px;margin:0 auto;padding:20px 20px 80px}
+h2.sec{font-family:'DM Serif Display',serif;font-size:18px;margin:28px 0 14px}
+.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:24px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:14px;margin-bottom:24px}
+.g3{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;margin-bottom:24px}
+.sc{background:#111113;border:1px solid #1A1A1E;border-radius:8px;padding:14px}
+.sv{font-family:'DM Serif Display',serif;font-size:22px;margin-bottom:2px}
+.sl{font-size:9px;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:.8px}
+.card{background:#111113;border:1px solid #1A1A1E;border-radius:8px;padding:16px;transition:border-color .2s}
+.card:hover{border-color:#333}
+.tg{display:inline-block;padding:2px 8px;border-radius:3px;font-size:9px;font-weight:700;letter-spacing:1px;color:#fff;font-family:'IBM Plex Mono',monospace;text-transform:uppercase}
+.bdg{font-size:10px;color:#555;border:1px solid #222;padding:1px 6px;border-radius:3px;font-family:'IBM Plex Mono',monospace}
+.verified{background:rgba(42,157,143,.1);border:1px solid rgba(42,157,143,.3);border-radius:6px;padding:10px 14px;font-size:12px;color:#2A9D8F;margin:8px 0;line-height:1.5}
+.verified::before{content:"✓ VERIFIED: ";font-weight:700}
+.chart-card{background:#111113;border:1px solid #1A1A1E;border-radius:8px;padding:20px}
+.chart-title{font-size:13px;font-weight:600;margin-bottom:12px;color:#999;text-transform:uppercase;letter-spacing:.5px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.hidden{display:none}
+.rd-card{background:#0F0F12;border:1px solid #1A1A1E;border-radius:6px;padding:12px;margin-bottom:6px}
+.rd-name{font-size:13px;font-weight:600;color:#E8E6E3}
+.rd-pos{font-size:11px;color:#E9C46A;margin-top:3px;line-height:1.4}
+.rd-firm{font-size:11px;color:#666;margin-top:2px}
+.member-r{background:rgba(230,57,70,.1);color:#E63946;border:1px solid rgba(230,57,70,.25);padding:3px 8px;border-radius:4px;font-size:11px;font-family:'IBM Plex Mono',monospace;display:inline-block;margin:2px}
+.member-d{background:rgba(69,123,157,.1);color:#457B9D;border:1px solid rgba(69,123,157,.25);padding:3px 8px;border-radius:4px;font-size:11px;font-family:'IBM Plex Mono',monospace;display:inline-block;margin:2px}
+.tbl{background:#111113;border:1px solid #1A1A1E;border-radius:8px;overflow:hidden;margin-bottom:16px}
+.th{display:flex;padding:10px 16px;font-size:10px;font-weight:700;color:#555;text-transform:uppercase;letter-spacing:.8px;border-bottom:1px solid #1A1A1E}
+.tr{display:flex;padding:8px 16px;font-size:12px;border-bottom:1px solid #0F0F11}
+.sbar{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}
+.sbar select,.sbar input{background:#111113;border:1px solid #222;border-radius:6px;padding:8px 12px;color:#E8E6E3;font-size:12px;font-family:inherit}
+.sbar input{flex:1;min-width:200px}
+.sbtn{background:#E63946;color:#fff;border:none;border-radius:6px;padding:8px 20px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
+.rc{background:#111113;border:1px solid #1A1A1E;border-radius:8px;padding:14px;margin-bottom:8px}
+.sh{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#888;margin-bottom:8px}
+.bar-h{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.bar-h .bar{height:16px;border-radius:3px;min-width:2px;transition:width .6s}
+.bar-h .label{font-size:11px;color:#AAA;min-width:40px}
+.bar-h .val{font-size:11px;color:#666;font-family:'IBM Plex Mono',monospace}
+</style>
+</head>
+<body>
+<header><div class="hdr"><div><h1 class="logo">LOBBY<span>WATCH</span></h1><div style="display:flex;align-items:center;gap:6px;margin-top:3px"><span style="font-size:10px;color:#555">The Revolving Door to Foreign Influence · 2022–2026</span><span id="dot" style="width:6px;height:6px;border-radius:50%;background:#666;display:inline-block"></span><span id="stxt" style="font-size:10px;color:#888">...</span></div></div>
+<nav>
+<button class="nb on" onclick="showTab('overview',this)">Overview</button>
+<button class="nb" onclick="showTab('analysis',this)">Analysis</button>
+<button class="nb" onclick="showTab('findings',this)">Findings</button>
+<button class="nb" onclick="showTab('explorer',this)">Explorer</button>
+</nav></div></header>
+
+<main>
+<!-- ═══ OVERVIEW ═══ -->
+<div id="tab-overview">
+<div class="g4">
+<div class="sc"><div class="sv">$27.4M+</div><div class="sl">Foreign Lobbying</div></div>
+<div class="sc"><div class="sv">3</div><div class="sl">Former WH Officials</div></div>
+<div class="sc"><div class="sv">2</div><div class="sl">Former Members of Congress</div></div>
+<div class="sc"><div class="sv">1</div><div class="sl">Shared Lobbyist, 2 Clients</div></div>
+</div>
+
+<div class="verified">McEntee identity confirmed — Trump's "body man" and Director of Presidential Personnel, hired July 2025, first-time lobbyist. Purpose: fight Pentagon 1260H blacklist. (LegiStorm, Washington Examiner, Yahoo Finance)</div>
+<div class="verified">Mercury "US Senate 2005-2017" lobbyist identified as former Sen. David Vitter (R-LA). Other confirmed Tencent lobbyists: Bryan Lanza, Aaron Cutler (Hogan Lovells), Daniel Marti (Obama IP czar). (Washington Examiner)</div>
+<div class="verified">Hanwha Pine Bluff Arsenal deal confirmed — $1.3B enhanced use lease, ~200 jobs, 155mm artillery shells. Sen. Cotton: "I worked with Secretary Hegseth to secure this." (U.S. Army official release, Jan 28, 2026)</div>
+
+<h2 class="sec">Foreign Lobbying Spend by Quarter</h2>
+<div class="chart-card"><canvas id="quarterlyChart" height="300"></canvas></div>
+
+<h2 class="sec">Press Mentions vs Lobbying Spend — Nippon Steel</h2>
+<div class="chart-card"><canvas id="pressVsLobbyChart" height="250"></canvas></div>
+
+<h2 class="sec">Revolving Door Depth by Client</h2>
+<div class="g2">
+<div class="chart-card"><canvas id="rdChart" height="250"></canvas></div>
+<div class="chart-card"><canvas id="rdCategoryChart" height="250"></canvas></div>
+</div>
+
+<h2 class="sec">Issue Areas by Foreign Client</h2>
+<div class="chart-card"><canvas id="issueChart" height="280"></canvas></div>
+
+<h2 class="sec">Who's Talking? Party Breakdown of Press Mentions</h2>
+<div class="g2">
+<div class="chart-card"><canvas id="partyChart" height="200"></canvas></div>
+<div class="chart-card" id="topMembersCard"><div class="chart-title">Top Members Mentioning Foreign Clients</div><div id="topMembersList"></div></div>
+</div>
+
+<h2 class="sec">Top Lobbying Firms 2025 — Foreign Client Exposure</h2>
+<div class="chart-card"><canvas id="firmChart" height="300"></canvas></div>
+</div>
+
+<!-- ═══ ANALYSIS ═══ -->
+<div id="tab-analysis" class="hidden">
+<h2 class="sec">State-Level Engagement</h2>
+<div class="g2" id="stateCards"></div>
+<h2 class="sec">Top 25 Spenders — Year-over-Year</h2>
+<div class="chart-card"><canvas id="spenderTrendsChart" height="400"></canvas></div>
+</div>
+
+<!-- ═══ FINDINGS ═══ -->
+<div id="tab-findings" class="hidden">
+<h2 class="sec">Key Findings</h2>
+<div class="g3" id="findingsGrid"></div>
+<div id="findingDetail"></div>
+</div>
+
+<!-- ═══ EXPLORER ═══ -->
+<div id="tab-explorer" class="hidden">
+<h2 class="sec">Data Explorer</h2>
+<div class="sbar"><select id="searchType"><option value="press">Press Releases</option><option value="lobbying">Lobbying Activities</option><option value="client">Client Profile</option><option value="member">Member Profile</option><option value="revolving">Revolving Door</option></select><select id="yearFilter"><option value="">All</option><option value="2026">2026</option><option value="2025" selected>2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option></select><input id="searchInput" placeholder="Search..." onkeydown="if(event.key==='Enter')doSearch()"><button class="sbtn" onclick="doSearch()">Search</button></div>
+<div id="searchResults"></div>
+</div>
+</main>
+
+<script>
+const D='http://127.0.0.1:5001/api',A='http://127.0.0.1:5003/api';
+const fmt=n=>n>=1e6?'$'+(n/1e6).toFixed(1)+'M':n>=1e3?'$'+(n/1e3).toFixed(0)+'K':'$'+n;
+const esc=s=>{const d=document.createElement('div');d.textContent=s;return d.innerHTML};
+const COLORS={NIPPON:'#2A9D8F',TENCENT:'#E63946',HANWHA:'#457B9D','KOREA ZINC':'#6A4C93'};
+
+// Health check
+Promise.all([
+  fetch(`${D}/health`).then(r=>r.json()).catch(()=>null),
+  fetch(`${A}/analysis/foreign_quarterly.json`).then(r=>r.json()).catch(()=>null)
+]).then(([h,a])=>{
+  const ok=h?.status==='ok';
+  document.getElementById('dot').style.background=ok?'#2A9D8F':'#E63946';
+  document.getElementById('stxt').style.color=ok?'#2A9D8F':'#888';
+  document.getElementById('stxt').textContent=ok?(a?'DB + Analysis Connected':'DB Connected, Analysis offline'):'Servers offline';
+});
+
+// ── Load & render charts ────────────────────────────────────────────────
+Chart.defaults.color='#888';Chart.defaults.borderColor='#1E1E22';Chart.defaults.font.family="'IBM Plex Sans',sans-serif";
+
+// 1. Quarterly foreign spend
+fetch(`${A}/analysis/foreign_quarterly.json`).then(r=>r.json()).then(data=>{
+  const clients=Object.keys(data);
+  const allQ=new Set();clients.forEach(c=>data[c].forEach(d=>allQ.add(d.quarter)));
+  const labels=[...allQ].sort();
+  new Chart(document.getElementById('quarterlyChart'),{type:'line',data:{
+    labels,datasets:clients.map(c=>({label:c,data:labels.map(q=>{const d=data[c].find(x=>x.quarter===q);return d?d.spend:0}),borderColor:COLORS[c]||'#888',backgroundColor:(COLORS[c]||'#888')+'22',tension:.3,fill:true,pointRadius:2}))
+  },options:{responsive:true,plugins:{legend:{position:'bottom',labels:{boxWidth:12,padding:15}}},scales:{y:{ticks:{callback:v=>fmt(v)}}}}});
+}).catch(()=>{});
+
+// 2. Press vs lobbying (Nippon Steel)
+fetch(`${A}/analysis/press_vs_lobbying.json`).then(r=>r.json()).then(data=>{
+  const ns=data['Nippon Steel']||[];
+  new Chart(document.getElementById('pressVsLobbyChart'),{type:'bar',data:{
+    labels:ns.map(d=>d.quarter),
+    datasets:[
+      {label:'Lobbying Spend',data:ns.map(d=>d.lobbying_spend),backgroundColor:'#2A9D8F88',yAxisID:'y'},
+      {label:'Press Mentions',data:ns.map(d=>d.press_mentions),type:'line',borderColor:'#E63946',pointBackgroundColor:'#E63946',yAxisID:'y1',tension:.3}
+    ]
+  },options:{responsive:true,plugins:{legend:{position:'bottom',labels:{boxWidth:12}}},scales:{y:{position:'left',ticks:{callback:v=>fmt(v)}},y1:{position:'right',grid:{display:false}}}}});
+}).catch(()=>{});
+
+// 3. Revolving door depth
+fetch(`${A}/analysis/revolving_door.json`).then(r=>r.json()).then(data=>{
+  const clients=Object.keys(data);
+  // Total positions bar
+  new Chart(document.getElementById('rdChart'),{type:'bar',data:{
+    labels:clients,datasets:[{label:'Former Gov Officials',data:clients.map(c=>data[c].total_positions),backgroundColor:clients.map(c=>COLORS[c]||'#888')}]
+  },options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}}}});
+  // Category breakdown
+  const allCats=new Set();clients.forEach(c=>Object.keys(data[c].categories).forEach(k=>allCats.add(k)));
+  const cats=[...allCats];
+  new Chart(document.getElementById('rdCategoryChart'),{type:'bar',data:{
+    labels:cats,datasets:clients.map(c=>({label:c,data:cats.map(cat=>data[c].categories[cat]||0),backgroundColor:COLORS[c]||'#888'}))
+  },options:{responsive:true,plugins:{legend:{position:'bottom',labels:{boxWidth:12}}},scales:{x:{stacked:true},y:{stacked:true}}}});
+}).catch(()=>{});
+
+// 4. Issue breakdown
+fetch(`${A}/analysis/issue_breakdown.json`).then(r=>r.json()).then(data=>{
+  const allCodes=new Set();Object.values(data).forEach(arr=>arr.forEach(i=>allCodes.add(i.code)));
+  const codes=[...allCodes].slice(0,12);
+  const clients=Object.keys(data);
+  new Chart(document.getElementById('issueChart'),{type:'bar',data:{
+    labels:codes.map(c=>{const item=Object.values(data).flat().find(i=>i.code===c);return item?item.name||c:c}),
+    datasets:clients.map(c=>({label:c,data:codes.map(code=>{const i=data[c].find(x=>x.code===code);return i?i.count:0}),backgroundColor:COLORS[c]||'#888'}))
+  },options:{responsive:true,plugins:{legend:{position:'bottom',labels:{boxWidth:12}}},scales:{x:{ticks:{maxRotation:45}}}}});
+}).catch(()=>{});
+
+// 5. Party breakdown
+fetch(`${A}/analysis/party_press.json`).then(r=>r.json()).then(data=>{
+  const companies=Object.keys(data);
+  let dTotal=0,rTotal=0;
+  companies.forEach(c=>{data[c].by_party.forEach(p=>{if(p.party==='Democrat')dTotal+=p.mentions;if(p.party==='Republican')rTotal+=p.mentions})});
+  new Chart(document.getElementById('partyChart'),{type:'doughnut',data:{
+    labels:['Democrat','Republican'],datasets:[{data:[dTotal,rTotal],backgroundColor:['#457B9D','#E63946'],borderWidth:0}]
+  },options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
+  // Top members
+  const allMembers=[];companies.forEach(c=>{(data[c].top_members||[]).forEach(m=>{m.company=c;allMembers.push(m)})});
+  allMembers.sort((a,b)=>b.mentions-a.mentions);
+  const ml=document.getElementById('topMembersList');
+  allMembers.slice(0,12).forEach(m=>{
+    const cls=m.party==='Republican'?'member-r':'member-d';
+    ml.innerHTML+=`<div style="display:flex;justify-content:space-between;align-items:center;padding:4px 0;border-bottom:1px solid #1A1A1E"><span class="${cls}">${esc(m.name)} (${m.state})</span><span style="font-size:11px;color:#666">${m.mentions} mentions · ${m.company}</span></div>`;
+  });
+}).catch(()=>{});
+
+// 6. Firm market share
+fetch(`${A}/analysis/firm_market_share.json`).then(r=>r.json()).then(data=>{
+  new Chart(document.getElementById('firmChart'),{type:'bar',data:{
+    labels:data.slice(0,15).map(d=>d.firm.length>30?d.firm.slice(0,28)+'…':d.firm),
+    datasets:[{label:'2025 Income',data:data.slice(0,15).map(d=>d.income),backgroundColor:data.slice(0,15).map(d=>d.has_foreign_clients?'#E9C46A':'#333')}]
+  },options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false},tooltip:{callbacks:{label:i=>`${fmt(i.raw)}${data[i.dataIndex].has_foreign_clients?' ⚠ Foreign clients: '+data[i.dataIndex].foreign_clients.join(', '):''}`}}},scales:{x:{ticks:{callback:v=>fmt(v)}}}}});
+}).catch(()=>{});
+
+// 7. State engagement
+fetch(`${A}/analysis/state_engagement.json`).then(r=>r.json()).then(data=>{
+  const el=document.getElementById('stateCards');
+  Object.entries(data).forEach(([company,states])=>{
+    if(!states.length)return;
+    let h=`<div class="card"><div class="chart-title">${esc(company)} — State Engagement</div>`;
+    states.slice(0,10).forEach(s=>{
+      const max=states[0].mentions;
+      h+=`<div class="bar-h"><div class="label">${s.state}</div><div class="bar" style="width:${s.mentions/max*100}%;background:${COLORS[company]||'#888'}"></div><div class="val">${s.mentions} mentions · ${s.members} members</div></div>`;
+    });
+    el.innerHTML+=h+'</div>';
+  });
+}).catch(()=>{});
+
+// 8. Spender trends
+fetch(`${A}/analysis/spender_trends.json`).then(r=>r.json()).then(data=>{
+  const years=[2022,2023,2024,2025];
+  const palette=['#E63946','#457B9D','#2A9D8F','#E9C46A','#6A4C93','#F4A261','#264653','#D62828','#023E8A','#606C38'];
+  new Chart(document.getElementById('spenderTrendsChart'),{type:'line',data:{
+    labels:years,datasets:data.slice(0,10).map((d,i)=>({label:d.client.length>25?d.client.slice(0,23)+'…':d.client,data:years.map(y=>{const yd=d.yearly.find(x=>x.year===y);return yd?yd.spend:0}),borderColor:palette[i%palette.length],tension:.3,pointRadius:3,borderWidth:2}))
+  },options:{responsive:true,plugins:{legend:{position:'bottom',labels:{boxWidth:10,font:{size:10}}}},scales:{y:{ticks:{callback:v=>fmt(v)}}}}});
+}).catch(()=>{});
+
+// ── Findings tab ────────────────────────────────────────────────────────
+const F=[
+{id:1,tag:"REVOLVING DOOR",color:"#E63946",title:"McEntee: Trump's Body Man Lobbying to Delist Tencent from Pentagon Blacklist",country:"China",spend:7250000,client:"TENCENT",
+summary:'John McEntee — Trump\'s "body man" and Director of Presidential Personnel — registered as a first-time lobbyist in July 2025 for Tencent America. He earned $400K lobbying to remove Tencent from the Pentagon\'s 1260H blacklist (a Biden-era designation linking Tencent to the Chinese military). Tencent assembled a team including former Sen. David Vitter, Bryan Lanza, and Obama\'s IP czar Daniel Marti.',
+verified:['McEntee identity confirmed via LegiStorm, Washington Examiner, Yahoo Finance (Sep-Oct 2025)','Mercury lobbyist identified as former Sen. David Vitter (R-LA, served 2005-2017)','Pentagon blacklist: Biden placed Tencent on 1260H list January 2025 as one of last actions']},
+{id:2,tag:"SAY VS. PAY",color:"#457B9D",title:"Former Deputy NSA Lobbies for Hanwha — While Cotton Praises Their $1.3B Deal",country:"S. Korea",spend:7550000,client:"HANWHA",
+summary:'Hanwha Aerospace employs a former Deputy National Security Advisor (who also served as Sen. Cotton\'s Foreign Policy Advisor) as a lobbyist. Cotton publicly praised Hanwha\'s $1.3B Pine Bluff Arsenal munitions deal, saying "I worked with Secretary Hegseth to secure this." Sen. Young spoke at a Hanwha shipyard — then Hanwha hired Young\'s former Economic Policy Advisor.',
+verified:['Pine Bluff deal confirmed: $1.3B enhanced use lease, ~200 jobs, 155mm shells (U.S. Army release, Jan 28, 2026)','Cotton quote verified: "I\'m pleased to have worked with Secretary Hegseth" (cotton.senate.gov)']},
+{id:3,tag:"DUAL CLIENT",color:"#E9C46A",title:"One Lobbyist Reps Both Nippon Steel AND Hanwha Through Ballard Partners",country:"Multiple",spend:20210000,client:"BALLARD",
+summary:'A Ballard Partners lobbyist — former Special Assistant to the President for Trade & Manufacturing Policy — simultaneously represents both Nippon Steel and Hanwha Q Cells. One former WH trade official, two foreign clients with overlapping interests. Ballard also reps Korea Zinc — $20M+ combined.',
+verified:[]},
+{id:4,tag:"REVOLVING DOOR",color:"#2A9D8F",title:"Dick Gephardt + McConnell & Schumer Chiefs of Staff Lobby for Nippon Steel",country:"Japan",spend:8170000,client:"NIPPON STEEL",
+summary:'Dick Gephardt (House Majority Leader 1989-1995) is personally registered as a Nippon Steel lobbyist. The Akin Gump team includes chiefs of staff to BOTH McConnell and Schumer, a USTR chief counsel, and a second former Member of Congress (2013-2022).',
+verified:['Gephardt confirmed: "Member of Congress, 1977-2005" in LDA filing']},
+{id:5,tag:"GOV EQUITY",color:"#6A4C93",title:"Korea Zinc Lobbies While Getting Taxpayer Equity Stakes",country:"S. Korea",spend:4490000,client:"KOREA ZINC",summary:'$4.49M lobbying on critical minerals while Trump admin takes equity stakes via DPA.',verified:[]},
+{id:6,tag:"DATA",color:"#888",title:"$180M Anomalous Filing — LDA Integrity Gap",country:"?",spend:180000000,client:"LOC",summary:'$180M from unknown entity — 39x larger than next spender. LDA data not validated.',verified:[]}
+];
+const fg=document.getElementById('findingsGrid');
+F.forEach(f=>{
+  const el=document.createElement('div');el.className='card';el.style.cursor='pointer';
+  el.onclick=()=>showFinding(f);
+  el.innerHTML=`<div style="display:flex;justify-content:space-between;margin-bottom:8px"><span class="tg" style="background:${f.color}">${f.tag}</span><span class="bdg">${f.country}</span></div><div style="font-size:14px;font-weight:600;line-height:1.4;margin-bottom:6px">${f.title}</div><div class="mono" style="font-size:11px;color:#666">${fmt(f.spend)}</div>`;
+  fg.appendChild(el);
+});
+function showFinding(f){
+  const d=document.getElementById('findingDetail');
+  let h=`<div class="card" style="margin-top:16px;cursor:default"><div style="display:flex;gap:10px;margin-bottom:12px"><span class="tg" style="background:${f.color}">${f.tag}</span><span class="bdg">${f.country}</span><span class="mono" style="font-size:11px;color:#666">${fmt(f.spend)}</span></div><h3 style="font-family:'DM Serif Display',serif;font-size:18px;margin-bottom:12px">${f.title}</h3><p style="font-size:13px;line-height:1.7;color:#BBB;margin-bottom:12px">${f.summary}</p>`;
+  f.verified.forEach(v=>h+=`<div class="verified">${esc(v)}</div>`);
+  h+=`</div>`;d.innerHTML=h;d.scrollIntoView({behavior:'smooth'});
+}
+
+// ── Tab switching ───────────────────────────────────────────────────────
+function showTab(n,b){['overview','analysis','findings','explorer'].forEach(t=>document.getElementById('tab-'+t).classList.toggle('hidden',t!==n));document.querySelectorAll('.nb').forEach(x=>x.classList.remove('on'));if(b)b.classList.add('on')}
+
+// ── Explorer (same as before) ───────────────────────────────────────────
+async function doSearch(){const type=document.getElementById('searchType').value,q=document.getElementById('searchInput').value.trim(),year=document.getElementById('yearFilter').value,out=document.getElementById('searchResults');if(!q&&type!=='revolving')return;out.innerHTML='<div style="color:#555;padding:20px">Searching...</div>';try{let url;const eq=encodeURIComponent(q);if(type==='press')url=`${D}/search_press?q=${eq}&limit=30${year?'&year='+year:''}`;else if(type==='lobbying')url=`${D}/search_lobbying?q=${eq}&limit=30`;else if(type==='client')url=`${D}/client_profile?client=${eq}`;else if(type==='member')url=`${D}/member_profile?member=${eq}`;else if(type==='revolving')url=`${D}/revolving_door?limit=50`;const d=await(await fetch(url)).json();renderResults(type,d,q)}catch(e){out.innerHTML='<div style="background:rgba(230,57,70,.08);border:1px solid rgba(230,57,70,.2);border-radius:6px;padding:10px;font-size:12px;color:#E8A0A0">Server not connected. Run server.py on port 5001.</div>'}}
+function renderResults(type,data,query){const out=document.getElementById('searchResults');let h='';
+if(type==='press'&&Array.isArray(data)){data.forEach(r=>{const ex=(r.excerpt||'').replace(/>>>/g,'<mark>').replace(/<<</g,'</mark>');const pc=r.party==='Republican'?'#E63946':'#457B9D';h+=`<div class="rc"><div style="display:flex;justify-content:space-between;margin-bottom:4px"><span style="font-size:12px;color:#888">${r.date}</span><span style="font-size:11px;color:${pc};font-weight:600">${esc(r.member_name)} (${(r.party||'')[0]}-${r.state})</span></div><div style="font-size:13px;font-weight:600;margin-bottom:4px">${esc(r.title)}</div><div style="font-size:12px;color:#888;line-height:1.5">${ex}</div></div>`})}
+else if(type==='lobbying'&&Array.isArray(data)){data.forEach(r=>h+=`<div class="rc"><div style="font-size:13px;font-weight:600;color:#CCC">${esc(r.registrant_name)} → ${esc(r.client_name)}</div><div style="font-size:12px;color:#888;margin-top:4px">${esc((r.description||'').slice(0,200))}</div><div class="mono" style="font-size:11px;color:#555;margin-top:4px">${r.filing_year}-${r.filing_period} · ${r.issue_code} · ${fmt(r.income||0)}</div></div>`)}
+else if(type==='client'&&data.client_name){h+=`<div class="rc" style="padding:20px"><h3 style="font-family:'DM Serif Display',serif;font-size:20px;margin-bottom:8px">${esc(data.client_name)}</h3><div style="font-size:12px;color:#888;margin-bottom:12px">Senate: ${data.senate_filings} · House: ${data.house_filings} · Income: ${fmt(data.total_income)}</div>`;if(data.registrants?.length)h+=`<div class="sh">Firms</div><div style="margin-bottom:12px">${data.registrants.map(r=>`<span style="background:#1A1A1E;border:1px solid #222;border-radius:4px;padding:3px 8px;font-size:11px;color:#AAA;display:inline-block;margin:2px">${esc(r)}</span>`).join('')}</div>`;if(data.issues?.length){h+=`<div class="sh">Issues</div>`;data.issues.slice(0,10).forEach(i=>h+=`<div class="bar-h"><div class="label mono" style="color:#E63946">${i.issue_code}</div><div class="bar" style="width:${i.count/data.issues[0].count*100}%;background:#2A9D8F"></div><div class="val">${i.issue_name||''} (${i.count})</div></div>`)}if(data.lobbyists?.filter(l=>l.covered_position).length){h+=`<div class="sh" style="color:#E9C46A;margin-top:16px">⚡ Revolving Door</div>`;data.lobbyists.filter(l=>l.covered_position).slice(0,8).forEach(l=>h+=`<div class="rd-card"><div class="rd-name">${esc(l.name||'(unnamed)')}</div><div class="rd-pos">${esc(l.covered_position)}</div></div>`)}h+=`</div>`}
+else if(type==='member'&&Array.isArray(data)){data.forEach(m=>{const pc=m.party==='Republican'?'#E63946':'#457B9D';h+=`<div class="rc"><h3 style="font-size:15px;margin-bottom:6px">${esc(m.member_name)} <span style="color:${pc}">(${(m.party||'')[0]}-${m.state})</span></h3><div style="font-size:12px;color:#888">${m.total_releases} releases · Topics: ${(m.top_topics||[]).slice(0,8).map(t=>t.word).join(', ')}</div></div>`})}
+else if(type==='revolving'&&Array.isArray(data)){data.slice(0,30).forEach(r=>{h+=`<div class="rc"><div style="font-size:13px;font-weight:600">${esc(r.name)}</div><div style="font-size:11px;color:#E9C46A;margin-top:4px">${esc((r.covered_positions||[]).join(' · '))}</div><div style="font-size:11px;color:#666;margin-top:2px">Clients: ${(r.clients||[]).slice(0,3).join(', ')} · ${fmt(r.total_income)}</div></div>`})}
+out.innerHTML=h||'<div style="color:#555;padding:20px">No results.</div>'}
+</script>
+</body></html>
