@@ -1,0 +1,788 @@
+{
+  "client": "HANWHA",
+  "filings": [
+    {
+      "filing_uuid": "e18636f2-5dd4-4e34-8347-55f1d35cfb25",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "HARVEY RUN STRATEGIES LLC",
+      "income": 10000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "6c6d9b02-64ac-4511-b324-0ff64b0ff6d1",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "THE NICKLES GROUP, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "9f6d5c82-c6ac-491e-8ccf-8f40f3e79334",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "ALVA ELLIOTT PARTNERS, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "0d9de853-e6e3-412e-a585-13e6d3d0ba6e",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+      "income": 80000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "8661bac5-f274-430a-8daa-20cd3c3eed89",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "HANWHA Q CELLS AMERICA INC.",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Chief of Staff, Office of Senator Robert Torricelli; Chief of Staff, Office of Senator Joe Biden; Chief of Staff, Office of Senator Robert Menendez; Staff Director, U.S. Senate Committee on Foreign Relations"
+        },
+        {
+          "name": "",
+          "covered_position": "Chief of Staff, Office of Senator Robert Torricelli; Chief of Staff, Office of Senator Joe Biden; Chief of Staff, Office of Senator Robert Menendez; Staff Director, U.S. Senate Committee on Foreign Relations"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "9226e3f4-a5b3-444a-bce6-116b136bc4f2",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "BOUNDARY STONE PARTNERS",
+      "income": 210000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "2c03a62a-d020-45cc-99cf-0320675074d8",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Member of the U.S. House of Representatives; Intern, Rep. Jerry Moran; Special Asst, Office of Counternarcotics, U.S. Dept of Defense"
+        },
+        {
+          "name": "",
+          "covered_position": "Minority Staff Director/Clerk, Majority Staff Director/Clerk, Appropriations Subcommittee on Commerce, Justice, Science, & Related Agencies; Legislative Assistant, Legislative Correspondent, Sen. Richard Shelby"
+        },
+        {
+          "name": "",
+          "covered_position": "Chief of Staff: Rep. Greg Murphy, Rep. Denver Riggleman, Rep. Kevin Yoder, Rep. Trey Radel; Deputy Chief of Staff, Communications Director: Rep. Aaron Schock; Press Secretary, Legislative Assistant, Legislative Correspondent: Rep. Christopher Shays"
+        },
+        {
+          "name": "",
+          "covered_position": "Member of the U.S. House of Representatives; Intern, Rep. Jerry Moran; Special Asst, Office of Counternarcotics, U.S. Dept of Defense"
+        },
+        {
+          "name": "",
+          "covered_position": "Minority Staff Director/Clerk, Majority Staff Director/Clerk, Appropriations Subcommittee on Commerce, Justice, Science, & Related Agencies; Legislative Assistant, Legislative Correspondent, Sen. Richard Shelby"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "00a20fc4-7e80-4b44-b657-c3a353ae5183",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "DLA PIPER LLP (US)",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Senior Policy Advisor, Rep. Charles Boustany; Senior Policy Advisor, Rep.Dennis Ross; Senior Policy Advisor, Rep. John Sullivan; Legislative Assistant, Rep. Cliff Stearns; Legislative Correspondent, Rep. Dana Rohrabacher"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "4bf4cf40-ca7e-4a28-ad02-30640331455c",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "HARVEY RUN STRATEGIES LLC",
+      "income": 10000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "d220fb4e-a805-4f42-b99f-c636c3fa4b6f",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "THE NICKLES GROUP, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "U.S. Rep. Trent Franks, Legislative Director; U.S. Rep. Trent Franks, Legislative Assistant / Staff Assistant; House Small Business Committee, Intern"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "7839e945-ba07-4140-bc6f-ec7ccdfdf0b5",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+      "income": 140000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "ae78687a-75f7-4d2d-b252-892f282159d2",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "ALVA ELLIOTT PARTNERS, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "7fa9d616-f611-4195-87b0-9f1614b731cd",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+      "income": 30000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Legislative Assistant, U.S. Senator Evan Bayh"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "35201c0a-391c-489e-8be1-662619b0db93",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "DLA PIPER LLP (US)",
+      "income": 120000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "b94f3d6d-d9da-4e21-b196-ebabd90191dc",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "BOUNDARY STONE PARTNERS",
+      "income": 210000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "d16b6bde-1947-4d8e-82f7-138d12ae17ec",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "HANWHA Q CELLS AMERICA INC.",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "00daa859-de5e-4dcf-b9d5-845e31f69ae3",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "BL PARTNERS GROUP, LLC",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "d09ddc62-5261-4d35-b981-0d36cbfd74a9",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "OXFORD STRATEGIES LLC-MD",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "a79461b8-6d91-4cdb-981e-66d84b7d9671",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "OXFORD STRATEGIES LLC-MD",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "aa846395-ef74-4cdd-b0ff-325bedb7707e",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "BL PARTNERS GROUP, LLC",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "204a1f59-2878-4c1a-ae0d-9392a09c0398",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "OXFORD STRATEGIES LLC-MD",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "526fd700-7628-45f8-9531-b3d15a109972",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "HARVEY RUN STRATEGIES LLC",
+      "income": 10000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "c0d8f26b-d3dd-45a6-8aff-8286e78f3cb3",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "OXFORD STRATEGIES LLC-MD",
+      "income": 15000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+        },
+        {
+          "name": "",
+          "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "5f0629aa-b734-4831-9923-fa7d99a69ead",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "THE NICKLES GROUP, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "e2c72576-a3da-4b39-9dc6-e59e8015802a",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "THE NICKLES GROUP, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "U.S. Rep. Trent Franks, Legislative Director; U.S. Rep. Trent Franks, Legislative Assistant / Staff Assistant; House Small Business Committee, Intern"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "90b03ad6-11d9-4fc1-8078-4ff7f5de7acc",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "OXFORD STRATEGIES LLC-MD",
+      "income": 15000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+        },
+        {
+          "name": "",
+          "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "c50d4c4f-b875-4aa9-a5d5-e13ade3e1806",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "MR. HAROLD CONNOLLY",
+      "income": 30000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+        },
+        {
+          "name": "",
+          "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+        },
+        {
+          "name": "",
+          "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "775bc8ca-c2a1-47ad-bacb-c1f4691a0838",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "ALVA ELLIOTT PARTNERS, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "7004b3bc-b32d-4dae-b358-c720cb6cfed6",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+      "income": 75000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "0a740b51-58f5-4edd-abdc-c9b0177efaa3",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "BL PARTNERS GROUP, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "3e0a4383-8878-46cc-8492-0b34b581e70b",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+      "income": 80000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Legislative Assistant, Legislative Correspondent, Senator Richard Shelby"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "adff2fb1-3dfb-4428-9f99-9909371fe87b",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "HARVEY RUN STRATEGIES LLC",
+      "income": 10000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "6cd92ddb-90cb-4f72-85ff-619499943234",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "THE NICKLES GROUP, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "d7969ee5-1c20-4c70-8808-015f0932c1c7",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "BOUNDARY STONE PARTNERS",
+      "income": 150000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "8fd446ef-aa92-49a1-a644-f154c55e03d1",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "DLA PIPER LLP (US)",
+      "income": 30000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "4a3c1390-5f26-4067-9960-f7b41718bfb8",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "HANWHA Q CELLS AMERICA INC.",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Senior Policy Advisor, Natl Economic Council, White House; Senior Advisor, Env. Protection Agency; Economic Dev. Director/Dep. State Director/Leg. Assistant/Leg. Aide/Leg. Correspondent/Staff Assistant, Sen. Bob Casey"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "1bf86d43-4533-4362-a34a-8e8ed0451cd3",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "THE NICKLES GROUP, LLC",
+      "income": 80000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "845c1c7f-90a5-4cb1-b240-56dddb94ff73",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Floor Assistant, Senate Republican Secretary (2012-2014); Cloakroom Assistant, Senate Republican Secretary (2008-2012); Floor Monitor, Sen. Arlen Specter (2006-2008)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "145f001c-e2d1-468b-bba7-ad32d70c7fc5",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "MR. HAROLD CONNOLLY",
+      "income": 30000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+        },
+        {
+          "name": "",
+          "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+        },
+        {
+          "name": "",
+          "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "51883c79-79f8-4fb5-9f26-110f09dbfc5d",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "OXFORD STRATEGIES LLC-MD",
+      "income": 15000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+        },
+        {
+          "name": "",
+          "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "385dd64c-c036-4c24-a2b2-7dc22157883c",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Floor Assistant, Senate Republican Secretary (2012-2014); Cloakroom Assistant, Senate Republican Secretary (2008-2012); Floor Monitor, Sen. Arlen Specter (2006-2008)"
+        },
+        {
+          "name": "",
+          "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "f6615f7d-fb65-445b-9e17-16fa17c7d95f",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "THE NICKLES GROUP, LLC",
+      "income": 80000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "(continued) U.S.. House Cmte on Oversight and Government Reform, Dep. GC, Parliamentarian, Professional Staff Member; U.S. Rep. Darrell Issa, Leg. Asst., Leg. Corr., Staff Asst., Intern"
+        },
+        {
+          "name": "",
+          "covered_position": "(continued) U.S. House Cmte on Oversight and Government Reform, Deputy General Counsel, Parliamentarian, Professional Staff Member; U.S. Rep. Darrell Issa, Leg. Asst., Leg. Corr., Staff Asst., Intern"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "8265e6c6-013a-446f-a8fe-a7be379a4f44",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "HARVEY RUN STRATEGIES LLC",
+      "income": 10000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "2e436b32-3f62-4226-9844-c12e062be155",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "ALVA ELLIOTT PARTNERS, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "00bf2d5c-d71c-45f4-9480-47a363b184a1",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "BL PARTNERS GROUP, LLC",
+      "income": 50000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "11b06e2e-d37a-4dbc-94c1-e85d10ff7521",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+      "income": 80000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "c8c195db-e2ef-466b-9cb7-4e6a9830b8cf",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "HANWHA Q CELLS AMERICA INC.",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "National Security Advisor to Senator Joni Ernst (note: this individual did not engage in contacts at the U.S. Senate)."
+        }
+      ]
+    },
+    {
+      "filing_uuid": "f1351609-59f4-4274-b7d5-68f60369c2fc",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "DLA PIPER LLP (US)",
+      "income": 30000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "1b0ca368-6819-4417-8ace-4fbe254892b6",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+      "income": 75000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "3e5d6c0f-c7e5-43f6-9ccc-40b78b3b13d9",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "BOUNDARY STONE PARTNERS",
+      "income": 150000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "a9ad41f6-6d63-44c1-aaf6-580e179814fc",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Minority Staff Director/Clerk, Majority Staff Director/Clerk, Appropriations Subcommittee on Commerce, Justice, Science, & Related Agencies; Legislative Assistant, Legislative Correspondent, Sen. Richard Shelby"
+        },
+        {
+          "name": "",
+          "covered_position": "Legislative Assistant, Legislative Correspondent, Senator Richard Shelby"
+        },
+        {
+          "name": "",
+          "covered_position": "Sr Adviser, Rep. Tony Cardenas; COS, Rep. Jasmine Crockett; COS, Sr Leg. Asst: Rep. Henry Cuellar; Associate, House Approps Homeland Security Subcommittee; Leg. Director, Rep. R. Krishnamoorthi; Leg. Asst, Leg. Aide, LC, Staff Asst: Rep. N. Velazquez"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "3b94b903-98f9-41b7-bdfb-a2452256ab1c",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "BL PARTNERS GROUP, LLC",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "b0bf3916-b534-4b1b-b93b-9bd1e19e3749",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "HARVEY RUN STRATEGIES LLC",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "a41230d8-0483-4518-a27e-3377ca3d275a",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "income": 50000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "ae798177-5949-4305-ab0c-03b54811296e",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "OXFORD STRATEGIES LLC-MD",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "def31e65-2113-4fc7-8985-795e3113971f",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "HANWHA Q CELLS AMERICA INC.",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "990d5e7c-9b51-47ab-8087-31ec6c6d42cf",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "DLA PIPER LLP (US)",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "b59e2022-5517-4d1d-9d83-5cf8c121b5d1",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "ALVA ELLIOTT PARTNERS, LLC",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "c01212ea-0a63-4371-af60-183a5df09143",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+      "income": 40000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Principal Deputy Asst Secretary, Treasury Dept; Economic Policy Adv, Sen. T. Young; Deputy Asst Secretary, Treasury Dept; Sr Policy Adv, Sr Professional Staff, Professional Staff, House Financial Services Committee; Leg. Correspondent, Sen. D. Heller"
+        },
+        {
+          "name": "",
+          "covered_position": "Principal Deputy Asst Secretary, Treasury Dept; Economic Policy Adv, Sen. T. Young; Deputy Asst Secretary, Treasury Dept; Sr Policy Adv, Sr Professional Staff, Professional Staff, House Financial Services Committee; Leg. Correspondent, Sen. D. Heller"
+        },
+        {
+          "name": "",
+          "covered_position": "Principal Deputy Asst Secretary, Treasury Dept; Economic Policy Adv, Sen. T. Young; Deputy Asst Secretary, Treasury Dept; Sr Policy Adv, Sr Professional Staff, Professional Staff, House Financial Services Committee; Leg. Correspondent, Sen. D. Heller"
+        },
+        {
+          "name": "",
+          "covered_position": "Principal Deputy Asst Secretary, Treasury Dept; Economic Policy Adv, Sen. T. Young; Deputy Asst Secretary, Treasury Dept; Sr Policy Adv, Sr Professional Staff, Professional Staff, House Financial Services Committee; Leg. Correspondent, Sen. D. Heller"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "79c3c027-e49e-4f70-9fdd-0d8f29271eac",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+      "income": 40000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Principal Deputy Asst Secretary, Treasury Dept; Economic Policy Adv, Sen. T. Young; Deputy Asst Secretary, Treasury Dept; Sr Policy Adv, Sr Professional Staff, Professional Staff, House Financial Services Committee; Leg. Correspondent, Sen. D. Heller"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "f4e5524d-04e2-418a-9461-e154330cbf1b",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "THE NICKLES GROUP, LLC",
+      "income": 40000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "5305c065-f8c0-4fd6-a02d-8f787dd35494",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "6597d917-5d83-40aa-b94e-daa583abdcd1",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "HANWHA AEROSPACE CO., LTD.",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "e5cab101-fbba-49a6-8871-10350c35659b",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "THE NICKLES GROUP, LLC",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Office of U.S. Senator Inhofe - Chief of Staff; Legislative Director; Legislative Assistant; Legislative Correspondent; Correspondence Coordinator"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "8f912ba5-0893-4076-b54a-cdf93f447dab",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "MISSION STRATEGIES LLC (ENERGY)",
+      "income": 150000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Professional Staff Member, Senate HSGAC"
+        },
+        {
+          "name": "",
+          "covered_position": "Principal Deputy Asst Secretary, DOE Office of Energy Efficiency and Renewable Energy; Sr. Advisor, Director of Energy Policy and Systems Analysis, Energy Dep't; Senior Counsel, Senate ENR Cmte"
+        },
+        {
+          "name": "",
+          "covered_position": "Legislative Aide, Sen. Chuck Schumer"
+        },
+        {
+          "name": "",
+          "covered_position": "Professional Staff Member, Senate HSGAC"
+        },
+        {
+          "name": "",
+          "covered_position": "Principal Deputy Asst Secretary, DOE Office of Energy Efficiency and Renewable Energy; Sr. Advisor, Director of Energy Policy and Systems Analysis, Energy Dep't; Senior Counsel, Senate ENR Cmte"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "536f5354-f4aa-4bcd-9e12-bcc68a35da42",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+      "income": 20000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "8ebab26c-447f-477b-b2e5-41a19ce0bf2f",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "THE NICKLES GROUP, LLC",
+      "income": 40000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "7717a4dd-05d9-4ae1-8b15-1071b6e15225",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "HANWHA ENERGY USA HOLDINGS CORPORATION",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Federal Energy Regulatory Commission: Commissioner's Advisor, Chief of Staff; US Senate Committee on Energy & Natural Resources: Professional Staff Member, Counsel, Deputy Staff Director"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "8840d331-cea3-446c-8114-6ac78b43ebe1",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "HANWHA ENERGY USA HOLDINGS CORPORATION",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    }
+  ],
+  "count": 118,
+  "total_income": 2705000.0,
+  "registrants": [
+    "ALVA ELLIOTT PARTNERS, LLC",
+    "BALLARD PARTNERS",
+    "BL PARTNERS GROUP, LLC",
+    "BOUNDARY STONE PARTNERS",
+    "DLA PIPER LLP (US)",
+    "HANWHA AEROSPACE CO., LTD.",
+    "HANWHA ENERGY USA HOLDINGS CORPORATION",
+    "HANWHA Q CELLS AMERICA INC.",
+    "HARVEY RUN STRATEGIES LLC",
+    "MISSION STRATEGIES LLC (ENERGY)",
+    "MR. HAROLD CONNOLLY",
+    "OXFORD STRATEGIES LLC-MD",
+    "POTOMAC INTERNATIONAL PARTNERS, INC.",
+    "THE NICKLES GROUP, LLC",
+    "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)"
+  ],
+  "years": [
+    2024,
+    2025,
+    2026
+  ]
+}

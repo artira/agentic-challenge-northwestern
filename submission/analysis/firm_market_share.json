@@ -1,0 +1,221 @@
+[
+  {
+    "firm": "LOC COMMUNITY ASSOCIATION",
+    "income": 180000000.0,
+    "clients": 1,
+    "filings": 9,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "BALLARD PARTNERS",
+    "income": 90700000.0,
+    "clients": 339,
+    "filings": 1072,
+    "has_foreign_clients": true,
+    "foreign_clients": [
+      "AKIN GUMP STRAUSS HAUER & FELD (ON BEHALF OF NIPPON STEEL CORPORATION)",
+      "HANWHA Q CELLS AMERICA INC.",
+      "KOREA ZINC COMPANY, LTD."
+    ]
+  },
+  {
+    "firm": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+    "income": 75865000.0,
+    "clients": 390,
+    "filings": 1253,
+    "has_foreign_clients": true,
+    "foreign_clients": [
+      "TENCENT AMERICA, LLC"
+    ]
+  },
+  {
+    "firm": "BGR GOVERNMENT AFFAIRS",
+    "income": 74750000.0,
+    "clients": 318,
+    "filings": 1136,
+    "has_foreign_clients": true,
+    "foreign_clients": [
+      "SAMSUNG ELECTRONICS AMERICA"
+    ]
+  },
+  {
+    "firm": "AKIN GUMP STRAUSS HAUER & FELD",
+    "income": 65360000.0,
+    "clients": 296,
+    "filings": 959,
+    "has_foreign_clients": true,
+    "foreign_clients": [
+      "NIPPON STEEL CORPORATION"
+    ]
+  },
+  {
+    "firm": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+    "income": 58080000.0,
+    "clients": 374,
+    "filings": 1318,
+    "has_foreign_clients": true,
+    "foreign_clients": [
+      "SAMSUNG SEMICONDUCTOR, INC."
+    ]
+  },
+  {
+    "firm": "HOLLAND & KNIGHT LLP",
+    "income": 56510000.0,
+    "clients": 346,
+    "filings": 1156,
+    "has_foreign_clients": true,
+    "foreign_clients": [
+      "SAMSUNG SDI AMERICA, INC."
+    ]
+  },
+  {
+    "firm": "MILLER STRATEGIES, LLC",
+    "income": 51230000.0,
+    "clients": 162,
+    "filings": 509,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "INVARIANT LLC",
+    "income": 48140000.0,
+    "clients": 209,
+    "filings": 720,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "THORN RUN PARTNERS",
+    "income": 32700000.0,
+    "clients": 260,
+    "filings": 906,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "CASSIDY & ASSOCIATES, INC.",
+    "income": 30770000.0,
+    "clients": 184,
+    "filings": 648,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "MERCURY PUBLIC AFFAIRS, LLC",
+    "income": 29180700.0,
+    "clients": 126,
+    "filings": 409,
+    "has_foreign_clients": true,
+    "foreign_clients": [
+      "KOREA ZINC COMPANY, LTD.",
+      "TENCENT AMERICA LLC"
+    ]
+  },
+  {
+    "firm": "MEHLMAN CONSULTING, INC.",
+    "income": 28410000.0,
+    "clients": 140,
+    "filings": 517,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "CROSSROADS STRATEGIES, LLC",
+    "income": 28340000.0,
+    "clients": 169,
+    "filings": 580,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "CONTINENTAL STRATEGY, LLC",
+    "income": 28161702.76,
+    "clients": 129,
+    "filings": 371,
+    "has_foreign_clients": true,
+    "foreign_clients": [
+      "SAMSUNG ELECTRONICS AMERICA"
+    ]
+  },
+  {
+    "firm": "FORBES-TATE",
+    "income": 26790000.0,
+    "clients": 142,
+    "filings": 502,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "CAPITOL COUNSEL LLC",
+    "income": 25970000.0,
+    "clients": 183,
+    "filings": 597,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "S-3 GROUP",
+    "income": 25050000.0,
+    "clients": 121,
+    "filings": 458,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "CHECKMATE GOVERNMENT RELATIONS",
+    "income": 24990500.0,
+    "clients": 90,
+    "filings": 239,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "STRATEGIC MARKETING INNOVATIONS",
+    "income": 24555000.0,
+    "clients": 189,
+    "filings": 691,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "SQUIRE PATTON BOGGS",
+    "income": 24180000.0,
+    "clients": 123,
+    "filings": 379,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "TIBER CREEK GROUP",
+    "income": 24155000.0,
+    "clients": 118,
+    "filings": 433,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "K&L GATES, LLP",
+    "income": 22050000.0,
+    "clients": 144,
+    "filings": 457,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "ALPINE GROUP PARTNERS, LLC.",
+    "income": 20180000.0,
+    "clients": 108,
+    "filings": 385,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  },
+  {
+    "firm": "TARPLIN, DOWNS & YOUNG, LLC",
+    "income": 19950000.0,
+    "clients": 78,
+    "filings": 290,
+    "has_foreign_clients": false,
+    "foreign_clients": []
+  }
+]

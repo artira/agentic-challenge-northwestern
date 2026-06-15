@@ -1,0 +1,757 @@
+[
+  {
+    "client": "STATE OF LOC NATION GLOBAL PUBLIC BENEFIT CORPORATION",
+    "total": 180000000.0,
+    "yearly": [
+      {
+        "year": 2024,
+        "spend": 0,
+        "filings": 4
+      },
+      {
+        "year": 2025,
+        "spend": 180000000.0,
+        "filings": 11
+      }
+    ]
+  },
+  {
+    "client": "QUALCOMM INCORPORATED",
+    "total": 26330000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 7300000.0,
+        "filings": 24
+      },
+      {
+        "year": 2023,
+        "spend": 5890000.0,
+        "filings": 27
+      },
+      {
+        "year": 2024,
+        "spend": 7320000.0,
+        "filings": 29
+      },
+      {
+        "year": 2025,
+        "spend": 4620000.0,
+        "filings": 28
+      },
+      {
+        "year": 2026,
+        "spend": 1200000.0,
+        "filings": 6
+      }
+    ]
+  },
+  {
+    "client": "COMCAST CORPORATION",
+    "total": 19306000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 5566500.0,
+        "filings": 165
+      },
+      {
+        "year": 2023,
+        "spend": 4524000.0,
+        "filings": 144
+      },
+      {
+        "year": 2024,
+        "spend": 4741500.0,
+        "filings": 156
+      },
+      {
+        "year": 2025,
+        "spend": 3664000.0,
+        "filings": 120
+      },
+      {
+        "year": 2026,
+        "spend": 810000.0,
+        "filings": 32
+      }
+    ]
+  },
+  {
+    "client": "PHARMACEUTICAL RESEARCH AND MANUFACTURERS OF AMERICA",
+    "total": 17957500.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 4840000.0,
+        "filings": 93
+      },
+      {
+        "year": 2023,
+        "spend": 3745000.0,
+        "filings": 85
+      },
+      {
+        "year": 2024,
+        "spend": 4032500.0,
+        "filings": 93
+      },
+      {
+        "year": 2025,
+        "spend": 4300000.0,
+        "filings": 90
+      },
+      {
+        "year": 2026,
+        "spend": 1040000.0,
+        "filings": 21
+      }
+    ]
+  },
+  {
+    "client": "ALTRIA CLIENT SERVICES LLC",
+    "total": 14881500.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 3258000.0,
+        "filings": 71
+      },
+      {
+        "year": 2023,
+        "spend": 3548000.0,
+        "filings": 84
+      },
+      {
+        "year": 2024,
+        "spend": 3508000.0,
+        "filings": 81
+      },
+      {
+        "year": 2025,
+        "spend": 3678000.0,
+        "filings": 85
+      },
+      {
+        "year": 2026,
+        "spend": 889500.0,
+        "filings": 20
+      }
+    ]
+  },
+  {
+    "client": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
+    "total": 13708749.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2723081.0,
+        "filings": 4
+      },
+      {
+        "year": 2023,
+        "spend": 3059885.0,
+        "filings": 4
+      },
+      {
+        "year": 2024,
+        "spend": 3324268.0,
+        "filings": 4
+      },
+      {
+        "year": 2025,
+        "spend": 3757105.0,
+        "filings": 4
+      },
+      {
+        "year": 2026,
+        "spend": 844410.0,
+        "filings": 1
+      }
+    ]
+  },
+  {
+    "client": "MICROSOFT CORPORATION",
+    "total": 13270000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2910000.0,
+        "filings": 73
+      },
+      {
+        "year": 2023,
+        "spend": 2870000.0,
+        "filings": 67
+      },
+      {
+        "year": 2024,
+        "spend": 3390000.0,
+        "filings": 70
+      },
+      {
+        "year": 2025,
+        "spend": 3290000.0,
+        "filings": 74
+      },
+      {
+        "year": 2026,
+        "spend": 810000.0,
+        "filings": 16
+      }
+    ]
+  },
+  {
+    "client": "T-MOBILE USA, INC.",
+    "total": 12596000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2822000.0,
+        "filings": 88
+      },
+      {
+        "year": 2023,
+        "spend": 2842000.0,
+        "filings": 85
+      },
+      {
+        "year": 2024,
+        "spend": 2937000.0,
+        "filings": 89
+      },
+      {
+        "year": 2025,
+        "spend": 3225000.0,
+        "filings": 86
+      },
+      {
+        "year": 2026,
+        "spend": 770000.0,
+        "filings": 20
+      }
+    ]
+  },
+  {
+    "client": "GILA RIVER INDIAN COMMUNITY",
+    "total": 11980000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 3150000.0,
+        "filings": 4
+      },
+      {
+        "year": 2023,
+        "spend": 2910000.0,
+        "filings": 4
+      },
+      {
+        "year": 2024,
+        "spend": 2780000.0,
+        "filings": 4
+      },
+      {
+        "year": 2025,
+        "spend": 2520000.0,
+        "filings": 4
+      },
+      {
+        "year": 2026,
+        "spend": 620000.0,
+        "filings": 1
+      }
+    ]
+  },
+  {
+    "client": "GILEAD SCIENCES, INC.",
+    "total": 11295000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2110000.0,
+        "filings": 36
+      },
+      {
+        "year": 2023,
+        "spend": 2360000.0,
+        "filings": 37
+      },
+      {
+        "year": 2024,
+        "spend": 2870000.0,
+        "filings": 44
+      },
+      {
+        "year": 2025,
+        "spend": 3150000.0,
+        "filings": 42
+      },
+      {
+        "year": 2026,
+        "spend": 805000.0,
+        "filings": 10
+      }
+    ]
+  },
+  {
+    "client": "ILLUMINA, INC.",
+    "total": 10845000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 6460000.0,
+        "filings": 28
+      },
+      {
+        "year": 2023,
+        "spend": 2728750.0,
+        "filings": 35
+      },
+      {
+        "year": 2024,
+        "spend": 651250.0,
+        "filings": 27
+      },
+      {
+        "year": 2025,
+        "spend": 785000.0,
+        "filings": 21
+      },
+      {
+        "year": 2026,
+        "spend": 220000.0,
+        "filings": 4
+      }
+    ]
+  },
+  {
+    "client": "GENERAL DYNAMICS",
+    "total": 10717500.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2220000.0,
+        "filings": 48
+      },
+      {
+        "year": 2023,
+        "spend": 2520000.0,
+        "filings": 59
+      },
+      {
+        "year": 2024,
+        "spend": 2702500.0,
+        "filings": 57
+      },
+      {
+        "year": 2025,
+        "spend": 2605000.0,
+        "filings": 56
+      },
+      {
+        "year": 2026,
+        "spend": 670000.0,
+        "filings": 14
+      }
+    ]
+  },
+  {
+    "client": "CHRO ASSOCIATION (FKA HR POLICY ASSOCIATION)",
+    "total": 10570000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 3390000.0,
+        "filings": 4
+      },
+      {
+        "year": 2023,
+        "spend": 5060000.0,
+        "filings": 5
+      },
+      {
+        "year": 2024,
+        "spend": 960000.0,
+        "filings": 4
+      },
+      {
+        "year": 2025,
+        "spend": 890000.0,
+        "filings": 4
+      },
+      {
+        "year": 2026,
+        "spend": 270000.0,
+        "filings": 1
+      }
+    ]
+  },
+  {
+    "client": "ORACLE CORPORATION",
+    "total": 10500000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2490000.0,
+        "filings": 41
+      },
+      {
+        "year": 2023,
+        "spend": 2480000.0,
+        "filings": 40
+      },
+      {
+        "year": 2024,
+        "spend": 2610000.0,
+        "filings": 41
+      },
+      {
+        "year": 2025,
+        "spend": 2360000.0,
+        "filings": 43
+      },
+      {
+        "year": 2026,
+        "spend": 560000.0,
+        "filings": 10
+      }
+    ]
+  },
+  {
+    "client": "NATIONAL ASSOCIATION OF BROADCASTERS",
+    "total": 10470000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2400000.0,
+        "filings": 38
+      },
+      {
+        "year": 2023,
+        "spend": 4265000.0,
+        "filings": 42
+      },
+      {
+        "year": 2024,
+        "spend": 2740000.0,
+        "filings": 39
+      },
+      {
+        "year": 2025,
+        "spend": 885000.0,
+        "filings": 38
+      },
+      {
+        "year": 2026,
+        "spend": 180000.0,
+        "filings": 6
+      }
+    ]
+  },
+  {
+    "client": "PHRMA",
+    "total": 10091050.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2045000.0,
+        "filings": 46
+      },
+      {
+        "year": 2023,
+        "spend": 2242500.0,
+        "filings": 56
+      },
+      {
+        "year": 2024,
+        "spend": 2411000.0,
+        "filings": 54
+      },
+      {
+        "year": 2025,
+        "spend": 2767550.0,
+        "filings": 53
+      },
+      {
+        "year": 2026,
+        "spend": 625000.0,
+        "filings": 10
+      }
+    ]
+  },
+  {
+    "client": "BUSINESS ROUNDTABLE",
+    "total": 9965000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2135000.0,
+        "filings": 32
+      },
+      {
+        "year": 2023,
+        "spend": 2180000.0,
+        "filings": 31
+      },
+      {
+        "year": 2024,
+        "spend": 2500000.0,
+        "filings": 34
+      },
+      {
+        "year": 2025,
+        "spend": 2490000.0,
+        "filings": 33
+      },
+      {
+        "year": 2026,
+        "spend": 660000.0,
+        "filings": 10
+      }
+    ]
+  },
+  {
+    "client": "APPLE INC.",
+    "total": 9960000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 1910000.0,
+        "filings": 24
+      },
+      {
+        "year": 2023,
+        "spend": 2810000.0,
+        "filings": 28
+      },
+      {
+        "year": 2024,
+        "spend": 2210000.0,
+        "filings": 21
+      },
+      {
+        "year": 2025,
+        "spend": 2380000.0,
+        "filings": 26
+      },
+      {
+        "year": 2026,
+        "spend": 650000.0,
+        "filings": 7
+      }
+    ]
+  },
+  {
+    "client": "APOLLO GLOBAL MANAGEMENT",
+    "total": 9840000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 1460000.0,
+        "filings": 4
+      },
+      {
+        "year": 2023,
+        "spend": 2100000.0,
+        "filings": 11
+      },
+      {
+        "year": 2024,
+        "spend": 4560000.0,
+        "filings": 9
+      },
+      {
+        "year": 2025,
+        "spend": 1350000.0,
+        "filings": 11
+      },
+      {
+        "year": 2026,
+        "spend": 370000.0,
+        "filings": 3
+      }
+    ]
+  },
+  {
+    "client": "RAI SERVICES COMPANY",
+    "total": 9770120.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2320040.0,
+        "filings": 67
+      },
+      {
+        "year": 2023,
+        "spend": 2456040.0,
+        "filings": 72
+      },
+      {
+        "year": 2024,
+        "spend": 2204040.0,
+        "filings": 62
+      },
+      {
+        "year": 2025,
+        "spend": 2330000.0,
+        "filings": 63
+      },
+      {
+        "year": 2026,
+        "spend": 460000.0,
+        "filings": 12
+      }
+    ]
+  },
+  {
+    "client": "FEDEX CORPORATION",
+    "total": 9440000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2030000.0,
+        "filings": 45
+      },
+      {
+        "year": 2023,
+        "spend": 2170000.0,
+        "filings": 50
+      },
+      {
+        "year": 2024,
+        "spend": 2260000.0,
+        "filings": 48
+      },
+      {
+        "year": 2025,
+        "spend": 2440000.0,
+        "filings": 52
+      },
+      {
+        "year": 2026,
+        "spend": 540000.0,
+        "filings": 11
+      }
+    ]
+  },
+  {
+    "client": "META PLATFORMS, INC.",
+    "total": 9421250.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2155000.0,
+        "filings": 47
+      },
+      {
+        "year": 2023,
+        "spend": 2217500.0,
+        "filings": 45
+      },
+      {
+        "year": 2024,
+        "spend": 2015000.0,
+        "filings": 41
+      },
+      {
+        "year": 2025,
+        "spend": 2371250.0,
+        "filings": 51
+      },
+      {
+        "year": 2026,
+        "spend": 662500.0,
+        "filings": 13
+      }
+    ]
+  },
+  {
+    "client": "PHARMACEUTICAL RESEARCH AND MANUFACTURERS OF AMERICA (PHRMA)",
+    "total": 9176250.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2276250.0,
+        "filings": 41
+      },
+      {
+        "year": 2023,
+        "spend": 2120000.0,
+        "filings": 30
+      },
+      {
+        "year": 2024,
+        "spend": 2320000.0,
+        "filings": 28
+      },
+      {
+        "year": 2025,
+        "spend": 1920000.0,
+        "filings": 23
+      },
+      {
+        "year": 2026,
+        "spend": 540000.0,
+        "filings": 5
+      }
+    ]
+  },
+  {
+    "client": "INDUSTRIAL ENERGY CONSUMERS OF AMERICA",
+    "total": 8875238.5,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 1265000.0,
+        "filings": 5
+      },
+      {
+        "year": 2023,
+        "spend": 4620000.0,
+        "filings": 4
+      },
+      {
+        "year": 2024,
+        "spend": 1520905.0,
+        "filings": 4
+      },
+      {
+        "year": 2025,
+        "spend": 1469333.5,
+        "filings": 4
+      }
+    ]
+  },
+  {
+    "client": "AMERICAN HEALTH CARE ASSOCIATION",
+    "total": 8569000.0,
+    "yearly": [
+      {
+        "year": 2022,
+        "spend": 2192000.0,
+        "filings": 43
+      },
+      {
+        "year": 2023,
+        "spend": 1904000.0,
+        "filings": 35
+      },
+      {
+        "year": 2024,
+        "spend": 1861000.0,
+        "filings": 38
+      },
+      {
+        "year": 2025,
+        "spend": 2202000.0,
+        "filings": 38
+      },
+      {
+        "year": 2026,
+        "spend": 410000.0,
+        "filings": 6
+      }
+    ]
+  }
+]

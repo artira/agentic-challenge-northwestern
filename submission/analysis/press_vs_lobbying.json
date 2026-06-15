@@ -1,0 +1,465 @@
+{
+  "Nippon Steel": [
+    {
+      "quarter": "2022-Q2",
+      "lobbying_spend": 0,
+      "press_mentions": 1
+    },
+    {
+      "quarter": "2022-first_quarter",
+      "lobbying_spend": 10000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-fourth_quarter",
+      "lobbying_spend": 50000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-second_quarter",
+      "lobbying_spend": 10000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-third_quarter",
+      "lobbying_spend": 50000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-Q2",
+      "lobbying_spend": 0,
+      "press_mentions": 6
+    },
+    {
+      "quarter": "2023-Q3",
+      "lobbying_spend": 0,
+      "press_mentions": 2
+    },
+    {
+      "quarter": "2023-Q4",
+      "lobbying_spend": 0,
+      "press_mentions": 20
+    },
+    {
+      "quarter": "2023-first_quarter",
+      "lobbying_spend": 50000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-fourth_quarter",
+      "lobbying_spend": 100000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-second_quarter",
+      "lobbying_spend": 50000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-third_quarter",
+      "lobbying_spend": 50000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-Q1",
+      "lobbying_spend": 0,
+      "press_mentions": 12
+    },
+    {
+      "quarter": "2024-Q2",
+      "lobbying_spend": 0,
+      "press_mentions": 17
+    },
+    {
+      "quarter": "2024-Q3",
+      "lobbying_spend": 0,
+      "press_mentions": 8
+    },
+    {
+      "quarter": "2024-Q4",
+      "lobbying_spend": 0,
+      "press_mentions": 14
+    },
+    {
+      "quarter": "2024-first_quarter",
+      "lobbying_spend": 340000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-fourth_quarter",
+      "lobbying_spend": 1710000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-second_quarter",
+      "lobbying_spend": 900000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-third_quarter",
+      "lobbying_spend": 1450000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-Q1",
+      "lobbying_spend": 0,
+      "press_mentions": 10
+    },
+    {
+      "quarter": "2025-Q2",
+      "lobbying_spend": 0,
+      "press_mentions": 17
+    },
+    {
+      "quarter": "2025-Q3",
+      "lobbying_spend": 0,
+      "press_mentions": 4
+    },
+    {
+      "quarter": "2025-first_quarter",
+      "lobbying_spend": 1830000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-fourth_quarter",
+      "lobbying_spend": 240000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-second_quarter",
+      "lobbying_spend": 1290000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-third_quarter",
+      "lobbying_spend": 330000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2026-Q1",
+      "lobbying_spend": 0,
+      "press_mentions": 2
+    },
+    {
+      "quarter": "2026-first_quarter",
+      "lobbying_spend": 170000.0,
+      "press_mentions": 0
+    }
+  ],
+  "Tencent": [
+    {
+      "quarter": "2022-Q1",
+      "lobbying_spend": 0,
+      "press_mentions": 2
+    },
+    {
+      "quarter": "2022-Q4",
+      "lobbying_spend": 0,
+      "press_mentions": 1
+    },
+    {
+      "quarter": "2022-first_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-fourth_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-second_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-third_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-first_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-fourth_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-second_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-third_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-first_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-fourth_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-second_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-third_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-Q2",
+      "lobbying_spend": 0,
+      "press_mentions": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "lobbying_spend": 0,
+      "press_mentions": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "lobbying_spend": 0,
+      "press_mentions": 1
+    },
+    {
+      "quarter": "2025-first_quarter",
+      "lobbying_spend": 200000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-fourth_quarter",
+      "lobbying_spend": 1565000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-second_quarter",
+      "lobbying_spend": 760000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-third_quarter",
+      "lobbying_spend": 1515000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2026-Q1",
+      "lobbying_spend": 0,
+      "press_mentions": 2
+    },
+    {
+      "quarter": "2026-first_quarter",
+      "lobbying_spend": 810000.0,
+      "press_mentions": 0
+    }
+  ],
+  "Hanwha": [
+    {
+      "quarter": "2022-first_quarter",
+      "lobbying_spend": 230000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-fourth_quarter",
+      "lobbying_spend": 240000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-second_quarter",
+      "lobbying_spend": 300000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-third_quarter",
+      "lobbying_spend": 240000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-first_quarter",
+      "lobbying_spend": 300000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-fourth_quarter",
+      "lobbying_spend": 390000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-second_quarter",
+      "lobbying_spend": 300000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-third_quarter",
+      "lobbying_spend": 320000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-Q2",
+      "lobbying_spend": 0,
+      "press_mentions": 3
+    },
+    {
+      "quarter": "2024-first_quarter",
+      "lobbying_spend": 400000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-fourth_quarter",
+      "lobbying_spend": 645000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-second_quarter",
+      "lobbying_spend": 660000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-third_quarter",
+      "lobbying_spend": 695000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-Q2",
+      "lobbying_spend": 0,
+      "press_mentions": 4
+    },
+    {
+      "quarter": "2025-Q3",
+      "lobbying_spend": 0,
+      "press_mentions": 3
+    },
+    {
+      "quarter": "2025-first_quarter",
+      "lobbying_spend": 650000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-fourth_quarter",
+      "lobbying_spend": 660000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-second_quarter",
+      "lobbying_spend": 615000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-third_quarter",
+      "lobbying_spend": 735000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2026-Q1",
+      "lobbying_spend": 0,
+      "press_mentions": 2
+    },
+    {
+      "quarter": "2026-first_quarter",
+      "lobbying_spend": 170000.0,
+      "press_mentions": 0
+    }
+  ],
+  "Korea Zinc": [
+    {
+      "quarter": "2022-first_quarter",
+      "lobbying_spend": 80000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-fourth_quarter",
+      "lobbying_spend": 90000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-second_quarter",
+      "lobbying_spend": 220000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2022-third_quarter",
+      "lobbying_spend": 40000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-first_quarter",
+      "lobbying_spend": 60000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-fourth_quarter",
+      "lobbying_spend": 100000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-second_quarter",
+      "lobbying_spend": 60000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2023-third_quarter",
+      "lobbying_spend": 50000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-first_quarter",
+      "lobbying_spend": 370000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-fourth_quarter",
+      "lobbying_spend": 320000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-second_quarter",
+      "lobbying_spend": 310000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2024-third_quarter",
+      "lobbying_spend": 380000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-first_quarter",
+      "lobbying_spend": 590000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-fourth_quarter",
+      "lobbying_spend": 1165000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-second_quarter",
+      "lobbying_spend": 522500.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2025-third_quarter",
+      "lobbying_spend": 1085000.0,
+      "press_mentions": 0
+    },
+    {
+      "quarter": "2026-Q1",
+      "lobbying_spend": 0,
+      "press_mentions": 3
+    },
+    {
+      "quarter": "2026-first_quarter",
+      "lobbying_spend": 1155000.0,
+      "press_mentions": 0
+    }
+  ]
+}

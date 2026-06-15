@@ -1,0 +1,148 @@
+{
+  "NIPPON STEEL": [
+    {
+      "code": "TRD",
+      "name": "Trade (domestic/foreign)",
+      "count": 25,
+      "income": 7930000.0
+    },
+    {
+      "code": "FIN",
+      "name": "Financial Institutions/Investments/Securities",
+      "count": 6,
+      "income": 120000.0
+    },
+    {
+      "code": "MAN",
+      "name": "Manufacturing",
+      "count": 1,
+      "income": 120000.0
+    }
+  ],
+  "TENCENT": [
+    {
+      "code": "MIA",
+      "name": "Media (information/publishing)",
+      "count": 24,
+      "income": 800000.0
+    },
+    {
+      "code": "TEC",
+      "name": "Telecommunications",
+      "count": 20,
+      "income": 4000000.0
+    },
+    {
+      "code": "GOV",
+      "name": "Government Issues",
+      "count": 15,
+      "income": 3450000.0
+    },
+    {
+      "code": "MAN",
+      "name": "Manufacturing",
+      "count": 7,
+      "income": 1240000.0
+    },
+    {
+      "code": "TRD",
+      "name": "Trade (domestic/foreign)",
+      "count": 4,
+      "income": 400000.0
+    },
+    {
+      "code": "CSP",
+      "name": "Consumer Issues/Safety/Products",
+      "count": 1,
+      "income": 200000.0
+    }
+  ],
+  "HANWHA": [
+    {
+      "code": "TRD",
+      "name": "Trade (domestic/foreign)",
+      "count": 72,
+      "income": 5670000.0
+    },
+    {
+      "code": "ENG",
+      "name": "Energy/Nuclear",
+      "count": 62,
+      "income": 3810000.0
+    },
+    {
+      "code": "TAX",
+      "name": "Taxation/Internal Revenue Code",
+      "count": 62,
+      "income": 5000000.0
+    },
+    {
+      "code": "DEF",
+      "name": "Defense",
+      "count": 36,
+      "income": 1140000.0
+    },
+    {
+      "code": "BUD",
+      "name": "Budget/Appropriations",
+      "count": 27,
+      "income": 690000.0
+    },
+    {
+      "code": "MAN",
+      "name": "Manufacturing",
+      "count": 24,
+      "income": 2730000.0
+    },
+    {
+      "code": "MAR",
+      "name": "Marine/Maritime/Boating/Fisheries",
+      "count": 4,
+      "income": 0
+    },
+    {
+      "code": "FUE",
+      "name": "Fuel/Gas/Oil",
+      "count": 2,
+      "income": 0
+    },
+    {
+      "code": "NAT",
+      "name": "Natural Resources",
+      "count": 2,
+      "income": 120000.0
+    }
+  ],
+  "KOREA ZINC": [
+    {
+      "code": "NAT",
+      "name": "Natural Resources",
+      "count": 14,
+      "income": 4490000.0
+    },
+    {
+      "code": "ENG",
+      "name": "Energy/Nuclear",
+      "count": 10,
+      "income": 2690000.0
+    },
+    {
+      "code": "ENV",
+      "name": "Environment/Superfund",
+      "count": 10,
+      "income": 2690000.0
+    },
+    {
+      "code": "TRD",
+      "name": "Trade (domestic/foreign)",
+      "count": 10,
+      "income": 2690000.0
+    },
+    {
+      "code": "TAX",
+      "name": "Taxation/Internal Revenue Code",
+      "count": 9,
+      "income": 2690000.0
+    }
+  ]
+}

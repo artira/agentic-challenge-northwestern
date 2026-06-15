@@ -1,0 +1,241 @@
+{
+  "Nippon Steel": {
+    "by_party": [
+      {
+        "party": "Democrat",
+        "mentions": 30,
+        "unique_members": 9
+      },
+      {
+        "party": "Republican",
+        "mentions": 13,
+        "unique_members": 11
+      }
+    ],
+    "top_members": [
+      {
+        "name": "Christopher R. Deluzio",
+        "party": "Democrat",
+        "state": "PA",
+        "mentions": 9
+      },
+      {
+        "name": "Frank J. Mrvan",
+        "party": "Democrat",
+        "state": "IN",
+        "mentions": 6
+      },
+      {
+        "name": "John Fetterman",
+        "party": "Democrat",
+        "state": "PA",
+        "mentions": 4
+      },
+      {
+        "name": "Summer L. Lee",
+        "party": "Democrat",
+        "state": "PA",
+        "mentions": 4
+      },
+      {
+        "name": "Tammy Duckworth",
+        "party": "Democrat",
+        "state": "IL",
+        "mentions": 2
+      },
+      {
+        "name": "Josh Hawley",
+        "party": "Republican",
+        "state": "MO",
+        "mentions": 2
+      },
+      {
+        "name": "Marcy Kaptur",
+        "party": "Democrat",
+        "state": "OH",
+        "mentions": 2
+      },
+      {
+        "name": "Daniel Meuser",
+        "party": "Republican",
+        "state": "PA",
+        "mentions": 2
+      },
+      {
+        "name": "Bill Cassidy",
+        "party": "Republican",
+        "state": "LA",
+        "mentions": 1
+      },
+      {
+        "name": "Eric A. \"Rick\" Crawford",
+        "party": "Republican",
+        "state": "AR",
+        "mentions": 1
+      }
+    ]
+  },
+  "Tencent": {
+    "by_party": [
+      {
+        "party": "Democrat",
+        "mentions": 5,
+        "unique_members": 5
+      },
+      {
+        "party": "Republican",
+        "mentions": 3,
+        "unique_members": 3
+      }
+    ],
+    "top_members": [
+      {
+        "name": "Richard Blumenthal",
+        "party": "Democrat",
+        "state": "CT",
+        "mentions": 1
+      },
+      {
+        "name": "Cory A. Booker",
+        "party": "Democrat",
+        "state": "NJ",
+        "mentions": 1
+      },
+      {
+        "name": "Suzan K. DelBene",
+        "party": "Democrat",
+        "state": "WA",
+        "mentions": 1
+      },
+      {
+        "name": "Darin LaHood",
+        "party": "Republican",
+        "state": "IL",
+        "mentions": 1
+      },
+      {
+        "name": "Rick Scott",
+        "party": "Republican",
+        "state": "FL",
+        "mentions": 1
+      },
+      {
+        "name": "Tommy Tuberville",
+        "party": "Republican",
+        "state": "AL",
+        "mentions": 1
+      },
+      {
+        "name": "Lori Trahan",
+        "party": "Democrat",
+        "state": "MA",
+        "mentions": 1
+      },
+      {
+        "name": "Mark R. Warner",
+        "party": "Democrat",
+        "state": "VA",
+        "mentions": 1
+      }
+    ]
+  },
+  "Hanwha": {
+    "by_party": [
+      {
+        "party": "Democrat",
+        "mentions": 7,
+        "unique_members": 6
+      },
+      {
+        "party": "Republican",
+        "mentions": 5,
+        "unique_members": 4
+      }
+    ],
+    "top_members": [
+      {
+        "name": "Tammy Duckworth",
+        "party": "Democrat",
+        "state": "IL",
+        "mentions": 2
+      },
+      {
+        "name": "Todd Young",
+        "party": "Republican",
+        "state": "IN",
+        "mentions": 2
+      },
+      {
+        "name": "Tammy Baldwin",
+        "party": "Democrat",
+        "state": "WI",
+        "mentions": 1
+      },
+      {
+        "name": "Tom Cotton",
+        "party": "Republican",
+        "state": "AR",
+        "mentions": 1
+      },
+      {
+        "name": "John Fetterman",
+        "party": "Democrat",
+        "state": "PA",
+        "mentions": 1
+      },
+      {
+        "name": "Jared F. Golden",
+        "party": "Democrat",
+        "state": "ME",
+        "mentions": 1
+      },
+      {
+        "name": "Marcy Kaptur",
+        "party": "Democrat",
+        "state": "OH",
+        "mentions": 1
+      },
+      {
+        "name": "Mark Kelly",
+        "party": "Democrat",
+        "state": "AZ",
+        "mentions": 1
+      },
+      {
+        "name": "Trent Kelly",
+        "party": "Republican",
+        "state": "MS",
+        "mentions": 1
+      },
+      {
+        "name": "Roger F. Wicker",
+        "party": "Republican",
+        "state": "MS",
+        "mentions": 1
+      }
+    ]
+  },
+  "Korea Zinc": {
+    "by_party": [
+      {
+        "party": "Democrat",
+        "mentions": 3,
+        "unique_members": 2
+      }
+    ],
+    "top_members": [
+      {
+        "name": "Martin Heinrich",
+        "party": "Democrat",
+        "state": "NM",
+        "mentions": 2
+      },
+      {
+        "name": "Jared Huffman",
+        "party": "Democrat",
+        "state": "CA",
+        "mentions": 1
+      }
+    ]
+  }
+}

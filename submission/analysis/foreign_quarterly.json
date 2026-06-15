@@ -1,0 +1,275 @@
+{
+  "NIPPON STEEL": [
+    {
+      "quarter": "2023-fourth_quarter",
+      "spend": 30000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2024-first_quarter",
+      "spend": 270000.0,
+      "filings": 3
+    },
+    {
+      "quarter": "2024-fourth_quarter",
+      "spend": 1710000.0,
+      "filings": 6
+    },
+    {
+      "quarter": "2024-second_quarter",
+      "spend": 900000.0,
+      "filings": 7
+    },
+    {
+      "quarter": "2024-third_quarter",
+      "spend": 1450000.0,
+      "filings": 4
+    },
+    {
+      "quarter": "2025-first_quarter",
+      "spend": 1830000.0,
+      "filings": 5
+    },
+    {
+      "quarter": "2025-fourth_quarter",
+      "spend": 240000.0,
+      "filings": 1
+    },
+    {
+      "quarter": "2025-second_quarter",
+      "spend": 1290000.0,
+      "filings": 3
+    },
+    {
+      "quarter": "2025-third_quarter",
+      "spend": 330000.0,
+      "filings": 1
+    },
+    {
+      "quarter": "2026-first_quarter",
+      "spend": 120000.0,
+      "filings": 1
+    }
+  ],
+  "TENCENT": [
+    {
+      "quarter": "2022-first_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2022-fourth_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2022-second_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2022-third_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2023-first_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2023-fourth_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2023-second_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2023-third_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2024-first_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2024-fourth_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2024-second_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2024-third_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2025-first_quarter",
+      "spend": 200000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2025-fourth_quarter",
+      "spend": 1565000.0,
+      "filings": 6
+    },
+    {
+      "quarter": "2025-second_quarter",
+      "spend": 760000.0,
+      "filings": 9
+    },
+    {
+      "quarter": "2025-third_quarter",
+      "spend": 1515000.0,
+      "filings": 7
+    },
+    {
+      "quarter": "2026-first_quarter",
+      "spend": 810000.0,
+      "filings": 4
+    }
+  ],
+  "HANWHA": [
+    {
+      "quarter": "2022-first_quarter",
+      "spend": 230000.0,
+      "filings": 4
+    },
+    {
+      "quarter": "2022-fourth_quarter",
+      "spend": 240000.0,
+      "filings": 4
+    },
+    {
+      "quarter": "2022-second_quarter",
+      "spend": 300000.0,
+      "filings": 5
+    },
+    {
+      "quarter": "2022-third_quarter",
+      "spend": 240000.0,
+      "filings": 4
+    },
+    {
+      "quarter": "2023-first_quarter",
+      "spend": 300000.0,
+      "filings": 3
+    },
+    {
+      "quarter": "2023-fourth_quarter",
+      "spend": 390000.0,
+      "filings": 7
+    },
+    {
+      "quarter": "2023-second_quarter",
+      "spend": 300000.0,
+      "filings": 3
+    },
+    {
+      "quarter": "2023-third_quarter",
+      "spend": 320000.0,
+      "filings": 7
+    },
+    {
+      "quarter": "2024-first_quarter",
+      "spend": 400000.0,
+      "filings": 6
+    },
+    {
+      "quarter": "2024-fourth_quarter",
+      "spend": 645000.0,
+      "filings": 12
+    },
+    {
+      "quarter": "2024-second_quarter",
+      "spend": 660000.0,
+      "filings": 11
+    },
+    {
+      "quarter": "2024-third_quarter",
+      "spend": 695000.0,
+      "filings": 15
+    },
+    {
+      "quarter": "2025-first_quarter",
+      "spend": 650000.0,
+      "filings": 13
+    },
+    {
+      "quarter": "2025-fourth_quarter",
+      "spend": 660000.0,
+      "filings": 14
+    },
+    {
+      "quarter": "2025-second_quarter",
+      "spend": 615000.0,
+      "filings": 13
+    },
+    {
+      "quarter": "2025-third_quarter",
+      "spend": 735000.0,
+      "filings": 14
+    },
+    {
+      "quarter": "2026-first_quarter",
+      "spend": 170000.0,
+      "filings": 14
+    }
+  ],
+  "KOREA ZINC": [
+    {
+      "quarter": "2024-first_quarter",
+      "spend": 250000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2024-fourth_quarter",
+      "spend": 250000.0,
+      "filings": 1
+    },
+    {
+      "quarter": "2024-second_quarter",
+      "spend": 250000.0,
+      "filings": 1
+    },
+    {
+      "quarter": "2024-third_quarter",
+      "spend": 250000.0,
+      "filings": 1
+    },
+    {
+      "quarter": "2025-first_quarter",
+      "spend": 500000.0,
+      "filings": 1
+    },
+    {
+      "quarter": "2025-fourth_quarter",
+      "spend": 930000.0,
+      "filings": 2
+    },
+    {
+      "quarter": "2025-second_quarter",
+      "spend": 250000.0,
+      "filings": 1
+    },
+    {
+      "quarter": "2025-third_quarter",
+      "spend": 850000.0,
+      "filings": 3
+    },
+    {
+      "quarter": "2026-first_quarter",
+      "spend": 960000.0,
+      "filings": 2
+    }
+  ]
+}

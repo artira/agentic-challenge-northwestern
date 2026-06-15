@@ -1,0 +1,427 @@
+{
+  "client": "NIPPON STEEL",
+  "filings": [
+    {
+      "filing_uuid": "028d26c4-a7f2-4f23-ac60-e8061dc6c5ba",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "VOX GLOBAL",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Regional Deputy Director, Office of Senator John Cornyn 2003-2005"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "8e658450-5cd8-466c-afd7-b826ff9786b2",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "income": 240000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "CoS, Rep V.Gonzalez, Jan 17- Feb 21; Snr Advsr/Dpty CoS, Rep F.Vela, Jun 14- Jan 17; Comm Drctr, Rep Gallego, Dec 13- Jan 15; Drctr Strtgy/Comm, Rep Reyes, Nov 11- Jan 13; Press Sec, Rep Cuellar, Jan 11- Nov 11; Comm Drctr, Rep Ortiz, Mar 09- Jan 11"
+        },
+        {
+          "name": "",
+          "covered_position": "Intern, Rep. Himes (Aug 17 - Dec 17); Intern, Sen. Blumenthal (Jan 18 - Mar 18)"
+        },
+        {
+          "name": "",
+          "covered_position": "Intern for Senator Dick Durbin, May 2015-July 2015; Intern for Senator Tom Carper, February 2016-May 2016."
+        },
+        {
+          "name": "",
+          "covered_position": "Associate General Counsel, Acting Chief Counsel for China Enforcement, USTR, 1998-2007; Legal Advisor, U.S. Mission to the WTO, 2002-2005"
+        },
+        {
+          "name": "",
+          "covered_position": "Leg staff member, Sen. Hagerty (Jan 21 - Dec 23); Staff member, Sen. Alexander (May 19 - October 19)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "26e32582-387d-46b8-b666-d2c96a7196f2",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "VOX GLOBAL",
+      "income": 30000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "9b85252d-3f61-458a-8edc-fe527bb842d1",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+        },
+        {
+          "name": "",
+          "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+        },
+        {
+          "name": "",
+          "covered_position": "Communications Director and Senior Legislative Assistant to U.S. Representative Carrie Meek (1993-2002); Chief of Staff to U.S. Representative Al Lawson (2017-2021)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "642ac3f4-1ae6-4759-b960-90ee5e6de68a",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+        },
+        {
+          "name": "",
+          "covered_position": "Communications Director and Senior Legislative Assistant to U.S. Representative Carrie Meek (1993-2002); Chief of Staff to U.S. Representative Al Lawson (2017-2021)"
+        },
+        {
+          "name": "",
+          "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+        }
+      ]
+    },
+    {
+      "filing_uuid": "573f9092-a191-497b-aaf6-9279fb9d04d8",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "VALIANT STRATEGIES LLC",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Member of Congress, 2013-2022"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "b6e2fdfb-b5ca-4201-9a3c-6415571c8f8f",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "VOX GLOBAL",
+      "income": 30000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "ef9e0752-b37d-4c5b-a1fc-5bf3e6fb5cca",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "income": 70000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+        },
+        {
+          "name": "",
+          "covered_position": "Communications Director and Senior Legislative Assistant to U.S. Representative Carrie Meek (1993-2002); Chief of Staff to U.S. Representative Al Lawson (2017-2021)"
+        },
+        {
+          "name": "",
+          "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "d701a4e5-5da2-4fa8-a695-47b6418a34f5",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "income": 770000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Advsr, Sen Harkin, 2014; Dep Asst to the President for Leg Affairs and Sen Liaison, Exec Ofc of the President, 2012-14; CoS, Sen Leahy, 2005-11; Sr Cnsl, Sen Judiciary Comm, 1997-04"
+        },
+        {
+          "name": "",
+          "covered_position": "Dpty Ast to Pres 18-19; Spl Ast to Pres 17-18; Cf Cnsl for Neg, Leg, Ad. Law, USTR, 15-17; Lgl Advr WTO, USTR, 12-15; Ast Gen Cnsl, USTR, 09-12; Csl, Bud Alst, H. Bud Com, 07-09; LD, P. Ryan, 06-07; LA, P. Ryan, 03-06; Constit Sv Ast, P. Ryan, 02-03."
+        }
+      ]
+    },
+    {
+      "filing_uuid": "ebefff83-6127-4d1a-a335-8da266e315ce",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "VALIANT STRATEGIES LLC",
+      "income": 30000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "fb01d8fd-910e-41ed-8224-68682880aea9",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "income": 90000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+        },
+        {
+          "name": "",
+          "covered_position": "Communications Director and Senior Legislative Assistant to U.S. Representative Carrie Meek (1993-2002); Chief of Staff to U.S. Representative Al Lawson (2017-2021)"
+        },
+        {
+          "name": "",
+          "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "4966e2b0-b81c-4186-b0c7-32633e4acc86",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "income": 1300000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "debc0210-8db3-408b-8e34-a804e6d3e6d4",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "VOX GLOBAL",
+      "income": 30000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "23655534-a600-4a66-bfed-4bb2dd39a221",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "VALIANT STRATEGIES LLC",
+      "income": 30000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "8b414a8d-0f0b-4814-8079-d6584c90df95",
+      "year": 2024,
+      "period": "fourth_quarter",
+      "registrant": "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Staff, House Appropriations Committee, Chief of Staff, Approps Coord, Rep. Obey"
+        },
+        {
+          "name": "",
+          "covered_position": "Member of Congress, 1977-2005"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "f26498d6-255a-4232-85b4-da54af60936f",
+      "year": 2024,
+      "period": "fourth_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "income": 90000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+        },
+        {
+          "name": "",
+          "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "ead02281-21a4-4276-ad85-f7c85bc2ca30",
+      "year": 2024,
+      "period": "fourth_quarter",
+      "registrant": "VALIANT STRATEGIES LLC",
+      "income": 30000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "078341b6-6028-4ad8-9e86-3824c19da4f3",
+      "year": 2024,
+      "period": "fourth_quarter",
+      "registrant": "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+      "income": 40000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Member of Congress, 1977-2005"
+        },
+        {
+          "name": "",
+          "covered_position": "Staff, House Appropriations Committee, Chief of Staff, Approps Coord, Rep. Obey"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "2e95276b-0b14-451f-ba41-fe1658b4f9d2",
+      "year": 2024,
+      "period": "fourth_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "income": 1530000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Intern to Rep. Rosa DeLauro, January 2013-April 2013; and August 2014-May 2015."
+        }
+      ]
+    },
+    {
+      "filing_uuid": "c63e8e2a-07f0-4cd8-af48-04faa123a26f",
+      "year": 2024,
+      "period": "fourth_quarter",
+      "registrant": "VOX GLOBAL",
+      "income": 20000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "c50d699c-3871-425d-979c-2671069fd541",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "income": 90000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+        },
+        {
+          "name": "",
+          "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "8e10481b-1482-44d9-9f2e-2cd13325f214",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "VOX GLOBAL",
+      "income": 10000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "a000c710-c6f1-4af4-add8-93b76cf9f6c9",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "VALIANT STRATEGIES LLC",
+      "income": 10000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "58064aaa-c6bd-4d30-a928-f8407049fb1a",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "income": 1650000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Leg staff, Rep Webster, Jan 11-Jun 11; intrn, Rep Blackburn, Sep 08-Dec 08."
+        },
+        {
+          "name": "",
+          "covered_position": "Sen. Comm. On Commerce, Science, & Transport., Staff Dir (13-15); Sen. Thune, Leg. Dir (07-12); Sen. Comm. On Environ. & Public Works, Waste Management SubComm., Staff Dir (05-06)."
+        }
+      ]
+    },
+    {
+      "filing_uuid": "9fe478c1-e431-4c86-b807-a283727927ea",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+      "income": 70000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Member of Congress, 1977-2005"
+        },
+        {
+          "name": "",
+          "covered_position": "Staff, House Appropriations Committee, Chief of Staff, Approps Coord, Rep. Obey"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "b17fd6b2-85c3-47d1-a242-e9a0df0194bb",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "BALLARD PARTNERS",
+      "income": 90000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+        },
+        {
+          "name": "",
+          "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "744e3154-0c29-4753-9138-c048c07377b1",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "income": 1200000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "e71b396c-5b54-47e9-843b-f188b5e27c85",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "47367be2-84d1-4d1d-891f-e2b4483c5451",
+      "year": 2025,
+      "period": "third_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "income": 330000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "c758607d-8336-41cc-9f57-ce47fd6ffeb2",
+      "year": 2025,
+      "period": "fourth_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "income": 240000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "6b8a1ff4-b423-4896-a339-137b836b320a",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+      "income": 120000.0,
+      "revolving_door_lobbyists": []
+    }
+  ],
+  "count": 31,
+  "total_income": 8140000.0,
+  "registrants": [
+    "AKIN GUMP STRAUSS HAUER & FELD",
+    "BALLARD PARTNERS",
+    "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+    "VALIANT STRATEGIES LLC",
+    "VOX GLOBAL"
+  ],
+  "years": [
+    2024,
+    2025,
+    2026
+  ]
+}

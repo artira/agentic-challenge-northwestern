@@ -1,0 +1,165 @@
+{
+  "Nippon": [
+    {
+      "state": "PA",
+      "mentions": 21,
+      "members": 6
+    },
+    {
+      "state": "IN",
+      "mentions": 7,
+      "members": 2
+    },
+    {
+      "state": "OH",
+      "mentions": 3,
+      "members": 2
+    },
+    {
+      "state": "AR",
+      "mentions": 2,
+      "members": 2
+    },
+    {
+      "state": "IL",
+      "mentions": 2,
+      "members": 1
+    },
+    {
+      "state": "MO",
+      "mentions": 2,
+      "members": 1
+    },
+    {
+      "state": "CA",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "KY",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "LA",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "MA",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "MN",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "NE",
+      "mentions": 1,
+      "members": 1
+    }
+  ],
+  "Tencent": [
+    {
+      "state": "AL",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "CT",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "FL",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "IL",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "MA",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "NJ",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "VA",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "WA",
+      "mentions": 1,
+      "members": 1
+    }
+  ],
+  "Hanwha": [
+    {
+      "state": "IL",
+      "mentions": 2,
+      "members": 1
+    },
+    {
+      "state": "IN",
+      "mentions": 2,
+      "members": 1
+    },
+    {
+      "state": "MS",
+      "mentions": 2,
+      "members": 2
+    },
+    {
+      "state": "AR",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "AZ",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "ME",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "OH",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "PA",
+      "mentions": 1,
+      "members": 1
+    },
+    {
+      "state": "WI",
+      "mentions": 1,
+      "members": 1
+    }
+  ],
+  "Korea Zinc": [
+    {
+      "state": "NM",
+      "mentions": 2,
+      "members": 1
+    },
+    {
+      "state": "CA",
+      "mentions": 1,
+      "members": 1
+    }
+  ]
+}

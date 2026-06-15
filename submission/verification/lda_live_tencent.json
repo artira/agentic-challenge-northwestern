@@ -1,0 +1,450 @@
+{
+  "client": "TENCENT",
+  "filings": [
+    {
+      "filing_uuid": "168bb70e-641c-4411-919f-911fa55295c6",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "TENCENT HOLDINGS LIMITED",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "86b3d9c9-1b29-4765-ac20-fd142da5a0ab",
+      "year": 2024,
+      "period": "first_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "income": 200000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "cb01bdd1-f1e8-4ecd-879d-fe4317f91b74",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "income": 200000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "6e500844-cc3d-4006-b398-3780502bf925",
+      "year": 2024,
+      "period": "second_quarter",
+      "registrant": "TENCENT HOLDINGS LIMITED",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "9166efe1-ea13-4e26-9449-3def3e5ef8ca",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "income": 200000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "7e807ff7-e4fa-43b8-9f01-ee7db0597fae",
+      "year": 2024,
+      "period": "third_quarter",
+      "registrant": "TENCENT HOLDINGS LIMITED",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "785b6a32-9d15-4db0-ae28-e9ac96e43f98",
+      "year": 2024,
+      "period": "fourth_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "income": 200000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "15e688ed-fab8-40bd-9a20-1cd320cf4fc2",
+      "year": 2024,
+      "period": "fourth_quarter",
+      "registrant": "TENCENT HOLDINGS LIMITED",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "815f9d47-f0b2-417c-b312-43daaee7a5ae",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "US Senate 2005-2017"
+        },
+        {
+          "name": "",
+          "covered_position": "US Senate 2005-2017"
+        },
+        {
+          "name": "",
+          "covered_position": "US Senate 2005-2017"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "2a0654cd-8553-4c8f-a2f2-d8044be25052",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "TENCENT HOLDINGS LIMITED",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "65fc0543-e3ca-49d3-af96-72bc0db8e285",
+      "year": 2025,
+      "period": "first_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "income": 200000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "44d15a1b-2008-487c-b48e-ea11b1375e19",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "HOGAN LOVELLS US LLP",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+        },
+        {
+          "name": "",
+          "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+        },
+        {
+          "name": "",
+          "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "bdcb3231-bff3-4de4-91c8-1805d543dd2c",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "MO STRATEGIES, INC.",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Special Assistant to the President"
+        },
+        {
+          "name": "",
+          "covered_position": "Special Assistant to the President"
+        },
+        {
+          "name": "",
+          "covered_position": "Special Assistant to the President"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "74db0ca8-5664-407c-a720-52751072a407",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
+      "income": 200000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "US Senate 2005-2017"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "110241dd-3b63-4fda-9901-baaa49dccbe9",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "HOGAN LOVELLS US LLP",
+      "income": 180000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "6fc9584a-981d-4513-b21b-707948f34f8f",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "MO STRATEGIES, INC.",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "2e0a2852-91df-4fdc-920f-99362cc600f0",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "MO STRATEGIES, INC.",
+      "income": 180000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "25f80d97-662b-4a9d-8ae5-37fd35cd3308",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "income": 200000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "aef47818-c7b0-4891-bc07-d313809b9228",
+      "year": 2025,
+      "period": "second_quarter",
+      "registrant": "TENCENT HOLDINGS LIMITED",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Staff Associate, House Foreign Relations Committee/Rep. Tom Lantos"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "b8b09920-a089-4e40-badb-eaaa93cf6a8d",
+      "year": 2025,
+      "period": "third_quarter",
+      "registrant": "JOHN MCENTEE",
+      "income": 0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Officer in the Executive Office of the President"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "f74e06d6-0315-4d6c-8c82-97fc9faa1fbc",
+      "year": 2025,
+      "period": "third_quarter",
+      "registrant": "MO STRATEGIES, INC.",
+      "income": 530000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "4e0d819e-3a91-4a70-8312-d2c2b9010440",
+      "year": 2025,
+      "period": "third_quarter",
+      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
+      "income": 200000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "US Senate 2005-2017"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "226f6681-2766-4ad7-8739-cb46e0d6923a",
+      "year": 2025,
+      "period": "third_quarter",
+      "registrant": "JOHN MCENTEE",
+      "income": 175000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Assistant to the President"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "436799b1-bdf8-4bf4-adbd-c578c68a3630",
+      "year": 2025,
+      "period": "third_quarter",
+      "registrant": "HOGAN LOVELLS US LLP",
+      "income": 410000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+        },
+        {
+          "name": "",
+          "covered_position": "Legislative Fellow, Staff Assistant, Legislative Aide - Congresswoman Kyrsten Sinema (August 2015- January 2019); Advisor, Senior Advisor (paid under senior staff threshold) to Senator Kyrsten Sinema - January 2019 - January 2025 (paid under senior staff threshold)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "58a2bbb8-7b24-4a8f-b588-8e297923155b",
+      "year": 2025,
+      "period": "third_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "income": 200000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "6bc0dac6-ed18-4691-972e-cf3b69a73cd1",
+      "year": 2025,
+      "period": "third_quarter",
+      "registrant": "TENCENT HOLDINGS LIMITED",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "b1bdb42e-76bd-4521-8235-faa177bf9934",
+      "year": 2025,
+      "period": "fourth_quarter",
+      "registrant": "JOHN MCENTEE",
+      "income": 225000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Assistant to the President"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "583d3413-941f-4707-a691-63a8ec36d84d",
+      "year": 2025,
+      "period": "fourth_quarter",
+      "registrant": "MO STRATEGIES, INC.",
+      "income": 530000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Special Assistant to the President"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "548cc087-b42f-414a-b547-5fca1b4030c1",
+      "year": 2025,
+      "period": "fourth_quarter",
+      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
+      "income": 200000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "US Senate 2005-2017"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "c335a2e3-9b56-4c0b-aece-6a0cf68f88cb",
+      "year": 2025,
+      "period": "fourth_quarter",
+      "registrant": "HOGAN LOVELLS US LLP",
+      "income": 410000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+        },
+        {
+          "name": "",
+          "covered_position": "Legislative Fellow, Staff Assistant, Legislative Aide - Congresswoman Kyrsten Sinema (August 2015- January 2019); Advisor, Senior Advisor (paid under senior staff threshold) to Senator Kyrsten Sinema - January 2019 - January 2025 (paid under senior staff threshold)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "2877d763-1bca-4ff4-92a0-d0869dcf39d3",
+      "year": 2025,
+      "period": "fourth_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "income": 200000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "c8ffef2f-cd0a-4e2e-85dd-1d72fe5ec7a1",
+      "year": 2025,
+      "period": "fourth_quarter",
+      "registrant": "TENCENT HOLDINGS LIMITED",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "10c2b189-c624-4539-9810-8423ceccb7b8",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "HOGAN LOVELLS US LLP",
+      "income": 410000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+        },
+        {
+          "name": "",
+          "covered_position": "Legislative Fellow, Staff Assistant, Legislative Aide - Congresswoman Kyrsten Sinema (August 2015- January 2019); Advisor, Senior Advisor (paid under senior staff threshold) to Senator Kyrsten Sinema - January 2019 - January 2025 (paid under senior staff threshold)"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "2dd31c4d-ec77-4753-b2cd-08c1d93a547b",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
+      "income": 200000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "US Senate 2005-2017"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "67dac82d-bbd1-4124-844f-657cc9aa79b4",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "income": 200000.0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "18ad2c71-ae83-4a11-b8ef-9da4b6664fcd",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "TENCENT HOLDINGS LIMITED",
+      "income": 0,
+      "revolving_door_lobbyists": []
+    },
+    {
+      "filing_uuid": "823c4d10-1e17-4a69-b4e9-8ca0908d8ce6",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "MO STRATEGIES, INC.",
+      "income": 530000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Special Assistant to the President"
+        }
+      ]
+    },
+    {
+      "filing_uuid": "c9c843da-a509-47d4-8017-c80af0370200",
+      "year": 2026,
+      "period": "first_quarter",
+      "registrant": "JOHN MCENTEE",
+      "income": 225000.0,
+      "revolving_door_lobbyists": [
+        {
+          "name": "",
+          "covered_position": "Assistant to the President"
+        }
+      ]
+    }
+  ],
+  "count": 38,
+  "total_income": 6405000.0,
+  "registrants": [
+    "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+    "HOGAN LOVELLS US LLP",
+    "JOHN MCENTEE",
+    "MERCURY PUBLIC AFFAIRS, LLC",
+    "MO STRATEGIES, INC.",
+    "TENCENT HOLDINGS LIMITED"
+  ],
+  "years": [
+    2024,
+    2025,
+    2026
+  ]
+}

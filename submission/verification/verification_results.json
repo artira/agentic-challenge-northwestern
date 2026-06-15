@@ -1,0 +1,1741 @@
+{
+  "mcentee": {
+    "registrant": "JOHN MCENTEE",
+    "filings": [
+      {
+        "filing_uuid": "b8b09920-a089-4e40-badb-eaaa93cf6a8d",
+        "filing_type": "RR",
+        "filing_period": "third_quarter",
+        "filing_year": 2025,
+        "income": null,
+        "expenses": null,
+        "registrant": "JOHN MCENTEE",
+        "client": "TENCENT AMERICA LLC",
+        "url": "https://lda.senate.gov/filings/public/filing/b8b09920-a089-4e40-badb-eaaa93cf6a8d/print/"
+      },
+      {
+        "filing_uuid": "226f6681-2766-4ad7-8739-cb46e0d6923a",
+        "filing_type": "Q3",
+        "filing_period": "third_quarter",
+        "filing_year": 2025,
+        "income": "175000.00",
+        "expenses": null,
+        "registrant": "JOHN MCENTEE",
+        "client": "TENCENT AMERICA LLC",
+        "url": "https://lda.senate.gov/filings/public/filing/226f6681-2766-4ad7-8739-cb46e0d6923a/print/"
+      }
+    ],
+    "count": 3,
+    "api_status": "error: Unknown format code 'f' for object of type 'str'"
+  },
+  "tencent": {
+    "client": "TENCENT",
+    "filings": [
+      {
+        "filing_uuid": "168bb70e-641c-4411-919f-911fa55295c6",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "TENCENT HOLDINGS LIMITED",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "86b3d9c9-1b29-4765-ac20-fd142da5a0ab",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+        "income": 200000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "cb01bdd1-f1e8-4ecd-879d-fe4317f91b74",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+        "income": 200000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "6e500844-cc3d-4006-b398-3780502bf925",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "TENCENT HOLDINGS LIMITED",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "9166efe1-ea13-4e26-9449-3def3e5ef8ca",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+        "income": 200000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "7e807ff7-e4fa-43b8-9f01-ee7db0597fae",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "TENCENT HOLDINGS LIMITED",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "785b6a32-9d15-4db0-ae28-e9ac96e43f98",
+        "year": 2024,
+        "period": "fourth_quarter",
+        "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+        "income": 200000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "15e688ed-fab8-40bd-9a20-1cd320cf4fc2",
+        "year": 2024,
+        "period": "fourth_quarter",
+        "registrant": "TENCENT HOLDINGS LIMITED",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "815f9d47-f0b2-417c-b312-43daaee7a5ae",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "US Senate 2005-2017"
+          },
+          {
+            "name": "",
+            "covered_position": "US Senate 2005-2017"
+          },
+          {
+            "name": "",
+            "covered_position": "US Senate 2005-2017"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "2a0654cd-8553-4c8f-a2f2-d8044be25052",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "TENCENT HOLDINGS LIMITED",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "65fc0543-e3ca-49d3-af96-72bc0db8e285",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+        "income": 200000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "44d15a1b-2008-487c-b48e-ea11b1375e19",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "HOGAN LOVELLS US LLP",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+          },
+          {
+            "name": "",
+            "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+          },
+          {
+            "name": "",
+            "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "bdcb3231-bff3-4de4-91c8-1805d543dd2c",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "MO STRATEGIES, INC.",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Special Assistant to the President"
+          },
+          {
+            "name": "",
+            "covered_position": "Special Assistant to the President"
+          },
+          {
+            "name": "",
+            "covered_position": "Special Assistant to the President"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "74db0ca8-5664-407c-a720-52751072a407",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
+        "income": 200000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "US Senate 2005-2017"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "110241dd-3b63-4fda-9901-baaa49dccbe9",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "HOGAN LOVELLS US LLP",
+        "income": 180000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "6fc9584a-981d-4513-b21b-707948f34f8f",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "MO STRATEGIES, INC.",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "2e0a2852-91df-4fdc-920f-99362cc600f0",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "MO STRATEGIES, INC.",
+        "income": 180000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "25f80d97-662b-4a9d-8ae5-37fd35cd3308",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+        "income": 200000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "aef47818-c7b0-4891-bc07-d313809b9228",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "TENCENT HOLDINGS LIMITED",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Staff Associate, House Foreign Relations Committee/Rep. Tom Lantos"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "b8b09920-a089-4e40-badb-eaaa93cf6a8d",
+        "year": 2025,
+        "period": "third_quarter",
+        "registrant": "JOHN MCENTEE",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Officer in the Executive Office of the President"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "f74e06d6-0315-4d6c-8c82-97fc9faa1fbc",
+        "year": 2025,
+        "period": "third_quarter",
+        "registrant": "MO STRATEGIES, INC.",
+        "income": 530000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "4e0d819e-3a91-4a70-8312-d2c2b9010440",
+        "year": 2025,
+        "period": "third_quarter",
+        "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
+        "income": 200000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "US Senate 2005-2017"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "226f6681-2766-4ad7-8739-cb46e0d6923a",
+        "year": 2025,
+        "period": "third_quarter",
+        "registrant": "JOHN MCENTEE",
+        "income": 175000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Assistant to the President"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "436799b1-bdf8-4bf4-adbd-c578c68a3630",
+        "year": 2025,
+        "period": "third_quarter",
+        "registrant": "HOGAN LOVELLS US LLP",
+        "income": 410000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+          },
+          {
+            "name": "",
+            "covered_position": "Legislative Fellow, Staff Assistant, Legislative Aide - Congresswoman Kyrsten Sinema (August 2015- January 2019); Advisor, Senior Advisor (paid under senior staff threshold) to Senator Kyrsten Sinema - January 2019 - January 2025 (paid under senior staff threshold)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "58a2bbb8-7b24-4a8f-b588-8e297923155b",
+        "year": 2025,
+        "period": "third_quarter",
+        "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+        "income": 200000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "6bc0dac6-ed18-4691-972e-cf3b69a73cd1",
+        "year": 2025,
+        "period": "third_quarter",
+        "registrant": "TENCENT HOLDINGS LIMITED",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "b1bdb42e-76bd-4521-8235-faa177bf9934",
+        "year": 2025,
+        "period": "fourth_quarter",
+        "registrant": "JOHN MCENTEE",
+        "income": 225000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Assistant to the President"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "583d3413-941f-4707-a691-63a8ec36d84d",
+        "year": 2025,
+        "period": "fourth_quarter",
+        "registrant": "MO STRATEGIES, INC.",
+        "income": 530000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Special Assistant to the President"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "548cc087-b42f-414a-b547-5fca1b4030c1",
+        "year": 2025,
+        "period": "fourth_quarter",
+        "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
+        "income": 200000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "US Senate 2005-2017"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "c335a2e3-9b56-4c0b-aece-6a0cf68f88cb",
+        "year": 2025,
+        "period": "fourth_quarter",
+        "registrant": "HOGAN LOVELLS US LLP",
+        "income": 410000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+          },
+          {
+            "name": "",
+            "covered_position": "Legislative Fellow, Staff Assistant, Legislative Aide - Congresswoman Kyrsten Sinema (August 2015- January 2019); Advisor, Senior Advisor (paid under senior staff threshold) to Senator Kyrsten Sinema - January 2019 - January 2025 (paid under senior staff threshold)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "2877d763-1bca-4ff4-92a0-d0869dcf39d3",
+        "year": 2025,
+        "period": "fourth_quarter",
+        "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+        "income": 200000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "c8ffef2f-cd0a-4e2e-85dd-1d72fe5ec7a1",
+        "year": 2025,
+        "period": "fourth_quarter",
+        "registrant": "TENCENT HOLDINGS LIMITED",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "10c2b189-c624-4539-9810-8423ceccb7b8",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "HOGAN LOVELLS US LLP",
+        "income": 410000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Senior Policy Advisor, House Com. Nat Resources (2014); Senior Advisor for Policy and Outreach, Office of House Majority Leader Eric Cantor (2013-2014); Deputy Policy Director , House Committee on Energy and Commerce (2009-2013)"
+          },
+          {
+            "name": "",
+            "covered_position": "Legislative Fellow, Staff Assistant, Legislative Aide - Congresswoman Kyrsten Sinema (August 2015- January 2019); Advisor, Senior Advisor (paid under senior staff threshold) to Senator Kyrsten Sinema - January 2019 - January 2025 (paid under senior staff threshold)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "2dd31c4d-ec77-4753-b2cd-08c1d93a547b",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
+        "income": 200000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "US Senate 2005-2017"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "67dac82d-bbd1-4124-844f-657cc9aa79b4",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+        "income": 200000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "18ad2c71-ae83-4a11-b8ef-9da4b6664fcd",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "TENCENT HOLDINGS LIMITED",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "823c4d10-1e17-4a69-b4e9-8ca0908d8ce6",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "MO STRATEGIES, INC.",
+        "income": 530000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Special Assistant to the President"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "c9c843da-a509-47d4-8017-c80af0370200",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "JOHN MCENTEE",
+        "income": 225000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Assistant to the President"
+          }
+        ]
+      }
+    ],
+    "count": 38,
+    "total_income": 6405000.0,
+    "registrants": [
+      "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "HOGAN LOVELLS US LLP",
+      "JOHN MCENTEE",
+      "MERCURY PUBLIC AFFAIRS, LLC",
+      "MO STRATEGIES, INC.",
+      "TENCENT HOLDINGS LIMITED"
+    ],
+    "years": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "hanwha": {
+    "client": "HANWHA",
+    "filings": [
+      {
+        "filing_uuid": "e18636f2-5dd4-4e34-8347-55f1d35cfb25",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "HARVEY RUN STRATEGIES LLC",
+        "income": 10000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "6c6d9b02-64ac-4511-b324-0ff64b0ff6d1",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "THE NICKLES GROUP, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "9f6d5c82-c6ac-491e-8ccf-8f40f3e79334",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "ALVA ELLIOTT PARTNERS, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "0d9de853-e6e3-412e-a585-13e6d3d0ba6e",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+        "income": 80000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "8661bac5-f274-430a-8daa-20cd3c3eed89",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "HANWHA Q CELLS AMERICA INC.",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Chief of Staff, Office of Senator Robert Torricelli; Chief of Staff, Office of Senator Joe Biden; Chief of Staff, Office of Senator Robert Menendez; Staff Director, U.S. Senate Committee on Foreign Relations"
+          },
+          {
+            "name": "",
+            "covered_position": "Chief of Staff, Office of Senator Robert Torricelli; Chief of Staff, Office of Senator Joe Biden; Chief of Staff, Office of Senator Robert Menendez; Staff Director, U.S. Senate Committee on Foreign Relations"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "9226e3f4-a5b3-444a-bce6-116b136bc4f2",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "BOUNDARY STONE PARTNERS",
+        "income": 210000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "2c03a62a-d020-45cc-99cf-0320675074d8",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Member of the U.S. House of Representatives; Intern, Rep. Jerry Moran; Special Asst, Office of Counternarcotics, U.S. Dept of Defense"
+          },
+          {
+            "name": "",
+            "covered_position": "Minority Staff Director/Clerk, Majority Staff Director/Clerk, Appropriations Subcommittee on Commerce, Justice, Science, & Related Agencies; Legislative Assistant, Legislative Correspondent, Sen. Richard Shelby"
+          },
+          {
+            "name": "",
+            "covered_position": "Chief of Staff: Rep. Greg Murphy, Rep. Denver Riggleman, Rep. Kevin Yoder, Rep. Trey Radel; Deputy Chief of Staff, Communications Director: Rep. Aaron Schock; Press Secretary, Legislative Assistant, Legislative Correspondent: Rep. Christopher Shays"
+          },
+          {
+            "name": "",
+            "covered_position": "Member of the U.S. House of Representatives; Intern, Rep. Jerry Moran; Special Asst, Office of Counternarcotics, U.S. Dept of Defense"
+          },
+          {
+            "name": "",
+            "covered_position": "Minority Staff Director/Clerk, Majority Staff Director/Clerk, Appropriations Subcommittee on Commerce, Justice, Science, & Related Agencies; Legislative Assistant, Legislative Correspondent, Sen. Richard Shelby"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "00a20fc4-7e80-4b44-b657-c3a353ae5183",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "DLA PIPER LLP (US)",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Senior Policy Advisor, Rep. Charles Boustany; Senior Policy Advisor, Rep.Dennis Ross; Senior Policy Advisor, Rep. John Sullivan; Legislative Assistant, Rep. Cliff Stearns; Legislative Correspondent, Rep. Dana Rohrabacher"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "4bf4cf40-ca7e-4a28-ad02-30640331455c",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "HARVEY RUN STRATEGIES LLC",
+        "income": 10000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "d220fb4e-a805-4f42-b99f-c636c3fa4b6f",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "THE NICKLES GROUP, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "U.S. Rep. Trent Franks, Legislative Director; U.S. Rep. Trent Franks, Legislative Assistant / Staff Assistant; House Small Business Committee, Intern"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "7839e945-ba07-4140-bc6f-ec7ccdfdf0b5",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+        "income": 140000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "ae78687a-75f7-4d2d-b252-892f282159d2",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "ALVA ELLIOTT PARTNERS, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "7fa9d616-f611-4195-87b0-9f1614b731cd",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+        "income": 30000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Legislative Assistant, U.S. Senator Evan Bayh"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "35201c0a-391c-489e-8be1-662619b0db93",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "DLA PIPER LLP (US)",
+        "income": 120000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "b94f3d6d-d9da-4e21-b196-ebabd90191dc",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "BOUNDARY STONE PARTNERS",
+        "income": 210000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "d16b6bde-1947-4d8e-82f7-138d12ae17ec",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "HANWHA Q CELLS AMERICA INC.",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "00daa859-de5e-4dcf-b9d5-845e31f69ae3",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "BL PARTNERS GROUP, LLC",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "d09ddc62-5261-4d35-b981-0d36cbfd74a9",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "OXFORD STRATEGIES LLC-MD",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "a79461b8-6d91-4cdb-981e-66d84b7d9671",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "OXFORD STRATEGIES LLC-MD",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "aa846395-ef74-4cdd-b0ff-325bedb7707e",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "BL PARTNERS GROUP, LLC",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "204a1f59-2878-4c1a-ae0d-9392a09c0398",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "OXFORD STRATEGIES LLC-MD",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "526fd700-7628-45f8-9531-b3d15a109972",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "HARVEY RUN STRATEGIES LLC",
+        "income": 10000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "c0d8f26b-d3dd-45a6-8aff-8286e78f3cb3",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "OXFORD STRATEGIES LLC-MD",
+        "income": 15000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+          },
+          {
+            "name": "",
+            "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "5f0629aa-b734-4831-9923-fa7d99a69ead",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "THE NICKLES GROUP, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "e2c72576-a3da-4b39-9dc6-e59e8015802a",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "THE NICKLES GROUP, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "U.S. Rep. Trent Franks, Legislative Director; U.S. Rep. Trent Franks, Legislative Assistant / Staff Assistant; House Small Business Committee, Intern"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "90b03ad6-11d9-4fc1-8078-4ff7f5de7acc",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "OXFORD STRATEGIES LLC-MD",
+        "income": 15000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+          },
+          {
+            "name": "",
+            "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "c50d4c4f-b875-4aa9-a5d5-e13ade3e1806",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "MR. HAROLD CONNOLLY",
+        "income": 30000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+          },
+          {
+            "name": "",
+            "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+          },
+          {
+            "name": "",
+            "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "775bc8ca-c2a1-47ad-bacb-c1f4691a0838",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "ALVA ELLIOTT PARTNERS, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "7004b3bc-b32d-4dae-b358-c720cb6cfed6",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+        "income": 75000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "0a740b51-58f5-4edd-abdc-c9b0177efaa3",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "BL PARTNERS GROUP, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "3e0a4383-8878-46cc-8492-0b34b581e70b",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+        "income": 80000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Legislative Assistant, Legislative Correspondent, Senator Richard Shelby"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "adff2fb1-3dfb-4428-9f99-9909371fe87b",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "HARVEY RUN STRATEGIES LLC",
+        "income": 10000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "6cd92ddb-90cb-4f72-85ff-619499943234",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "THE NICKLES GROUP, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "d7969ee5-1c20-4c70-8808-015f0932c1c7",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "BOUNDARY STONE PARTNERS",
+        "income": 150000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "8fd446ef-aa92-49a1-a644-f154c55e03d1",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "DLA PIPER LLP (US)",
+        "income": 30000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "4a3c1390-5f26-4067-9960-f7b41718bfb8",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "HANWHA Q CELLS AMERICA INC.",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Senior Policy Advisor, Natl Economic Council, White House; Senior Advisor, Env. Protection Agency; Economic Dev. Director/Dep. State Director/Leg. Assistant/Leg. Aide/Leg. Correspondent/Staff Assistant, Sen. Bob Casey"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "1bf86d43-4533-4362-a34a-8e8ed0451cd3",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "THE NICKLES GROUP, LLC",
+        "income": 80000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "845c1c7f-90a5-4cb1-b240-56dddb94ff73",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "BALLARD PARTNERS",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Floor Assistant, Senate Republican Secretary (2012-2014); Cloakroom Assistant, Senate Republican Secretary (2008-2012); Floor Monitor, Sen. Arlen Specter (2006-2008)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "145f001c-e2d1-468b-bba7-ad32d70c7fc5",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "MR. HAROLD CONNOLLY",
+        "income": 30000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+          },
+          {
+            "name": "",
+            "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+          },
+          {
+            "name": "",
+            "covered_position": "Senior Advisor for Climate and Sustainability, Federal Railroad Administration; Senior Professional Staff Member, Senate Foreign Relations Committee; Senior Policy Director/ Legislative Counsel, Senator Bob Menendez"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "51883c79-79f8-4fb5-9f26-110f09dbfc5d",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "OXFORD STRATEGIES LLC-MD",
+        "income": 15000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+          },
+          {
+            "name": "",
+            "covered_position": "1995-2003 - Democratic Leaders Office (Staff Assistant, Special Assistant, Deputy Floor Staff, Sr. Floor Staff)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "385dd64c-c036-4c24-a2b2-7dc22157883c",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "BALLARD PARTNERS",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Floor Assistant, Senate Republican Secretary (2012-2014); Cloakroom Assistant, Senate Republican Secretary (2008-2012); Floor Monitor, Sen. Arlen Specter (2006-2008)"
+          },
+          {
+            "name": "",
+            "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "f6615f7d-fb65-445b-9e17-16fa17c7d95f",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "THE NICKLES GROUP, LLC",
+        "income": 80000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "(continued) U.S.. House Cmte on Oversight and Government Reform, Dep. GC, Parliamentarian, Professional Staff Member; U.S. Rep. Darrell Issa, Leg. Asst., Leg. Corr., Staff Asst., Intern"
+          },
+          {
+            "name": "",
+            "covered_position": "(continued) U.S. House Cmte on Oversight and Government Reform, Deputy General Counsel, Parliamentarian, Professional Staff Member; U.S. Rep. Darrell Issa, Leg. Asst., Leg. Corr., Staff Asst., Intern"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "8265e6c6-013a-446f-a8fe-a7be379a4f44",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "HARVEY RUN STRATEGIES LLC",
+        "income": 10000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "2e436b32-3f62-4226-9844-c12e062be155",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "ALVA ELLIOTT PARTNERS, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "00bf2d5c-d71c-45f4-9480-47a363b184a1",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "BL PARTNERS GROUP, LLC",
+        "income": 50000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "11b06e2e-d37a-4dbc-94c1-e85d10ff7521",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+        "income": 80000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "c8c195db-e2ef-466b-9cb7-4e6a9830b8cf",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "HANWHA Q CELLS AMERICA INC.",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "National Security Advisor to Senator Joni Ernst (note: this individual did not engage in contacts at the U.S. Senate)."
+          }
+        ]
+      },
+      {
+        "filing_uuid": "f1351609-59f4-4274-b7d5-68f60369c2fc",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "DLA PIPER LLP (US)",
+        "income": 30000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "1b0ca368-6819-4417-8ace-4fbe254892b6",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+        "income": 75000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "3e5d6c0f-c7e5-43f6-9ccc-40b78b3b13d9",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "BOUNDARY STONE PARTNERS",
+        "income": 150000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "a9ad41f6-6d63-44c1-aaf6-580e179814fc",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Minority Staff Director/Clerk, Majority Staff Director/Clerk, Appropriations Subcommittee on Commerce, Justice, Science, & Related Agencies; Legislative Assistant, Legislative Correspondent, Sen. Richard Shelby"
+          },
+          {
+            "name": "",
+            "covered_position": "Legislative Assistant, Legislative Correspondent, Senator Richard Shelby"
+          },
+          {
+            "name": "",
+            "covered_position": "Sr Adviser, Rep. Tony Cardenas; COS, Rep. Jasmine Crockett; COS, Sr Leg. Asst: Rep. Henry Cuellar; Associate, House Approps Homeland Security Subcommittee; Leg. Director, Rep. R. Krishnamoorthi; Leg. Asst, Leg. Aide, LC, Staff Asst: Rep. N. Velazquez"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "3b94b903-98f9-41b7-bdfb-a2452256ab1c",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "BL PARTNERS GROUP, LLC",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "b0bf3916-b534-4b1b-b93b-9bd1e19e3749",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "HARVEY RUN STRATEGIES LLC",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "a41230d8-0483-4518-a27e-3377ca3d275a",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "BALLARD PARTNERS",
+        "income": 50000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "ae798177-5949-4305-ab0c-03b54811296e",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "OXFORD STRATEGIES LLC-MD",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "def31e65-2113-4fc7-8985-795e3113971f",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "HANWHA Q CELLS AMERICA INC.",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "990d5e7c-9b51-47ab-8087-31ec6c6d42cf",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "DLA PIPER LLP (US)",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "b59e2022-5517-4d1d-9d83-5cf8c121b5d1",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "ALVA ELLIOTT PARTNERS, LLC",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "c01212ea-0a63-4371-af60-183a5df09143",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+        "income": 40000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Principal Deputy Asst Secretary, Treasury Dept; Economic Policy Adv, Sen. T. Young; Deputy Asst Secretary, Treasury Dept; Sr Policy Adv, Sr Professional Staff, Professional Staff, House Financial Services Committee; Leg. Correspondent, Sen. D. Heller"
+          },
+          {
+            "name": "",
+            "covered_position": "Principal Deputy Asst Secretary, Treasury Dept; Economic Policy Adv, Sen. T. Young; Deputy Asst Secretary, Treasury Dept; Sr Policy Adv, Sr Professional Staff, Professional Staff, House Financial Services Committee; Leg. Correspondent, Sen. D. Heller"
+          },
+          {
+            "name": "",
+            "covered_position": "Principal Deputy Asst Secretary, Treasury Dept; Economic Policy Adv, Sen. T. Young; Deputy Asst Secretary, Treasury Dept; Sr Policy Adv, Sr Professional Staff, Professional Staff, House Financial Services Committee; Leg. Correspondent, Sen. D. Heller"
+          },
+          {
+            "name": "",
+            "covered_position": "Principal Deputy Asst Secretary, Treasury Dept; Economic Policy Adv, Sen. T. Young; Deputy Asst Secretary, Treasury Dept; Sr Policy Adv, Sr Professional Staff, Professional Staff, House Financial Services Committee; Leg. Correspondent, Sen. D. Heller"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "79c3c027-e49e-4f70-9fdd-0d8f29271eac",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+        "income": 40000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Principal Deputy Asst Secretary, Treasury Dept; Economic Policy Adv, Sen. T. Young; Deputy Asst Secretary, Treasury Dept; Sr Policy Adv, Sr Professional Staff, Professional Staff, House Financial Services Committee; Leg. Correspondent, Sen. D. Heller"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "f4e5524d-04e2-418a-9461-e154330cbf1b",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "THE NICKLES GROUP, LLC",
+        "income": 40000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "5305c065-f8c0-4fd6-a02d-8f787dd35494",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "6597d917-5d83-40aa-b94e-daa583abdcd1",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "HANWHA AEROSPACE CO., LTD.",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "e5cab101-fbba-49a6-8871-10350c35659b",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "THE NICKLES GROUP, LLC",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Office of U.S. Senator Inhofe - Chief of Staff; Legislative Director; Legislative Assistant; Legislative Correspondent; Correspondence Coordinator"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "8f912ba5-0893-4076-b54a-cdf93f447dab",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "MISSION STRATEGIES LLC (ENERGY)",
+        "income": 150000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Professional Staff Member, Senate HSGAC"
+          },
+          {
+            "name": "",
+            "covered_position": "Principal Deputy Asst Secretary, DOE Office of Energy Efficiency and Renewable Energy; Sr. Advisor, Director of Energy Policy and Systems Analysis, Energy Dep't; Senior Counsel, Senate ENR Cmte"
+          },
+          {
+            "name": "",
+            "covered_position": "Legislative Aide, Sen. Chuck Schumer"
+          },
+          {
+            "name": "",
+            "covered_position": "Professional Staff Member, Senate HSGAC"
+          },
+          {
+            "name": "",
+            "covered_position": "Principal Deputy Asst Secretary, DOE Office of Energy Efficiency and Renewable Energy; Sr. Advisor, Director of Energy Policy and Systems Analysis, Energy Dep't; Senior Counsel, Senate ENR Cmte"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "536f5354-f4aa-4bcd-9e12-bcc68a35da42",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "POTOMAC INTERNATIONAL PARTNERS, INC.",
+        "income": 20000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "8ebab26c-447f-477b-b2e5-41a19ce0bf2f",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "THE NICKLES GROUP, LLC",
+        "income": 40000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "7717a4dd-05d9-4ae1-8b15-1071b6e15225",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "HANWHA ENERGY USA HOLDINGS CORPORATION",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Federal Energy Regulatory Commission: Commissioner's Advisor, Chief of Staff; US Senate Committee on Energy & Natural Resources: Professional Staff Member, Counsel, Deputy Staff Director"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "8840d331-cea3-446c-8114-6ac78b43ebe1",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "HANWHA ENERGY USA HOLDINGS CORPORATION",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      }
+    ],
+    "count": 118,
+    "total_income": 2705000.0,
+    "registrants": [
+      "ALVA ELLIOTT PARTNERS, LLC",
+      "BALLARD PARTNERS",
+      "BL PARTNERS GROUP, LLC",
+      "BOUNDARY STONE PARTNERS",
+      "DLA PIPER LLP (US)",
+      "HANWHA AEROSPACE CO., LTD.",
+      "HANWHA ENERGY USA HOLDINGS CORPORATION",
+      "HANWHA Q CELLS AMERICA INC.",
+      "HARVEY RUN STRATEGIES LLC",
+      "MISSION STRATEGIES LLC (ENERGY)",
+      "MR. HAROLD CONNOLLY",
+      "OXFORD STRATEGIES LLC-MD",
+      "POTOMAC INTERNATIONAL PARTNERS, INC.",
+      "THE NICKLES GROUP, LLC",
+      "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)"
+    ],
+    "years": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "nippon": {
+    "client": "NIPPON STEEL",
+    "filings": [
+      {
+        "filing_uuid": "028d26c4-a7f2-4f23-ac60-e8061dc6c5ba",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "VOX GLOBAL",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Regional Deputy Director, Office of Senator John Cornyn 2003-2005"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "8e658450-5cd8-466c-afd7-b826ff9786b2",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+        "income": 240000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "CoS, Rep V.Gonzalez, Jan 17- Feb 21; Snr Advsr/Dpty CoS, Rep F.Vela, Jun 14- Jan 17; Comm Drctr, Rep Gallego, Dec 13- Jan 15; Drctr Strtgy/Comm, Rep Reyes, Nov 11- Jan 13; Press Sec, Rep Cuellar, Jan 11- Nov 11; Comm Drctr, Rep Ortiz, Mar 09- Jan 11"
+          },
+          {
+            "name": "",
+            "covered_position": "Intern, Rep. Himes (Aug 17 - Dec 17); Intern, Sen. Blumenthal (Jan 18 - Mar 18)"
+          },
+          {
+            "name": "",
+            "covered_position": "Intern for Senator Dick Durbin, May 2015-July 2015; Intern for Senator Tom Carper, February 2016-May 2016."
+          },
+          {
+            "name": "",
+            "covered_position": "Associate General Counsel, Acting Chief Counsel for China Enforcement, USTR, 1998-2007; Legal Advisor, U.S. Mission to the WTO, 2002-2005"
+          },
+          {
+            "name": "",
+            "covered_position": "Leg staff member, Sen. Hagerty (Jan 21 - Dec 23); Staff member, Sen. Alexander (May 19 - October 19)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "26e32582-387d-46b8-b666-d2c96a7196f2",
+        "year": 2024,
+        "period": "first_quarter",
+        "registrant": "VOX GLOBAL",
+        "income": 30000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "9b85252d-3f61-458a-8edc-fe527bb842d1",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "BALLARD PARTNERS",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+          },
+          {
+            "name": "",
+            "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+          },
+          {
+            "name": "",
+            "covered_position": "Communications Director and Senior Legislative Assistant to U.S. Representative Carrie Meek (1993-2002); Chief of Staff to U.S. Representative Al Lawson (2017-2021)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "642ac3f4-1ae6-4759-b960-90ee5e6de68a",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "BALLARD PARTNERS",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+          },
+          {
+            "name": "",
+            "covered_position": "Communications Director and Senior Legislative Assistant to U.S. Representative Carrie Meek (1993-2002); Chief of Staff to U.S. Representative Al Lawson (2017-2021)"
+          },
+          {
+            "name": "",
+            "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+          }
+        ]
+      },
+      {
+        "filing_uuid": "573f9092-a191-497b-aaf6-9279fb9d04d8",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "VALIANT STRATEGIES LLC",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Member of Congress, 2013-2022"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "b6e2fdfb-b5ca-4201-9a3c-6415571c8f8f",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "VOX GLOBAL",
+        "income": 30000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "ef9e0752-b37d-4c5b-a1fc-5bf3e6fb5cca",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "BALLARD PARTNERS",
+        "income": 70000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+          },
+          {
+            "name": "",
+            "covered_position": "Communications Director and Senior Legislative Assistant to U.S. Representative Carrie Meek (1993-2002); Chief of Staff to U.S. Representative Al Lawson (2017-2021)"
+          },
+          {
+            "name": "",
+            "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "d701a4e5-5da2-4fa8-a695-47b6418a34f5",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+        "income": 770000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Advsr, Sen Harkin, 2014; Dep Asst to the President for Leg Affairs and Sen Liaison, Exec Ofc of the President, 2012-14; CoS, Sen Leahy, 2005-11; Sr Cnsl, Sen Judiciary Comm, 1997-04"
+          },
+          {
+            "name": "",
+            "covered_position": "Dpty Ast to Pres 18-19; Spl Ast to Pres 17-18; Cf Cnsl for Neg, Leg, Ad. Law, USTR, 15-17; Lgl Advr WTO, USTR, 12-15; Ast Gen Cnsl, USTR, 09-12; Csl, Bud Alst, H. Bud Com, 07-09; LD, P. Ryan, 06-07; LA, P. Ryan, 03-06; Constit Sv Ast, P. Ryan, 02-03."
+          }
+        ]
+      },
+      {
+        "filing_uuid": "ebefff83-6127-4d1a-a335-8da266e315ce",
+        "year": 2024,
+        "period": "second_quarter",
+        "registrant": "VALIANT STRATEGIES LLC",
+        "income": 30000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "fb01d8fd-910e-41ed-8224-68682880aea9",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "BALLARD PARTNERS",
+        "income": 90000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+          },
+          {
+            "name": "",
+            "covered_position": "Communications Director and Senior Legislative Assistant to U.S. Representative Carrie Meek (1993-2002); Chief of Staff to U.S. Representative Al Lawson (2017-2021)"
+          },
+          {
+            "name": "",
+            "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "4966e2b0-b81c-4186-b0c7-32633e4acc86",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+        "income": 1300000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "debc0210-8db3-408b-8e34-a804e6d3e6d4",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "VOX GLOBAL",
+        "income": 30000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "23655534-a600-4a66-bfed-4bb2dd39a221",
+        "year": 2024,
+        "period": "third_quarter",
+        "registrant": "VALIANT STRATEGIES LLC",
+        "income": 30000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "8b414a8d-0f0b-4814-8079-d6584c90df95",
+        "year": 2024,
+        "period": "fourth_quarter",
+        "registrant": "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+        "income": 0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Staff, House Appropriations Committee, Chief of Staff, Approps Coord, Rep. Obey"
+          },
+          {
+            "name": "",
+            "covered_position": "Member of Congress, 1977-2005"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "f26498d6-255a-4232-85b4-da54af60936f",
+        "year": 2024,
+        "period": "fourth_quarter",
+        "registrant": "BALLARD PARTNERS",
+        "income": 90000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+          },
+          {
+            "name": "",
+            "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "ead02281-21a4-4276-ad85-f7c85bc2ca30",
+        "year": 2024,
+        "period": "fourth_quarter",
+        "registrant": "VALIANT STRATEGIES LLC",
+        "income": 30000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "078341b6-6028-4ad8-9e86-3824c19da4f3",
+        "year": 2024,
+        "period": "fourth_quarter",
+        "registrant": "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+        "income": 40000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Member of Congress, 1977-2005"
+          },
+          {
+            "name": "",
+            "covered_position": "Staff, House Appropriations Committee, Chief of Staff, Approps Coord, Rep. Obey"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "2e95276b-0b14-451f-ba41-fe1658b4f9d2",
+        "year": 2024,
+        "period": "fourth_quarter",
+        "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+        "income": 1530000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Intern to Rep. Rosa DeLauro, January 2013-April 2013; and August 2014-May 2015."
+          }
+        ]
+      },
+      {
+        "filing_uuid": "c63e8e2a-07f0-4cd8-af48-04faa123a26f",
+        "year": 2024,
+        "period": "fourth_quarter",
+        "registrant": "VOX GLOBAL",
+        "income": 20000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "c50d699c-3871-425d-979c-2671069fd541",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "BALLARD PARTNERS",
+        "income": 90000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+          },
+          {
+            "name": "",
+            "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "8e10481b-1482-44d9-9f2e-2cd13325f214",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "VOX GLOBAL",
+        "income": 10000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "a000c710-c6f1-4af4-add8-93b76cf9f6c9",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "VALIANT STRATEGIES LLC",
+        "income": 10000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "58064aaa-c6bd-4d30-a928-f8407049fb1a",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+        "income": 1650000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Leg staff, Rep Webster, Jan 11-Jun 11; intrn, Rep Blackburn, Sep 08-Dec 08."
+          },
+          {
+            "name": "",
+            "covered_position": "Sen. Comm. On Commerce, Science, & Transport., Staff Dir (13-15); Sen. Thune, Leg. Dir (07-12); Sen. Comm. On Environ. & Public Works, Waste Management SubComm., Staff Dir (05-06)."
+          }
+        ]
+      },
+      {
+        "filing_uuid": "9fe478c1-e431-4c86-b807-a283727927ea",
+        "year": 2025,
+        "period": "first_quarter",
+        "registrant": "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+        "income": 70000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Member of Congress, 1977-2005"
+          },
+          {
+            "name": "",
+            "covered_position": "Staff, House Appropriations Committee, Chief of Staff, Approps Coord, Rep. Obey"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "b17fd6b2-85c3-47d1-a242-e9a0df0194bb",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "BALLARD PARTNERS",
+        "income": 90000.0,
+        "revolving_door_lobbyists": [
+          {
+            "name": "",
+            "covered_position": "Legislative Director to U.S. Representative Joe Scarborough; Chief of Staff to U.S. Representatives Jeff Miller and Matt Gaetz."
+          },
+          {
+            "name": "",
+            "covered_position": "Policy Advisor, Office of Policy Planning, U.S. State Dept. (2017); Deputy Director, Office of Trade & Manufacturing Policy, WH (2017-2018); Special Assistant to the President, Office of the Senior Advisor for Policy, WH (2018-2020)"
+          }
+        ]
+      },
+      {
+        "filing_uuid": "744e3154-0c29-4753-9138-c048c07377b1",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+        "income": 1200000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "e71b396c-5b54-47e9-843b-f188b5e27c85",
+        "year": 2025,
+        "period": "second_quarter",
+        "registrant": "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+        "income": 0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "47367be2-84d1-4d1d-891f-e2b4483c5451",
+        "year": 2025,
+        "period": "third_quarter",
+        "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+        "income": 330000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "c758607d-8336-41cc-9f57-ce47fd6ffeb2",
+        "year": 2025,
+        "period": "fourth_quarter",
+        "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+        "income": 240000.0,
+        "revolving_door_lobbyists": []
+      },
+      {
+        "filing_uuid": "6b8a1ff4-b423-4896-a339-137b836b320a",
+        "year": 2026,
+        "period": "first_quarter",
+        "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+        "income": 120000.0,
+        "revolving_door_lobbyists": []
+      }
+    ],
+    "count": 31,
+    "total_income": 8140000.0,
+    "registrants": [
+      "AKIN GUMP STRAUSS HAUER & FELD",
+      "BALLARD PARTNERS",
+      "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+      "VALIANT STRATEGIES LLC",
+      "VOX GLOBAL"
+    ],
+    "years": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "loc": {
+    "registrant": "LOC COMMUNITY ASSOCIATION",
+    "filings": [
+      {
+        "filing_uuid": "842e03af-220d-407b-823e-cee25fcd50a2",
+        "filing_type": "Q1",
+        "filing_period": "first_quarter",
+        "filing_year": 2025,
+        "income": null,
+        "expenses": null,
+        "registrant": "LOC COMMUNITY ASSOCIATION",
+        "client": "STATE OF LOC NATION GLOBAL PUBLIC BENEFIT CORPORATION",
+        "url": "https://lda.senate.gov/filings/public/filing/842e03af-220d-407b-823e-cee25fcd50a2/print/"
+      },
+      {
+        "filing_uuid": "40b2e959-8790-48d0-8d9f-a49b612b6374",
+        "filing_type": "1A",
+        "filing_period": "first_quarter",
+        "filing_year": 2025,
+        "income": null,
+        "expenses": null,
+        "registrant": "LOC COMMUNITY ASSOCIATION",
+        "client": "STATE OF LOC NATION GLOBAL PUBLIC BENEFIT CORPORATION",
+        "url": "https://lda.senate.gov/filings/public/filing/40b2e959-8790-48d0-8d9f-a49b612b6374/print/"
+      },
+      {
+        "filing_uuid": "4d5b1cb0-0971-43b8-958b-d260e2be8af1",
+        "filing_type": "1A",
+        "filing_period": "first_quarter",
+        "filing_year": 2025,
+        "income": "20000000.00",
+        "expenses": null,
+        "registrant": "LOC COMMUNITY ASSOCIATION",
+        "client": "STATE OF LOC NATION GLOBAL PUBLIC BENEFIT CORPORATION",
+        "url": "https://lda.senate.gov/filings/public/filing/4d5b1cb0-0971-43b8-958b-d260e2be8af1/print/"
+      }
+    ],
+    "count": 11,
+    "api_status": "error: Unknown format code 'f' for object of type 'str'"
+  },
+  "hr40": {
+    "bill": "HR 40",
+    "congress": 118,
+    "api_status": "error_403"
+  }
+}
