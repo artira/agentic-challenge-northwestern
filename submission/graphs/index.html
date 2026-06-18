@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8">
+<title>LobbyWatch — Network Graphs</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',sans-serif;background:#0A0A0B;color:#E8E6E3;padding:40px;max-width:900px;margin:0 auto}
+h1{font-family:'DM Serif Display',serif;font-size:24px;margin-bottom:8px}
+.sub{color:#888;font-size:13px;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{background:#111113;border:1px solid #1A1A1E;border-radius:10px;padding:20px;cursor:pointer;transition:all .2s;text-decoration:none;color:#E8E6E3;display:block}
+.card:hover{border-color:#444;transform:translateY(-2px)}
+.card h3{font-size:15px;margin-bottom:6px}
+.card p{font-size:12px;color:#888;line-height:1.5}
+.tag{display:inline-block;padding:2px 8px;border-radius:3px;font-size:9px;font-weight:700;letter-spacing:1px;color:#fff;font-family:'IBM Plex Mono',monospace;text-transform:uppercase;margin-bottom:10px}
+h2{font-family:'DM Serif Display',serif;font-size:18px;margin:32px 0 14px}
+</style></head><body>
+<h1>LOBBY<span style="color:#E63946">WATCH</span> — Network Graphs</h1>
+<p class="sub">Interactive influence networks showing connections between foreign lobbying clients, members of Congress, lobbying firms, and government entities</p>
+
+<h2>By Party</h2>
+<div class="grid">
+<a class="card" href="democrat_network.html"><span class="tag" style="background:#457B9D">DEMOCRAT</span><h3>Democratic Members & Foreign Clients</h3><p>How Democratic members of Congress engage with top foreign lobbying spenders in press releases. Shows which Democrats talk about which foreign companies and through which lobbying firms.</p></a>
+<a class="card" href="republican_network.html"><span class="tag" style="background:#E63946">REPUBLICAN</span><h3>Republican Members & Foreign Clients</h3><p>How Republican members engage with foreign lobbying spenders. Reveals different engagement patterns — e.g., Republicans on defense committees connecting to Hanwha.</p></a>
+</div>
+
+<h2>By Foreign Client — Government Entity Maps</h2>
+<div class="grid">
+<a class="card" href="tencent_gov.html"><span class="tag" style="background:#E63946">CHINA</span><h3>Tencent — Influence Infrastructure</h3><p>Tencent's full lobbying network: firms retained, former officials employed (including McEntee, Vitter), and which government entities they target.</p></a>
+<a class="card" href="hanwha_gov.html"><span class="tag" style="background:#457B9D">S. KOREA</span><h3>Hanwha — Influence Infrastructure</h3><p>Hanwha's 15-firm lobbying operation across defense, energy, and trade. Shows former Deputy NSA, Biden CoS, and connections to Armed Services.</p></a>
+<a class="card" href="nippon_steel_gov.html"><span class="tag" style="background:#2A9D8F">JAPAN</span><h3>Nippon Steel — Influence Infrastructure</h3><p>Nippon Steel's concentrated lobbying through Akin Gump, with Gephardt and McConnell/Schumer chiefs of staff targeting trade and commerce entities.</p></a>
+<a class="card" href="korea_zinc_gov.html"><span class="tag" style="background:#6A4C93">S. KOREA</span><h3>Korea Zinc — Influence Infrastructure</h3><p>Korea Zinc's lobbying on critical minerals through Ballard Partners and Mercury, targeting natural resources and energy agencies.</p></a>
+</div>
+
+<h2>Full Network</h2>
+<div class="grid">
+<a class="card" href="../network.html"><span class="tag" style="background:#E9C46A;color:#333">ALL</span><h3>Combined Influence Network</h3><p>All four foreign clients, all lobbying firms, all connected members of Congress, and all government entities in one interactive graph.</p></a>
+</div>
+</body></html>

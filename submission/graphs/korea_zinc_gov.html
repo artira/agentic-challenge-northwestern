@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LobbyWatch — Korea Zinc — Influence Infrastructure</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',sans-serif;background:#0A0A0B;color:#E8E6E3;overflow:hidden}
+header{position:fixed;top:0;left:0;right:0;padding:14px 20px;background:rgba(10,10,11,.92);z-index:50}
+.logo{font-family:'DM Serif Display',serif;font-size:18px;letter-spacing:2px}.logo span{color:#E63946}
+.title{font-size:14px;font-weight:600;margin-top:2px}
+.subtitle{font-size:11px;color:#888;margin-top:2px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.leg{display:flex;align-items:center;gap:4px;font-size:10px;color:#888}
+.leg-dot{width:8px;height:8px;border-radius:50%}
+.tooltip{position:absolute;background:#1A1A1E;border:1px solid #333;border-radius:6px;padding:10px 14px;font-size:11px;color:#E8E6E3;pointer-events:none;max-width:400px;line-height:1.5;z-index:100;display:none}
+.tooltip strong{color:#fff}
+.tooltip .pos{color:#E9C46A;font-size:10px;margin-top:4px}
+.controls{position:fixed;bottom:20px;left:20px;background:rgba(17,17,19,.95);border:1px solid #222;border-radius:8px;padding:12px;z-index:50;font-size:11px}
+.controls label{display:block;margin:3px 0;cursor:pointer;color:#AAA}
+.controls input{margin-right:5px}
+.back{position:fixed;top:14px;right:20px;background:#222;color:#AAA;border:1px solid #333;border-radius:5px;padding:5px 12px;font-size:11px;cursor:pointer;z-index:60;text-decoration:none;font-family:inherit}
+.back:hover{background:#333;color:#fff}
+</style></head><body>
+
+<header>
+<div class="logo">LOBBY<span>WATCH</span></div>
+<div class="title" style="color:#6A4C93">Korea Zinc — Influence Infrastructure</div>
+<div class="subtitle">How Korea Zinc (S. Korea) connects to U.S. government through lobbying firms and former officials · Total spend: $4,490,000</div>
+<div class="legend">
+<div class="leg"><div class="leg-dot" style="background:#6A4C93"></div>Foreign Client</div>
+<div class="leg"><div class="leg-dot" style="background:#E9C46A"></div>Lobbying Firm</div>
+<div class="leg"><div class="leg-dot" style="background:#457B9D"></div>Democrat</div>
+<div class="leg"><div class="leg-dot" style="background:#E63946"></div>Republican</div>
+<div class="leg"><div class="leg-dot" style="background:#F4A261"></div>Revolving Door</div>
+<div class="leg"><div class="leg-dot" style="background:#888"></div>Gov Entity</div>
+</div>
+</header>
+<a class="back" href="graphs/index.html">← All Graphs</a>
+
+<div class="tooltip" id="tooltip"></div>
+<svg id="graph" width="100%" height="100%"></svg>
+
+<div class="controls">
+<strong style="color:#E8E6E3">Layers</strong>
+<label><input type="checkbox" checked onchange="toggle('lobbying')">Firms</label>
+<label><input type="checkbox" checked onchange="toggle('press')">Members</label>
+<label><input type="checkbox" checked onchange="toggle('revolving_door')">Revolving Door</label>
+<label><input type="checkbox" checked onchange="toggle('targets')">Gov Entities</label>
+<label><input type="checkbox" checked onchange="toggle('former_served')">Former Served</label>
+</div>
+
+<script>
+const data={"nodes": [{"id": "client", "label": "Korea Zinc", "group": "client", "size": 40, "color": "#6A4C93", "country": "S. Korea", "spend": 4490000.0}, {"id": "firm:MERCURY PUBLIC AFFAIRS, LLC", "label": "MERCURY PUBLIC AFFAIRS, LLC", "group": "firm", "size": 17.933333333333334, "spend": 2690000.0, "filings": 9, "color": "#E9C46A"}, {"id": "firm:BALLARD PARTNERS", "label": "BALLARD PARTNERS", "group": "firm", "size": 8, "spend": 1200000.0, "filings": 2, "color": "#E9C46A"}, {"id": "firm:BALLARD PARTNERS, LLC", "label": "BALLARD PARTNERS, LLC", "group": "firm", "size": 8, "spend": 600000.0, "filings": 1, "color": "#E9C46A"}, {"id": "gov:SENATE", "label": "SENATE", "group": "gov_entity", "size": 20, "count": 47, "color": "#457B9D"}, {"id": "gov:HOUSE OF REPRESENTATIVES", "label": "HOUSE OF REPRESENTATIVES", "group": "gov_entity", "size": 20, "count": 45, "color": "#457B9D"}, {"id": "gov:Office of Administration", "label": "Office of Administration", "group": "gov_entity", "size": 20, "count": 30, "color": "#888"}, {"id": "gov:Defense, Dept of (DOD)", "label": "Defense, Dept of (DOD)", "group": "gov_entity", "size": 20, "count": 18, "color": "#888"}, {"id": "gov:Energy, Dept of", "label": "Energy, Dept of", "group": "gov_entity", "size": 20, "count": 17, "color": "#888"}, {"id": "gov:State, Dept of (DOS)", "label": "State, Dept of (DOS)", "group": "gov_entity", "size": 20, "count": 15, "color": "#888"}, {"id": "gov:Executive Office of the President (EOP)", "label": "Executive Office of the President (EOP)", "group": "gov_entity", "size": 20, "count": 15, "color": "#888"}, {"id": "gov:Homeland Security, Dept of (DHS)", "label": "Homeland Security, Dept of (DHS)", "group": "gov_entity", "size": 7, "count": 3, "color": "#888"}, {"id": "gov:Director of National Intelligence (ODNI)", "label": "Director of National Intelligence (ODNI)", "group": "gov_entity", "size": 7, "count": 3, "color": "#888"}, {"id": "gov:Commerce, Dept of (DOC)", "label": "Commerce, Dept of (DOC)", "group": "gov_entity", "size": 7, "count": 3, "color": "#888"}, {"id": "rd:2013-2023 US Senate", "label": "2013-2023 US Senate", "group": "revolving_door", "size": 6, "color": "#c8d6e5", "full_position": "2013-2023 US Senate", "seniority": "staff"}, {"id": "rd:2023-2023 US Senator", "label": "2023-2023 US Senator", "group": "revolving_door", "size": 12, "color": "#ff9f43", "full_position": "2023-2023 US Senator", "seniority": "elected"}, {"id": "rd:Intern, Sen.Bill Cassidy, Sept2017-Jan2021; LA, Sen.Marco Ru", "label": "Intern, Sen.Bill Cassidy, Sept2017-Jan2021; LA, Sen.Marco Ru...", "group": "revolving_door", "size": 14, "color": "#ff6b6b", "full_position": "Intern, Sen.Bill Cassidy, Sept2017-Jan2021; LA, Sen.Marco Rubio, Jan2018-Jan2021; LD, Rep.Tony Gonzales, Jan2021-Nov2022; LD, Rep.Mike Waltz Nov2022-Jan2025; Spec.Asst. to President Donald Trump & Sen.Dir. for Leg. Affairs, WH, NSC,Jan2025-April2025", "seniority": "executive"}, {"id": "rd:Scheduler/Executive Aide to U.S. Rep. Alan Nunnelee 2014-201", "label": "Scheduler/Executive Aide to U.S. Rep. Alan Nunnelee 2014-201...", "group": "revolving_door", "size": 14, "color": "#ff6b6b", "full_position": "Scheduler/Executive Aide to U.S. Rep. Alan Nunnelee 2014-2015; Confidential Advisor, USDA 2017; Special Assistant to the President, The White House 2017-2021; Transition Staff, Office of the 45th President of the U.S., GSA 2021-2023", "seniority": "executive"}, {"id": "rd:US Senator, 2005-2017; US Representative, 1999-2005", "label": "US Senator, 2005-2017; US Representative, 1999-2005", "group": "revolving_door", "size": 12, "color": "#ff9f43", "full_position": "US Senator, 2005-2017; US Representative, 1999-2005", "seniority": "elected"}], "links": [{"source": "client", "target": "firm:MERCURY PUBLIC AFFAIRS, LLC", "weight": 26.9, "type": "lobbying", "label": "$2,690,000"}, {"source": "client", "target": "firm:BALLARD PARTNERS", "weight": 12.0, "type": "lobbying", "label": "$1,200,000"}, {"source": "client", "target": "firm:BALLARD PARTNERS, LLC", "weight": 6.0, "type": "lobbying", "label": "$600,000"}, {"source": "client", "target": "gov:SENATE", "weight": 47, "type": "targets", "label": "47x targeted"}, {"source": "client", "target": "gov:HOUSE OF REPRESENTATIVES", "weight": 45, "type": "targets", "label": "45x targeted"}, {"source": "client", "target": "gov:Office of Administration", "weight": 30, "type": "targets", "label": "30x targeted"}, {"source": "client", "target": "gov:Defense, Dept of (DOD)", "weight": 18, "type": "targets", "label": "18x targeted"}, {"source": "client", "target": "gov:Energy, Dept of", "weight": 17, "type": "targets", "label": "17x targeted"}, {"source": "client", "target": "gov:State, Dept of (DOS)", "weight": 15, "type": "targets", "label": "15x targeted"}, {"source": "client", "target": "gov:Executive Office of the President (EOP)", "weight": 15, "type": "targets", "label": "15x targeted"}, {"source": "client", "target": "gov:Homeland Security, Dept of (DHS)", "weight": 3, "type": "targets", "label": "3x targeted"}, {"source": "client", "target": "gov:Director of National Intelligence (ODNI)", "weight": 3, "type": "targets", "label": "3x targeted"}, {"source": "client", "target": "gov:Commerce, Dept of (DOC)", "weight": 3, "type": "targets", "label": "3x targeted"}, {"source": "firm:MERCURY PUBLIC AFFAIRS, LLC", "target": "rd:2013-2023 US Senate", "weight": 2, "type": "revolving_door", "label": "former gov official"}, {"source": "rd:2013-2023 US Senate", "target": "gov:SENATE", "weight": 1, "type": "former_served", "label": "formerly served"}, {"source": "firm:MERCURY PUBLIC AFFAIRS, LLC", "target": "rd:2023-2023 US Senator", "weight": 2, "type": "revolving_door", "label": "former gov official"}, {"source": "firm:BALLARD PARTNERS", "target": "rd:Intern, Sen.Bill Cassidy, Sept2017-Jan2021; LA, Sen.Marco Ru", "weight": 2, "type": "revolving_door", "label": "former gov official"}, {"source": "firm:BALLARD PARTNERS", "target": "rd:Scheduler/Executive Aide to U.S. Rep. Alan Nunnelee 2014-201", "weight": 2, "type": "revolving_door", "label": "former gov official"}, {"source": "rd:Scheduler/Executive Aide to U.S. Rep. Alan Nunnelee 2014-201", "target": "gov:HOUSE OF REPRESENTATIVES", "weight": 1, "type": "former_served", "label": "formerly served"}, {"source": "rd:Scheduler/Executive Aide to U.S. Rep. Alan Nunnelee 2014-201", "target": "gov:Office of Administration", "weight": 1, "type": "former_served", "label": "formerly served"}, {"source": "rd:Scheduler/Executive Aide to U.S. Rep. Alan Nunnelee 2014-201", "target": "gov:Executive Office of the President (EOP)", "weight": 1, "type": "former_served", "label": "formerly served"}, {"source": "firm:MERCURY PUBLIC AFFAIRS, LLC", "target": "rd:US Senator, 2005-2017; US Representative, 1999-2005", "weight": 2, "type": "revolving_door", "label": "former gov official"}]};
+const W=window.innerWidth,H=window.innerHeight;
+const hidden=new Set();
+const colorMap={client:d=>d.color||'#6A4C93',firm:()=>'#E9C46A',member:d=>d.party==='Republican'?'#E63946':d.party==='Democrat'?'#457B9D':'#888',revolving_door:d=>d.color||'#F4A261',gov_entity:d=>d.color||'#888'};
+const svg=d3.select('#graph').attr('width',W).attr('height',H);
+const g=svg.append('g');
+svg.call(d3.zoom().scaleExtent([0.15,5]).on('zoom',e=>g.attr('transform',e.transform)));
+
+const sim=d3.forceSimulation(data.nodes)
+.force('link',d3.forceLink(data.links).id(d=>d.id).distance(d=>d.type==='revolving_door'?50:d.type==='lobbying'?70:d.type==='former_served'?40:120).strength(d=>Math.min(d.weight/8,0.6)))
+.force('charge',d3.forceManyBody().strength(d=>d.group==='client'?-500:-80))
+.force('center',d3.forceCenter(W/2,H/2))
+.force('collision',d3.forceCollide().radius(d=>d.size+4))
+.force('x',d3.forceX(W/2).strength(0.04))
+.force('y',d3.forceY(H/2).strength(0.04));
+
+const lnk=g.append('g').selectAll('line').data(data.links).enter().append('line')
+.attr('stroke',d=>d.type==='lobbying'?'#E9C46A33':d.type==='press'?'#457B9D44':d.type==='revolving_door'?'#F4A26155':d.type==='former_served'?'#ff6b6b33':'#33333333')
+.attr('stroke-width',d=>Math.max(1,Math.min(4,d.weight/2)))
+.attr('stroke-dasharray',d=>d.type==='former_served'?'4,3':'none');
+
+const nd=g.append('g').selectAll('circle').data(data.nodes).enter().append('circle')
+.attr('r',d=>d.size).attr('fill',d=>(colorMap[d.group]||(_=>'#888'))(d))
+.attr('stroke',d=>d.group==='client'?'#fff':'none').attr('stroke-width',d=>d.group==='client'?2:0)
+.attr('opacity',0.9)
+.call(d3.drag().on('start',(e,d)=>{if(!e.active)sim.alphaTarget(0.3).restart();d.fx=d.x;d.fy=d.y}).on('drag',(e,d)=>{d.fx=e.x;d.fy=e.y}).on('end',(e,d)=>{if(!e.active)sim.alphaTarget(0);d.fx=null;d.fy=null}))
+.on('mouseover',(e,d)=>{const t=document.getElementById('tooltip');let h='<strong>'+d.label+'</strong><br><span style="font-size:10px;text-transform:uppercase;color:'+(colorMap[d.group]||(_=>'#888'))(d)+'">'+d.group.replace('_',' ')+'</span>';if(d.spend)h+='<br>Spend: $'+(d.spend>=1e6?(d.spend/1e6).toFixed(1)+'M':(d.spend/1e3).toFixed(0)+'K');if(d.country)h+='<br>Country: '+d.country;if(d.party)h+='<br>Party: '+d.party;if(d.state)h+='<br>State: '+d.state;if(d.mentions)h+='<br>Mentions: '+d.mentions;if(d.count)h+='<br>Times targeted: '+d.count;if(d.full_position)h+='<div class="pos">'+d.full_position+'</div>';t.innerHTML=h;t.style.display='block'})
+.on('mousemove',e=>{const t=document.getElementById('tooltip');t.style.left=(e.pageX+15)+'px';t.style.top=(e.pageY-10)+'px'})
+.on('mouseout',()=>document.getElementById('tooltip').style.display='none')
+.on('click',(e,d)=>{const conn=new Set([d.id]);data.links.forEach(l=>{const s=typeof l.source==='object'?l.source.id:l.source;const t=typeof l.target==='object'?l.target.id:l.target;if(s===d.id)conn.add(t);if(t===d.id)conn.add(s)});nd.attr('opacity',n=>conn.has(n.id)?1:0.08);lnk.attr('opacity',l=>{const s=typeof l.source==='object'?l.source.id:l.source;const t=typeof l.target==='object'?l.target.id:l.target;return conn.has(s)&&conn.has(t)?1:0.03});lb.attr('opacity',n=>conn.has(n.id)?1:0.08);svg.on('dblclick',()=>{nd.attr('opacity',0.9);lnk.attr('opacity',1);lb.attr('opacity',1);svg.on('dblclick',null)})});
+
+const lb=g.append('g').selectAll('text').data(data.nodes.filter(d=>d.group==='client'||d.size>11))
+.enter().append('text').text(d=>d.label.length>30?d.label.slice(0,28)+'…':d.label)
+.attr('font-size',d=>d.group==='client'?13:10).attr('font-family',"'IBM Plex Sans',sans-serif")
+.attr('font-weight',d=>d.group==='client'?700:400).attr('fill',d=>d.group==='client'?'#fff':'#AAA')
+.attr('text-anchor','middle').attr('dy',d=>-d.size-5).attr('pointer-events','none');
+
+sim.on('tick',()=>{lnk.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);nd.attr('cx',d=>d.x).attr('cy',d=>d.y);lb.attr('x',d=>d.x).attr('y',d=>d.y)});
+
+function toggle(type){if(hidden.has(type))hidden.delete(type);else hidden.add(type);const vis=new Set();data.links.forEach(l=>{if(!hidden.has(l.type)){vis.add(typeof l.source==='object'?l.source.id:l.source);vis.add(typeof l.target==='object'?l.target.id:l.target)}});data.nodes.forEach(n=>{if(n.group==='client')vis.add(n.id)});lnk.attr('display',d=>hidden.has(d.type)?'none':'inline');nd.attr('display',d=>d.group==='client'||vis.has(d.id)?'inline':'none');lb.attr('display',d=>d.group==='client'||vis.has(d.id)?'inline':'none')}
+</script>
+</body></html>
