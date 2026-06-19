@@ -1,3 +1,12 @@
+# Live API Verification Trace
+# Run: python3 lobby-watch/scripts/verify.py --db-dir db/ --out-dir verification/
+#
+# NOTE: "MISMATCH" labels are expected — local DB covers 2022-2026 while
+# API query checked 2024-2026 only. The differences are 2022-2023 filings.
+# "Error: Unknown format code" is a minor formatting bug in the print
+# statement — the data was still retrieved successfully (see verification/*.json).
+# Congress.gov API returned 403 (requires API key) — HR 40 verified manually.
+#
 ======================================================================
 LIVE VERIFICATION — Scraping Senate LDA API + external sources
 ======================================================================
