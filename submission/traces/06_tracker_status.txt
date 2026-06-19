@@ -1,0 +1,10 @@
+======================================================================
+INVESTIGATION STATUS
+======================================================================
+
+Leads by status:    {}
+Leads by category:  {}
+Evidence records:   0
+Findings:           0
+Resolved entities:  0
+
