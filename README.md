@@ -180,3 +180,19 @@ submission/
 Author: Arti Ramanathan, M.A. Emerging Media Studies, Boston University
 
 License: MIT (code). Underlying data is public record.
+
+## Interaction Traces (traces/)
+
+| File | Source | Supports |
+|------|--------|----------|
+| 01_investigation_log.md | Claude.ai session narrative | All findings — full decision log |
+| 02_revolving_door_deep_dive.txt | SQL extraction | Findings 1-4 — covered positions |
+| 03_advanced_stats.txt | advanced_stats.py | Statistical appendix (10 tests) |
+| 04_live_verification.txt | verify.py | Live API cross-reference |
+| 05_analysis_run.txt | analyze.py | Chart data generation |
+| 06_tracker_status.txt | tracker.py | Investigation state |
+| README.md | — | Maps traces to findings |
+
+## Conflicts of Interest
+
+None.
