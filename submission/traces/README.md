@@ -4,7 +4,7 @@
 
 | Trace | Format | Content |
 |-------|--------|---------|
-| 01_claude_investigation_session | .md or .html | Full Claude.ai model session — all inputs, outputs, tool calls, and human judgment decisions |
+| 01_investigation_log | .md or .html | Full Claude.ai model session — all inputs, outputs, tool calls, and human judgment decisions |
 
 This is the primary interaction trace. It contains the complete investigation workflow: data exploration, query design, finding development, statistical analysis requests, live verification, and editorial decisions.
 
