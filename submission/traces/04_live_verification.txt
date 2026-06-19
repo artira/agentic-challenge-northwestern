@@ -1,0 +1,42 @@
+======================================================================
+LIVE VERIFICATION — Scraping Senate LDA API + external sources
+======================================================================
+
+1/6  Verifying McEntee/Tencent filings via Senate LDA API...
+    third_quarter 2025: JOHN MCENTEE → TENCENT AMERICA LLC | $0
+    Error: Unknown format code 'f' for object of type 'str'
+
+2/6  Pulling all Tencent filings from Senate LDA API...
+    2024: 8 filings
+    2025: 24 filings
+    2026: 6 filings
+    Total: 38 filings, $6,405,000, 6 firms
+
+3/6  Pulling Hanwha filings from Senate LDA API...
+    2024: 44 filings
+    2025: 55 filings
+    2026: 19 filings
+    Total: 118 filings, $2,705,000, 15 firms
+
+4/6  Pulling Nippon Steel filings from Senate LDA API...
+    2024: 20 filings
+    2025: 10 filings
+    2026: 1 filings
+    Total: 31 filings, $8,140,000, 5 firms
+
+5/6  Verifying LOC Community Association filing...
+    first_quarter 2025: LOC COMMUNITY ASSOCIATION → STATE OF LOC NATION GLOBAL PUBLIC BENEFIT CORPORATION | $0
+    first_quarter 2025: LOC COMMUNITY ASSOCIATION → STATE OF LOC NATION GLOBAL PUBLIC BENEFIT CORPORATION | $0
+    Error: Unknown format code 'f' for object of type 'str'
+
+6/6  Checking HR 40 on Congress.gov...
+    API returned 403
+
+======================================================================
+CROSS-REFERENCE: Local DB vs Live API
+======================================================================
+  Tencent: DB=52, API=38 ✗ MISMATCH
+  Hanwha: DB=149, API=118 ✗ MISMATCH
+  Nippon Steel: DB=33, API=? ✗ MISMATCH
+
+Verification data saved to verification/
