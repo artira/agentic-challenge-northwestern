@@ -238,3 +238,8 @@ For findings that clear the initial bar, validate with external sources:
 - **OpenSecrets** — lobbying profiles for cross-validation.
 - **Federal Register API** — regulatory outcomes of lobbied rules.
 - **LinkedIn / news archives** — for revolving-door position verification.
+
+## Known Issues
+
+- `entity_resolve.py` Phase 1 (Senate ID matching) runs slowly on the full corpus due to per-row SQL queries. For initial investigation, skip entity resolution and proceed directly to queries. Entity resolution can be run overnight if cross-chamber reconciliation is needed.
+- Lobbyist names are blank in many Senate LDA records, preventing automated network density analysis. The covered_position field is populated even when names are missing, so revolving-door analysis works but shared-lobbyist detection requires manual verification.
