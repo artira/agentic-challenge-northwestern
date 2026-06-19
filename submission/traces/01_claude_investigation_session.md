@@ -1,0 +1,1 @@
+pbpaste > traces/01_claude_investigation_session.md

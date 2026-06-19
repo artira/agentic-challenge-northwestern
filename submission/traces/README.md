@@ -1,28 +1,51 @@
 # Interaction Traces
 
-## Primary Trace
+## Model Session Log
 
-The investigation was conducted through a Claude.ai conversation session containing data exploration, SQL queries, live web verification, statistical analysis, and editorial decisions.
+| Trace | Format | Content |
+|-------|--------|---------|
+| 01_claude_investigation_session | .md or .html | Full Claude.ai model session — all inputs, outputs, tool calls, and human judgment decisions |
 
-## Trace Files
+This is the primary interaction trace. It contains the complete investigation workflow: data exploration, query design, finding development, statistical analysis requests, live verification, and editorial decisions.
 
-| File | Source | Supports |
-|------|--------|----------|
-| 03_advanced_stats.txt | advanced_stats.py | 10 statistical significance tests |
-| 04_live_verification.txt | verify.py | Senate LDA API cross-reference |
-| 05_analysis_run.txt | analyze.py | Chart data generation |
+### Human Judgment Interventions (keyed to conversation)
 
-## Key Human Judgment Decisions
+| Decision Point | Skill Invocation | Finding |
+|---------------|-----------------|---------|
+| Chose foreign influence angle after reviewing top_spenders output | queries.py top_spenders | All findings |
+| Selected Nippon Steel, Tencent, Hanwha, Korea Zinc for deep dives | queries.py client_profile | Findings 1-5 |
+| Asked "how do we know this is a fake entry" about $180M filing | Web search + web_fetch of lda.senate.gov | Finding 6 |
+| Requested revolving door SQL extraction by client | Custom SQL via /tmp/dig.py | Findings 1-4 |
+| Demanded statistical significance testing | advanced_stats.py | Statistical appendix |
+| Requested network graphs for partisan analysis | focused_graphs.py | Network visualizations |
+| Pushed for live API verification | verify.py | All findings |
 
-1. Chose foreign influence angle after top spenders revealed 4 foreign companies in top 20
-2. Questioned the 180M filing rather than assuming fake - led to scraping actual filing text
-3. Requested statistical significance testing - revealed counter-cyclical lobbying and revolving-door null result
-4. Pushed for live API verification rather than relying solely on local corpus
+## Script Output Traces
 
-## Note on API Cross-Reference
+| Trace | Skill Invocation | Finding |
+|-------|-----------------|---------|
+| 02_revolving_door_deep_dive.txt | Custom SQL extraction of covered_position field | Findings 1-4 |
+| 03_advanced_stats.txt | advanced_stats.py | Statistical appendix (10 tests) |
+| 04_live_verification.txt | verify.py | Live API cross-reference (all findings) |
+| 05_analysis_run.txt | analyze.py | Chart data for dashboard |
 
-The DB vs API count mismatches are expected: the local DB covers 2022-2026 while the API verification script queried 2024-2026 only. The differences correspond to 2022-2023 filings not in the API query window.
+## Outside Data
 
-## Reproducibility
+| Source | How accessed | Finding |
+|--------|-------------|---------|
+| Senate LDA API (lda.senate.gov/api/v1/) | verify.py live scrape | All findings |
+| lda.senate.gov filing pages | Claude web_fetch in session | Finding 6 |
+| LegiStorm, Washington Examiner, Yahoo Finance | Claude web_search in session | Finding 1 (McEntee identity) |
+| U.S. Army official release | Claude web_search in session | Finding 2 (Pine Bluff) |
+| cotton.senate.gov | Claude web_search in session | Finding 2 (Cotton quote) |
 
-All outputs reproducible via scripts in lobby-watch/scripts/ - see SKILL.md for full pipeline.
+## Conflicts of Interest
+
+None.
+
+## Legal Violations Flagged
+
+1. McEntee/Tencent - possible 18 USC 207 violation
+2. Hanwha Deputy NSA - post-employment restriction concern
+3. Ballard Partners - possible FARA requirement
+4. LOC filing - possible LDA reporting violation
