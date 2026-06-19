@@ -49,3 +49,13 @@ None.
 2. Hanwha Deputy NSA - post-employment restriction concern
 3. Ballard Partners - possible FARA requirement
 4. LOC filing - possible LDA reporting violation
+
+## Tools Used
+
+- **Claude.ai (Opus)** — Primary investigation environment. All data exploration, query design, finding development, statistical analysis, and editorial decisions conducted through conversational interaction.
+- **Terminal (zsh)** — Script execution, database queries, Git operations
+- **Python 3.13** — All scripts (standard library + flask, requests)
+- **Chrome** — Interactive dashboard and network graph review
+- **Senate LDA API** — Live verification via automated scraping
+
+The investigation was conducted through Claude.ai rather than Claude Code. The full conversation serves as the interaction trace, capturing all inputs, outputs, and human judgment interventions. Scripts were developed iteratively within the conversation, copied to the local filesystem, and executed via terminal.
