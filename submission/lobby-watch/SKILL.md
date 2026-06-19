@@ -243,3 +243,22 @@ For findings that clear the initial bar, validate with external sources:
 
 - `entity_resolve.py` Phase 1 (Senate ID matching) runs slowly on the full corpus due to per-row SQL queries. For initial investigation, skip entity resolution and proceed directly to queries. Entity resolution can be run overnight if cross-chamber reconciliation is needed.
 - Lobbyist names are blank in many Senate LDA records, preventing automated network density analysis. The covered_position field is populated even when names are missing, so revolving-door analysis works but shared-lobbyist detection requires manual verification.
+
+
+## Additional Scripts (added during investigation)
+
+| Script | Purpose |
+|--------|---------|
+| analyze.py | Generates 8 chart-ready JSON datasets from databases |
+| verify.py | Scrapes live Senate LDA API to cross-check findings |
+| advanced_stats.py | 10 statistical significance tests (permutation, Mann-Whitney, bootstrap CI, lag correlation, z-score, chi-square, binomial, Gini, event study, network density) |
+| network_graph.py | Generates combined D3.js force-directed influence network |
+| focused_graphs.py | Generates per-party and per-client government entity network graphs |
+| server.py | Flask API exposing database queries to the interactive dashboard |
+| stats_appendix.py | Generates publication-format statistical appendix HTML |
+| assets/lobby-watch-agent.html | Interactive dashboard with Chart.js visualizations |
+
+## Known Issues
+
+- entity_resolve.py Phase 1 runs slowly on the full corpus. Skip it for initial investigation.
+- Lobbyist names are blank in many Senate LDA records. covered_position field is populated even when names are missing.
