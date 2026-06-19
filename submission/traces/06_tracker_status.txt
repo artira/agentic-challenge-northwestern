@@ -2,9 +2,9 @@
 INVESTIGATION STATUS
 ======================================================================
 
-Leads by status:    {'confirmed': 11, 'dead': 2}
-Leads by category:  {'data_quality': 2, 'foreign_influence': 3, 'revolving_door': 6, 'say_vs_pay': 2}
-Evidence records:   0
-Findings:           7
+Leads by status:    {'confirmed': 17, 'dead': 3}
+Leads by category:  {'data_quality': 3, 'foreign_influence': 5, 'revolving_door': 9, 'say_vs_pay': 3}
+Evidence records:   6
+Findings:           12
 Resolved entities:  0
 

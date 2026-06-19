@@ -257,30 +257,3 @@ For findings that clear the initial bar, validate with external sources:
 | server.py | Flask API exposing database queries to the interactive dashboard |
 | stats_appendix.py | Generates publication-format statistical appendix HTML |
 | assets/lobby-watch-agent.html | Interactive dashboard with Chart.js visualizations |
-
-## Known Issues
-
-- entity_resolve.py Phase 1 runs slowly on the full corpus. Skip it for initial investigation.
-- Lobbyist names are blank in many Senate LDA records. covered_position field is populated even when names are missing.
-
----
-
-## Additional Scripts
-
-These scripts were developed during the investigation and extend the core skill:
-
-| Script | Purpose |
-|--------|---------|
-| `analyze.py` | Generates 8 chart-ready JSON datasets from databases |
-| `verify.py` | Scrapes live Senate LDA API to cross-check findings |
-| `advanced_stats.py` | 10 statistical significance tests |
-| `network_graph.py` | Combined D3.js influence network graph |
-| `focused_graphs.py` | Per-party and per-client government entity graphs |
-| `server.py` | Flask API for interactive dashboard |
-| `stats_appendix.py` | Publication-format statistical appendix |
-| `assets/lobby-watch-agent.html` | Interactive Chart.js dashboard |
-
-## Known Issues
-
-- `entity_resolve.py` Phase 1 runs slowly on the full corpus. Skip for initial investigation — all core queries work without it.
-- Lobbyist names are blank in many Senate LDA records. The `covered_position` field is populated even when names are missing.
