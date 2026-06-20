@@ -175,11 +175,6 @@ submission/
 3. Ballard Partners/FARA - Former WH trade official repping multiple foreign principals
 4. LOC filing - Self-described pending income reported as lobbying income
 
----
-
-Author: Arti Ramanathan, M.A. Emerging Media Studies, Boston University
-
-License: MIT (code). Underlying data is public record.
 
 ## Interaction Traces (traces/)
 
@@ -196,3 +191,9 @@ License: MIT (code). Underlying data is public record.
 ## Conflicts of Interest
 
 None.
+
+---
+
+Author: Arti Ramanathan, M.A. Emerging Media Studies, Boston University
+
+License: MIT (code). Underlying data is public record.
