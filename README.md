@@ -206,4 +206,4 @@ Open directly in your browser — no download needed:
 - [Network Graphs — Gallery (by party, by client)](https://artira.github.io/agentic-challenge-northwestern/submission/graphs/index.html)
 - [Statistical Appendix — 10 Significance Tests](https://artira.github.io/agentic-challenge-northwestern/submission/stats_appendix.html)
 - [Scientific Addendum](https://artira.github.io/agentic-challenge-northwestern/submission/scientific_addendum.html)
-- [Interactive Dashboard](https://artira.github.io/agentic-challenge-northwestern/submission/lobby-watch/assets/lobby-watch-agent.html) (charts and findings work; Explorer tab requires local server)
+- Interactive Dashboard — requires local Flask servers (see Option B above to run locally)
