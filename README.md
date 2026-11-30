@@ -197,3 +197,13 @@ None.
 Author: Arti Ramanathan, M.A. Emerging Media Studies, Boston University
 
 License: MIT (code). Underlying data is public record.
+
+## Live Visualizations
+
+Open directly in your browser — no download needed:
+
+- [Network Graph — Full Influence Network](https://artira.github.io/agentic-challenge-northwestern/submission/network.html)
+- [Network Graphs — Gallery (by party, by client)](https://artira.github.io/agentic-challenge-northwestern/submission/graphs/index.html)
+- [Statistical Appendix — 10 Significance Tests](https://artira.github.io/agentic-challenge-northwestern/submission/stats_appendix.html)
+- [Scientific Addendum](https://artira.github.io/agentic-challenge-northwestern/submission/scientific_addendum.html)
+- [Interactive Dashboard](https://artira.github.io/agentic-challenge-northwestern/submission/lobby-watch/assets/lobby-watch-agent.html) (charts and findings work; Explorer tab requires local server)
